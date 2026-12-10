@@ -30,8 +30,12 @@ SOURCE_RE = re.compile(r"^[ \t>*_`#-]*sources?[ \t*_`]*[:\uff1a][ \t]*(\S.*)$", 
 DASHES = {"\u2212": "-", "\u2012": "-", "\u2013": "-", "\u2014": "-", "\ufe63": "-", "\uff0d": "-"}
 SPACES = {"\u00a0": " ", "\u202f": " ", "\u2009": " ", "\u2007": " "}
 NUM_RE = re.compile(r"[-+]?\s?\d[\d,.' ]*(?:[eE][-+]?\d+)?")
-CHOICE_RE = re.compile(r"^\W*(?:(?:option|choice)\s*)?\(?([A-Da-d])(?:\W|$)", re.IGNORECASE)
-AMBIGUOUS_COMMA_RE = re.compile(r"^[-+]?\d{1,3},\d{3}$")
+# A choice letter must stand alone: "B", "B.", "(B)", "Option B", "B (EN 590)". A letter followed by a word
+# ("A blend of ...", "A or B") is not read as a choice.
+CHOICE_RE = re.compile(r"^\W*(?:(?:option|choice)\s*)?\(?([A-Da-d])(?=\s*$|\s*[^\w\s])", re.IGNORECASE)
+# 1,375 or 1,375e-2: thousands or decimal comma. Not ambiguous: a leading zero (0,190 is 0.190) or three
+# zeros after the comma (1,000 is read as one thousand only).
+AMBIGUOUS_COMMA_RE = re.compile(r"^[-+]?[1-9]\d{0,2},(?!000)\d{3}(?:[eE][-+]?\d+)?$")
 
 
 def load_jsonl(path):
@@ -83,9 +87,10 @@ def parse_number(ans):
     """Parse the first number in an answer string. Returns float or None.
 
     Handles unicode minus signs, thin-space and apostrophe digit grouping, comma thousands
-    separators (1,557) and decimal commas (91,16). One case is ambiguous: a single comma followed
-    by exactly three digits (1,375) is read here as a thousands separator; grade() also tries the
-    decimal-comma reading (see number_readings). The prompt asks for a point as the decimal separator.
+    separators (1,557) and decimal commas (91,16; 0,190). One case is ambiguous: a single comma after
+    a non-zero leading digit and followed by exactly three digits (1,375) is read here as a thousands
+    separator; grade() also tries the decimal-comma reading (see number_readings). The prompt asks for
+    a point as the decimal separator.
     """
     s = normalise(ans)
     m = NUM_RE.search(s)
@@ -106,7 +111,7 @@ def parse_number(ans):
         else:
             mant = mant.replace(",", "")
     elif "," in mant:
-        if re.fullmatch(r"\d{1,3}(,\d{3})+", mant):
+        if re.fullmatch(r"[1-9]\d{0,2}(,\d{3})+", mant):
             mant = mant.replace(",", "")
         else:
             mant = mant.replace(",", ".")

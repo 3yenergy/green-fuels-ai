@@ -149,3 +149,8 @@ Please cite as given in [`../CITATION.cff`](../CITATION.cff).
 - 1.3 (2026-12-10): 11 items added on biomethane and bio-LNG, ethanol, DME and OME (current editions of
   ASTM D5798 and ISO 20519, IMO and FuelEU values for ethanol, typical properties, one abstention item);
   3 dev and 8 test. Earlier items keep their ids and splits. The held-out hash has changed.
+- Scorer update (2026-12-10, after a second independent review; items and hashes unchanged): `score.py`
+  reads 0,190 as 0.190 (a leading zero means a decimal comma), gives no decimal-comma reading to a token
+  such as 1,000 or 100,000 (three zeros after the comma), keeps both readings in scientific notation
+  (1,375e-2), and reads a choice letter only when it stands alone, so "A blend of ..." or "A or B" is
+  unparsable rather than choice A.

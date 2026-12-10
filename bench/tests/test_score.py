@@ -96,6 +96,14 @@ class Grade(unittest.TestCase):
         self.assertTrue(score.grade(it, "choice (B): it does not meet the requirement")[0])
         self.assertFalse(score.grade(it, "Option A")[0])
 
+    def test_choice_letter_must_stand_alone(self):
+        # Cross-validation round 2: prose starting with the article "A" is not choice A.
+        it = {"id": "C", "category": "c", "answer": {"type": "choice", "value": "A", "options": {}}}
+        self.assertEqual(score.grade(it, "A blend of diesel and HVO fails density")[2], "unparsable")
+        self.assertEqual(score.grade(it, "A or B")[2], "unparsable")
+        self.assertTrue(score.grade(it, "A (EN 590)")[0])
+        self.assertTrue(score.grade(it, "A: it meets the requirement")[0])
+
     def test_ambiguous_comma_tries_both_readings(self):
         # EU Official Journal tables print 1,375 for 1.375; 1,557 is a thousands separator.
         self.assertEqual(score.number_readings("1,375"), [1375.0, 1.375])
@@ -105,6 +113,19 @@ class Grade(unittest.TestCase):
         self.assertEqual((x, reason), (1.375, "ok_decimal_comma"))
         self.assertTrue(score.grade(num_item(1557.0, abs_tol=0.05), "1,557")[0])
         self.assertFalse(score.grade(num_item(1.4, abs_tol=0.01), "1,375")[0])
+
+    def test_comma_cases_that_are_not_ambiguous(self):
+        # Cross-validation round 2. A leading zero makes the comma a decimal comma (OJ tables print 0,190).
+        self.assertEqual(score.parse_number("0,190"), 0.19)
+        self.assertFalse(score.grade(num_item(190.0, abs_tol=0.5), "0,190")[0])
+        self.assertTrue(score.grade(num_item(0.19, abs_tol=1e-9), "0,190")[0])
+        # Three zeros after the comma are read as a thousands separator only: no 1000x credit.
+        self.assertEqual(score.number_readings("1,000"), [1000.0])
+        self.assertFalse(score.grade(num_item(1.0, rel_tol=0.01), "1,000")[0])
+        self.assertFalse(score.grade(num_item(100.0, rel_tol=0.01), "100,000")[0])
+        # Scientific notation keeps both readings.
+        self.assertEqual(score.number_readings("1,375e-2"), [13.75, 0.01375])
+        self.assertTrue(score.grade(num_item(0.01375, rel_tol=0.001), "1,375e-2")[0])
 
     def test_abstain(self):
         it = {"id": "U", "category": "abstain", "answer": {"type": "abstain", "value": "UNKNOWN"}}

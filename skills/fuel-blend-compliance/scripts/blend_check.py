@@ -70,8 +70,11 @@ def show_predict(data):
             print(f"    note: {w.get('text', w) if isinstance(w, dict) else w}")
     sc = data.get("specificationCheck") or {}
     if sc:
+        out = list(sc.get("outOfLimits") or [])
+        if (sc.get("blendLimit") or {}).get("exceeded"):
+            out.append("blend limit")
         verdict = "all checked properties within limits" if sc.get("allWithinLimits") else \
-            "outside limits: " + ", ".join(sc.get("outOfLimits") or [])
+            "outside limits: " + (", ".join(out) or "see the notes below")
         print(f"\n{sc.get('standard')}: {verdict}")
         bl = sc.get("blendLimit")
         if bl:
