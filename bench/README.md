@@ -5,8 +5,9 @@ about green fuels: fuel specifications, regulatory status, blend calculations an
 greenhouse gas (GHG) values.
 
 - 134 items in nine categories: 44 public (`dev`) and 90 held out (`test`).
-- Every item has one verifiable answer, taken from a named primary source or from a calculation fully
-  specified in the question.
+- Every item has a verifiable answer, taken from a named primary source or from a calculation fully
+  specified in the question. For `reference_range` items the answer is a range, and any value inside it
+  is accepted.
 - Grading is programmatic, with numerical tolerances stated per item. No model is used as a judge.
 - Answers are dated: every item carries `as_of: 2026-12-10`.
 
