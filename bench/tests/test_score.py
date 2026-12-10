@@ -108,7 +108,7 @@ class Grade(unittest.TestCase):
 class EndToEnd(unittest.TestCase):
     def test_dev_gold_is_perfect(self):
         items = score.load_jsonl(os.path.join(BENCH, "data", "dev.jsonl"))
-        self.assertEqual(len(items), 40)
+        self.assertEqual(len(items), 44)
         preds = [{"id": i["id"], "response": score.gold_answer(i)} for i in items]
         reports, unknown = score.score(items, preds)
         self.assertEqual(reports[0]["accuracy"], 1.0)
