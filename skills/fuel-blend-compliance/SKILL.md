@@ -5,7 +5,7 @@ license: Apache-2.0
 compatibility: Needs network access to https://3yenergy.com (read-only API, no key) and Python 3.8 or later. Works without the script if the 3Y Green Fuels MCP server is connected.
 metadata:
   author: 3Y Energy
-  version: "1.0"
+  version: "1.1"
   data-source: https://3yenergy.com/database
 ---
 
@@ -42,7 +42,7 @@ Any other pair is not supported. Say so and do not extrapolate from a different 
 - EN 590 limits FAME to 7.0 % (V/V). A diesel blend above B7 is not EN 590 diesel, whatever its density; B10 is covered by EN 16734 and B20 and B30 by EN 16709.
 - EN 590 does not cap paraffinic components such as HVO; they may be used in any proportion if the finished fuel meets the standard. Neat HVO is sold to EN 15940, not EN 590, because its density is below the EN 590 minimum.
 - EN 590:2025 Table 1 sets a density window of 815.0 to 845.0 kg/m³ at 15 °C for the temperate climate grades (the 2022 edition had a minimum of 820.0). The arctic classes in Table 4 allow 800.0 kg/m³, with a maximum of 845.0 for classes 0 and 1 and 840.0 for classes 2 to 4. The tool uses the Table 1 window; for an arctic grade, check against Table 4.
-- ASTM D7566 sets a maximum blend share for each annex: 50 vol% for HEFA-SPK (A2), FT-SPK (A1), FT-SPK/A (A4), ATJ-SPK (A5) and CHJ (A6); 10 vol% for SIP (A3) and HC-HEFA-SPK (A7). Freezing point does not blend linearly and must be measured.
+- ASTM D7566 sets a maximum blend share for each annex: 50 vol% for HEFA-SPK (A2), FT-SPK (A1), FT-SPK/A (A4), ATJ-SPK (A5), CHJ (A6) and ATJ-SKA (A8); 10 vol% for SIP (A3) and HC-HEFA-SPK (A7). Freezing point does not blend linearly and must be measured.
 - Only density, viscosity and flash point are checked. A full specification has many more properties (cetane, sulfur, distillation, cold flow, oxidation stability, lubricity and others).
 
 ## Calculating by hand from measured component values
@@ -50,9 +50,9 @@ Any other pair is not supported. Say so and do not extrapolate from a different 
 When the user gives measured properties of the components, calculate with the same rules and show the working:
 
 - Density: linear by volume, ρ_blend = x·ρ_green + (1 − x)·ρ_base, with x the volume fraction.
-- Kinematic viscosity: Refutas. VBN = 14.534 × ln(ln(v + 0.8)) + 10.975 for each component (v in mm²/s at the same temperature), VBN_blend = volume-fraction-weighted mean, v_blend = exp(exp((VBN_blend − 10.975) / 14.534)) − 0.8.
+- Kinematic viscosity: Refutas. VBN = 14.534 × ln(ln(v + 0.8)) + 10.975 for each component (v in mm²/s at the same temperature), VBN_blend = mass-fraction-weighted mean, v_blend = exp(exp((VBN_blend − 10.975) / 14.534)) − 0.8. The mass fraction of the green fuel is w = x·ρ_green / (x·ρ_green + (1 − x)·ρ_base).
 - Largest share under a density limit: x_max = (ρ_limit − ρ_base) / (ρ_green − ρ_base).
-- Mass-based properties such as sulfur or water content blend by mass fraction, not volume fraction.
+- Mass-based properties such as sulfur content, water content (mg/kg) and acid value (mg KOH/g) blend by mass fraction, not volume fraction.
 - Flash point does not blend linearly. Alcohols depress it strongly: in the tool, 1 vol% n-butanol already takes a typical marine gas oil below 60 °C. Use the tool, and recommend a measurement.
 
 ## Rules

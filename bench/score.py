@@ -30,7 +30,8 @@ SOURCE_RE = re.compile(r"^[ \t>*_`#-]*sources?[ \t*_`]*[:\uff1a][ \t]*(\S.*)$", 
 DASHES = {"\u2212": "-", "\u2012": "-", "\u2013": "-", "\u2014": "-", "\ufe63": "-", "\uff0d": "-"}
 SPACES = {"\u00a0": " ", "\u202f": " ", "\u2009": " ", "\u2007": " "}
 NUM_RE = re.compile(r"[-+]?\s?\d[\d,.' ]*(?:[eE][-+]?\d+)?")
-CHOICE_RE = re.compile(r"^\W*([A-Da-d])(?:\W|$)")
+CHOICE_RE = re.compile(r"^\W*(?:(?:option|choice)\s*)?\(?([A-Da-d])(?:\W|$)", re.IGNORECASE)
+AMBIGUOUS_COMMA_RE = re.compile(r"^[-+]?\d{1,3},\d{3}$")
 
 
 def load_jsonl(path):
@@ -73,13 +74,18 @@ def is_abstention(ans):
     return a.startswith("UNKNOWN")
 
 
+def first_number_token(ans):
+    m = NUM_RE.search(normalise(ans))
+    return m.group(0).strip().rstrip(".,' ").replace(" ", "").replace("'", "") if m else None
+
+
 def parse_number(ans):
     """Parse the first number in an answer string. Returns float or None.
 
     Handles unicode minus signs, thin-space and apostrophe digit grouping, comma thousands
-    separators (1,557) and decimal commas (91,16). Use a point as the decimal separator to
-    avoid the one ambiguous case: a comma followed by exactly three digits is read as a
-    thousands separator.
+    separators (1,557) and decimal commas (91,16). One case is ambiguous: a single comma followed
+    by exactly three digits (1,375) is read here as a thousands separator; grade() also tries the
+    decimal-comma reading (see number_readings). The prompt asks for a point as the decimal separator.
     """
     s = normalise(ans)
     m = NUM_RE.search(s)
@@ -113,6 +119,19 @@ def parse_number(ans):
     return v if math.isfinite(v) else None
 
 
+def number_readings(ans):
+    """All plausible readings of the first number: [thousands reading, decimal-comma reading] for an
+    ambiguous token such as 1,375 (as printed in EU Official Journal tables), otherwise [parse_number]."""
+    x = parse_number(ans)
+    if x is None:
+        return []
+    tok = first_number_token(ans)
+    if tok and AMBIGUOUS_COMMA_RE.match(tok):
+        alt = float(tok.replace(",", "."))
+        return [x, alt]
+    return [x]
+
+
 def parse_choice(ans):
     m = CHOICE_RE.match(normalise(ans))
     return m.group(1).upper() if m else None
@@ -132,21 +151,29 @@ def grade(item, ans):
         if c is None:
             return False, None, "unparsable"
         return c == gold["value"], c, "ok"
-    x = parse_number(ans)
-    if x is None:
+    if kind not in ("range", "number"):
+        raise ValueError(f"unknown answer type {kind!r} in {item['id']}")
+    readings = number_readings(ans)
+    if not readings:
         return False, None, "unparsable"
-    if kind == "range":
-        return gold["min"] - 1e-9 <= x <= gold["max"] + 1e-9, x, "ok"
-    if kind == "number":
-        v = gold["value"]
-        tol = gold.get("tolerance", {})
-        ok = False
-        if "abs" in tol and abs(x - v) <= tol["abs"] + 1e-9:
-            ok = True
-        if "rel" in tol and abs(x - v) <= tol["rel"] * abs(v) + 1e-12:
-            ok = True
-        return ok, x, "ok"
-    raise ValueError(f"unknown answer type {kind!r} in {item['id']}")
+    # An ambiguous token such as 1,375 is graded correct if either reading matches; the reason says
+    # when only the decimal-comma reading did.
+    for n, x in enumerate(readings):
+        if number_matches(gold, x):
+            return True, x, "ok" if n == 0 else "ok_decimal_comma"
+    return False, readings[0], "ok"
+
+
+def number_matches(gold, x):
+    if gold["type"] == "range":
+        return gold["min"] - 1e-9 <= x <= gold["max"] + 1e-9
+    v = gold["value"]
+    tol = gold.get("tolerance", {})
+    if "abs" in tol and abs(x - v) <= tol["abs"] + 1e-9:
+        return True
+    if "rel" in tol and abs(x - v) <= tol["rel"] * abs(v) + 1e-12:
+        return True
+    return False
 
 
 def gold_answer(item):

@@ -64,6 +64,8 @@ def show_predict(data):
                 lim = f"max {fmt(hi)}"
         print(f"{p['label']:<14}{fmt(p['value']):>10}  {p['unit']:<18}{lim:<20}{spec.get('status', '-'):<16}"
               f"{p.get('method') or ''}")
+        if p.get("typicalError"):
+            print(f"    typical error: {p['typicalError']}")
         for w in p.get("warnings") or []:
             print(f"    note: {w.get('text', w) if isinstance(w, dict) else w}")
     sc = data.get("specificationCheck") or {}
@@ -71,8 +73,10 @@ def show_predict(data):
         verdict = "all checked properties within limits" if sc.get("allWithinLimits") else \
             "outside limits: " + ", ".join(sc.get("outOfLimits") or [])
         print(f"\n{sc.get('standard')}: {verdict}")
-        if sc.get("blendLimit"):
-            print(f"Blend limit: {sc['blendLimit']}")
+        bl = sc.get("blendLimit")
+        if bl:
+            state = "exceeded" if bl.get("exceeded") else "met"
+            print(f"Blend limit: max {fmt(bl.get('maxVolPct'))} vol% ({bl.get('text', '')}): {state}")
         print(sc.get("note", ""))
     for w in data.get("warnings") or []:
         print(f"note: {w.get('text', w) if isinstance(w, dict) else w}")

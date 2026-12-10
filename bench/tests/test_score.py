@@ -92,6 +92,19 @@ class Grade(unittest.TestCase):
         self.assertTrue(score.grade(it, "**B.**")[0])
         self.assertFalse(score.grade(it, "A")[0])
         self.assertEqual(score.grade(it, "Neither")[2], "unparsable")
+        self.assertTrue(score.grade(it, "Option B")[0])
+        self.assertTrue(score.grade(it, "choice (B): it does not meet the requirement")[0])
+        self.assertFalse(score.grade(it, "Option A")[0])
+
+    def test_ambiguous_comma_tries_both_readings(self):
+        # EU Official Journal tables print 1,375 for 1.375; 1,557 is a thousands separator.
+        self.assertEqual(score.number_readings("1,375"), [1375.0, 1.375])
+        self.assertEqual(score.number_readings("1,557.0"), [1557.0])
+        ok, x, reason = score.grade(num_item(1.375, abs_tol=1e-9), "1,375")
+        self.assertTrue(ok)
+        self.assertEqual((x, reason), (1.375, "ok_decimal_comma"))
+        self.assertTrue(score.grade(num_item(1557.0, abs_tol=0.05), "1,557")[0])
+        self.assertFalse(score.grade(num_item(1.4, abs_tol=0.01), "1,375")[0])
 
     def test_abstain(self):
         it = {"id": "U", "category": "abstain", "answer": {"type": "abstain", "value": "UNKNOWN"}}
