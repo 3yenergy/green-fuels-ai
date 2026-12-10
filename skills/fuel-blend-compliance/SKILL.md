@@ -41,7 +41,7 @@ Any other pair is not supported. Say so and do not extrapolate from a different 
 
 - EN 590 limits FAME to 7.0 % (V/V). A diesel blend above B7 is not EN 590 diesel, whatever its density; B10 is covered by EN 16734 and B20 and B30 by EN 16709.
 - EN 590 does not cap paraffinic components such as HVO; they may be used in any proportion if the finished fuel meets the standard. Neat HVO is sold to EN 15940, not EN 590, because its density is below the EN 590 minimum.
-- The minimum density of EN 590 depends on the climate grade and the edition (EN 590:2025 lowered it for some grades). The tool uses 820 kg/m³. If a blend fails only on minimum density, check the grade and edition before calling it non-compliant.
+- EN 590:2025 Table 1 sets a density window of 815.0 to 845.0 kg/m³ at 15 °C for the temperate climate grades (the 2022 edition had a minimum of 820.0). The arctic classes in Table 4 allow 800.0 kg/m³, with a maximum of 845.0 for classes 0 and 1 and 840.0 for classes 2 to 4. The tool uses the Table 1 window; for an arctic grade, check against Table 4.
 - ASTM D7566 sets a maximum blend share for each annex: 50 vol% for HEFA-SPK (A2), FT-SPK (A1), FT-SPK/A (A4), ATJ-SPK (A5) and CHJ (A6); 10 vol% for SIP (A3) and HC-HEFA-SPK (A7). Freezing point does not blend linearly and must be measured.
 - Only density, viscosity and flash point are checked. A full specification has many more properties (cetane, sulfur, distillation, cold flow, oxidation stability, lubricity and others).
 
