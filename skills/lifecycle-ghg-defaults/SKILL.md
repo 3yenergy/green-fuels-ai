@@ -5,7 +5,7 @@ license: Apache-2.0
 compatibility: Needs network access to https://3yenergy.com (read-only API, no key) for lookups, and Python 3.8 or later. The calculations run offline. Works without the script if the 3Y Green Fuels MCP server is connected.
 metadata:
   author: 3Y Energy
-  version: "1.1"
+  version: "1.1.1"
   data-source: https://3yenergy.com/database/lifecycle
 ---
 
@@ -71,7 +71,7 @@ For one fuel, with no wind-assisted propulsion and no shore power:
 ## Rules
 
 - Do not present a range as a single value. If only the range is available, give the range and point to the table that holds the specific entry.
-- Name the edition. The database holds the CORSIA edition of June 2025; ICAO has published later revisions, so check the ICAO page for entries added since. RED values are from the text before its amendment by Directive (EU) 2023/2413.
+- Name the edition. The database holds the 9th edition of CORSIA document 06 (November 2026); its values for the pathways in the 7th edition (June 2025) are unchanged. ICAO revises the document about once a year, so check the ICAO page for entries added since. RED values are from the text before its amendment by Directive (EU) 2023/2413.
 - Default values are for reporting under each framework. They are not measurements of a particular batch, and certified actual values may replace them where the framework allows.
 - If a framework does not publish a value, say so rather than borrowing one from another framework. FuelEU Annex II prints N/A ("not available", so a certified actual value is needed) for the WtT of bio-hydrogen, e-ammonia and e-DME; a dash there means "not applicable".
 - RED II Annex VI totals for biomethane exclude compression for use as a transport fuel: add 3.3 gCO2e/MJ (typical) or 4.6 gCO2e/MJ (default) before comparing them with the listed savings.
