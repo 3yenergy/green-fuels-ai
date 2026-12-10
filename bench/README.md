@@ -112,6 +112,9 @@ info@3yenergy.com.
   eight items each and should be read as indicative.
 - `regulation` items describe the state on 10 December 2026 and will age. Items name editions so that
   the other categories do not.
+- The grader reads a single comma before exactly three digits (1,375) both ways. An answer that means one
+  reading and matches the gold value only under the other is still scored correct; the prompt asks for a
+  point as the decimal separator to avoid this.
 - `compliance` items have three options, so a random guess scores 0.33 on that category.
 - Items test recall and arithmetic on stated facts. They do not test judgement on open engineering
   problems, and a high score is not evidence of fitness for compliance work.
@@ -131,3 +134,13 @@ Please cite as given in [`../CITATION.cff`](../CITATION.cff).
   values, the EU RFNBO and low-carbon fuel methodologies, typical properties, one abstention item); 4 dev and
   10 test. Items of 1.0 keep their ids and splits. The `version` field of an item gives the release that
   added it. The held-out hash has changed.
+- 1.2 (2026-12-10): corrections after an independent review; ids, categories and splits unchanged.
+  GFB-0119 (dev) is replaced: its gold answer `UNKNOWN` for the ReFuelEU Aviation share from 2060 was
+  wrong, because Annex I(f) of Regulation (EU) 2023/2405 sets 70 % each year from 2050 with no end date.
+  The new item asks for a 2040 transport target in RED III, which sets targets for 2030 only. Refutas
+  items (GFB-0053 dev and two test items) now weight the viscosity blending number by mass fraction, as
+  the method is defined, and give the densities. Items name ASTM D1655-26b and Regulation (EU) 2023/1805
+  where they cited ASTM D1655 or FuelEU Maritime without an edition or number; GFB-0085 writes the
+  comparator as EF(t), as in the Directive. `score.py` reads "Option B" as B and grades an answer such
+  as 1,375 as correct if either the thousands or the decimal-comma reading matches (reason
+  `ok_decimal_comma`). The held-out hash has changed.

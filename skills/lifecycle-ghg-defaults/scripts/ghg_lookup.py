@@ -80,6 +80,10 @@ def show_lookup(data):
         print("\nComparability:")
         for c in data["comparability"]:
             print(f"- [{c.get('level')}] {c.get('text')}")
+    if data.get("notes"):
+        print("\nNotes on specific values:")
+        for n, text in enumerate(data["notes"], start=1):
+            print(f"{n}. {text.get('text', text) if isinstance(text, dict) else text}")
     if data.get("caveat"):
         print(f"\n{data['caveat']}")
     for s in data.get("sources") or []:
@@ -106,7 +110,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
     lk = sub.add_parser("lookup", help="framework default values from the 3Y API")
-    lk.add_argument("--framework", choices=["imo", "fueleu", "red", "corsia"])
+    lk.add_argument("--framework", choices=["imo", "fueleu", "red", "corsia", "eu-rfnbo"])
     lk.add_argument("--fuel", help="fuel key or name, e.g. methanol, lng, hvo, saf")
     lk.add_argument("--q", help="free-text filter, e.g. 'used cooking oil'")
     lk.add_argument("--json", action="store_true", help="print the raw API response")

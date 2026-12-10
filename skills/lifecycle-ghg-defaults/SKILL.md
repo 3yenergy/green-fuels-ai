@@ -1,17 +1,17 @@
 ---
 name: lifecycle-ghg-defaults
-description: Find and compare default life-cycle greenhouse gas values for marine, aviation and road fuels published by the IMO LCA Guidelines (MEPC.391(81)), FuelEU Maritime, EU RED II and ICAO CORSIA, and compute FuelEU well-to-wake intensity and percentage savings. Use for questions on well-to-tank or well-to-wake intensity, emission factors, methane slip, default GHG savings, CORSIA core LCA values, or any comparison of these numbers across frameworks.
+description: Find and compare default life-cycle greenhouse gas values for marine, aviation and road fuels published by the IMO LCA Guidelines (MEPC.391(81)), FuelEU Maritime, EU RED II, ICAO CORSIA and the EU methods for RFNBOs and low-carbon fuels, and compute FuelEU well-to-wake intensity and percentage savings. Use for questions on well-to-tank or well-to-wake intensity, emission factors, methane slip, default GHG savings, CORSIA core LCA values, or any comparison of these numbers across frameworks.
 license: Apache-2.0
 compatibility: Needs network access to https://3yenergy.com (read-only API, no key) for lookups, and Python 3.8 or later. The calculations run offline. Works without the script if the 3Y Green Fuels MCP server is connected.
 metadata:
   author: 3Y Energy
-  version: "1.0"
+  version: "1.1"
   data-source: https://3yenergy.com/database/lifecycle
 ---
 
 # Life-cycle GHG default values
 
-Four frameworks publish default life-cycle GHG values for fuels. Their numbers look alike but rest on different reference values, GWP sets and system boundaries, so most errors come from mixing them. This skill finds the right framework, gets the published values, and states the basis of every number it gives.
+Five frameworks publish default life-cycle GHG values or calculation inputs for fuels. Their numbers look alike but rest on different reference values, GWP sets and system boundaries, so most errors come from mixing them. This skill finds the right framework, gets the published values, and states the basis of every number it gives.
 
 ## Choose the framework first
 
@@ -21,6 +21,7 @@ Four frameworks publish default life-cycle GHG values for fuels. Their numbers l
 | IMO fuel pathways, the global marine LCA method | IMO LCA Guidelines (`imo`) | Resolution MEPC.391(81), Appendix 2; MEPC.1/Circ.926 |
 | Road and other transport biofuels in the EU | RED II (`red`) | Directive (EU) 2018/2001, Annexes V and VI |
 | Aviation fuels under the ICAO offsetting scheme | ICAO CORSIA (`corsia`) | ICAO document 06, CORSIA Default Life Cycle Emissions Values |
+| RFNBOs (e-fuels) and recycled carbon fuels; low-carbon fuels in the EU | EU methods (`eu-rfnbo`) | Delegated Regulations (EU) 2023/1185 (RFNBOs) and (EU) 2025/2359 (low-carbon fuels): inputs to the calculation, not default values for finished fuels |
 
 If the question does not say which framework applies and the answer differs between them, ask, or give the value for each framework with its basis.
 
@@ -31,10 +32,11 @@ If the question does not say which framework applies and the answer differs betw
    ```bash
    python scripts/ghg_lookup.py lookup --framework fueleu --fuel methanol
    python scripts/ghg_lookup.py lookup --framework corsia --q "used cooking oil"
+   python scripts/ghg_lookup.py lookup --framework eu-rfnbo --fuel ammonia
    python scripts/ghg_lookup.py lookup            # which fuels each framework covers
    ```
 
-   The database gives the range of the published values for each fuel and quantity, the document, edition, GWP basis and fossil reference. Where a framework publishes a single value (for example most fossil fuels in FuelEU and IMO), the value itself is returned. For a specific pathway entry, read the cited table in the official document and quote it with the table and row.
+   The database gives the range of the published values for each fuel and quantity, the document, edition, GWP basis and fossil reference, and notes on specific values (the script prints them; read them before quoting a value). Where a framework publishes a single value (for example most fossil fuels in FuelEU and IMO), the value itself is returned. For a specific pathway entry, read the cited table in the official document and quote it with the table and row.
 
 2. Calculate where needed, offline:
 
@@ -53,7 +55,7 @@ If the question does not say which framework applies and the answer differs betw
 ## Comparability rules
 
 - Fossil references differ: RED II uses 94 gCO2e/MJ for transport biofuels, FuelEU 91.16 gCO2e/MJ, and CORSIA 89 gCO2e/MJ for jet fuel. A percentage saving from one framework cannot be moved to another; convert to gCO2e/MJ first.
-- GWP sets differ: IMO uses IPCC AR5 (CH4 28, N2O 265); FuelEU and RED II use CH4 25 and N2O 298. Convert only when CH4 and N2O are given separately.
+- GWP sets differ: IMO and (EU) 2025/2359 (through Regulation (EU) 2020/1044) use IPCC AR5 (CH4 28, N2O 265); FuelEU, RED II and (EU) 2023/1185 use CH4 25 and N2O 298. Convert only when CH4 and N2O are given separately.
 - Boundaries differ: well-to-tank (WtT), tank-to-wake (TtW) and well-to-wake (WtW) values are not interchangeable. FuelEU adds methane slip on board, so its WtW for a biofuel differs from the RED value E.
 - CORSIA life-cycle emissions are the core value plus ILUC. RED totals exclude ILUC. Compare only CORSIA core values with RED totals, and say that the products differ.
 - Combustion factors (g per g fuel) and calorific values have the same definition in IMO and FuelEU, but some values differ, for example the LCV of LNG (0.0480 MJ/g in IMO, 0.0491 MJ/g in FuelEU) and the methane slip of LNG engines.
@@ -71,4 +73,5 @@ For one fuel, with no wind-assisted propulsion and no shore power:
 - Do not present a range as a single value. If only the range is available, give the range and point to the table that holds the specific entry.
 - Name the edition. The database holds the CORSIA edition of June 2025; ICAO has published later revisions, so check the ICAO page for entries added since. RED values are from the text before its amendment by Directive (EU) 2023/2413.
 - Default values are for reporting under each framework. They are not measurements of a particular batch, and certified actual values may replace them where the framework allows.
-- If a framework does not publish a value (for example FuelEU gives no WtT default for e-ammonia or e-DME), say so rather than borrowing one from another framework.
+- If a framework does not publish a value, say so rather than borrowing one from another framework. FuelEU Annex II prints N/A ("not available", so a certified actual value is needed) for the WtT of bio-hydrogen, e-ammonia and e-DME; a dash there means "not applicable".
+- RED II Annex VI totals for biomethane exclude compression for use as a transport fuel: add 3.3 gCO2e/MJ (typical) or 4.6 gCO2e/MJ (default) before comparing them with the listed savings.
