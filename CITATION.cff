@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this benchmark or these skills, please cite them as below."
+title: "Green Fuels AI: Green Fuels Bench and agent skills"
+version: "1.0"
+date-released: "2026-12-10"
+authors:
+  - name: "3Y Energy"
+    website: "https://3yenergy.com"
+    email: "info@3yenergy.com"
+repository-code: "https://github.com/3yenergy/green-fuels-ai"
+url: "https://3yenergy.com/database/api"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+keywords:
+  - benchmark
+  - large language models
+  - green fuels
+  - sustainable aviation fuel
+  - marine fuels
+  - life-cycle assessment
+  - fuel specifications
+  - agent skills

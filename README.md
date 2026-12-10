@@ -1,0 +1,42 @@
+# Green Fuels AI
+
+Open resources from [3Y Energy](https://3yenergy.com) for using AI models on green fuels questions:
+a benchmark that measures how accurately models answer them, and agent skills that help models answer
+them correctly with the 3Y Energy Green Fuels Database.
+
+| Folder | Contents |
+|---|---|
+| [`bench/`](bench/) | **Green Fuels Bench**: 120 questions on fuel specifications, regulations, blend calculations and default life-cycle GHG values; 40 public, 80 held out; programmatic grader |
+| [`skills/`](skills/) | Agent skills in the open `SKILL.md` format: fuel blend compliance check, and life-cycle GHG default values |
+
+## Related services
+
+The skills call the read-only interfaces of the 3Y Energy Green Fuels Database. No key is needed.
+
+- MCP server: `https://3yenergy.com/mcp`
+- REST API: `https://3yenergy.com/api/v1` ([OpenAPI description](https://3yenergy.com/api/v1/openapi.json))
+- Documentation: <https://3yenergy.com/database/api>
+
+## Quick start
+
+```bash
+git clone https://github.com/3yenergy/green-fuels-ai.git
+cd green-fuels-ai/bench
+python score.py --items data/dev.jsonl --self-check
+python ../skills/fuel-blend-compliance/scripts/blend_check.py --base diesel --green hvo --pct 30
+```
+
+Skills: copy a folder from `skills/` into the skills directory of an agent that supports the format
+(for Claude Code, `~/.claude/skills/` or `.claude/skills/` in a project; for the Claude apps, upload the
+folder as a ZIP file in the skills settings). See [`skills/README.md`](skills/README.md).
+
+## Licence
+
+- Code and skill instructions: Apache License 2.0 ([`LICENSE`](LICENSE)).
+- Benchmark items and data: CC BY 4.0 ([`LICENSE-DATA.md`](LICENSE-DATA.md)).
+- Values quoted from third-party sources (IMO, EU legislation, ICAO CORSIA, fuel standards and openly
+  licensed datasets) remain subject to the terms of those sources.
+
+## Citation
+
+See [`CITATION.cff`](CITATION.cff). Contact: info@3yenergy.com.

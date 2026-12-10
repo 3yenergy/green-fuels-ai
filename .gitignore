@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+report*.json
+predictions*.jsonl
+# Held-out items are never committed to this repository
+bench/data/test.jsonl
