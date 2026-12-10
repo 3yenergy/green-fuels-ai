@@ -6,7 +6,7 @@ them correctly with the 3Y Energy Green Fuels Database.
 
 | Folder | Contents |
 |---|---|
-| [`bench/`](bench/) | **Green Fuels Bench**: 134 questions on fuel specifications, regulations, blend calculations and default life-cycle GHG values; 44 public, 90 held out; programmatic grader |
+| [`bench/`](bench/) | **Green Fuels Bench**: 145 questions on fuel specifications, regulations, blend calculations and default life-cycle GHG values; 47 public, 98 held out; programmatic grader |
 | [`skills/`](skills/) | Agent skills in the open `SKILL.md` format: fuel blend compliance check, and life-cycle GHG default values |
 
 ## Related services
