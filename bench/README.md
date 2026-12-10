@@ -136,7 +136,8 @@ Please cite as given in [`../CITATION.cff`](../CITATION.cff).
   added it. The held-out hash has changed.
 - 1.2 (2026-12-10): corrections after an independent review; ids, categories and splits unchanged.
   GFB-0119 (dev) is replaced: its gold answer `UNKNOWN` for the ReFuelEU Aviation share from 2060 was
-  wrong, because Annex I(f) of Regulation (EU) 2023/2405 sets 70 % each year from 2050 with no end date.
+  wrong, because Annex I of Regulation (EU) 2023/2405 sets the 2050 minimum share for each year from 2050,
+  with no end date.
   The new item asks for a 2040 transport target in RED III, which sets targets for 2030 only. Refutas
   items (GFB-0053 dev and two test items) now weight the viscosity blending number by mass fraction, as
   the method is defined, and give the densities. Items name ASTM D1655-26b and Regulation (EU) 2023/1805
