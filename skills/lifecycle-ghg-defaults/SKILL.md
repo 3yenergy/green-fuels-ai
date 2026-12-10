@@ -55,7 +55,7 @@ If the question does not say which framework applies and the answer differs betw
 ## Comparability rules
 
 - Fossil references differ: RED II uses 94 gCO2e/MJ for transport biofuels, FuelEU 91.16 gCO2e/MJ, and CORSIA 89 gCO2e/MJ for jet fuel. A percentage saving from one framework cannot be moved to another; convert to gCO2e/MJ first.
-- GWP sets differ: IMO and (EU) 2025/2359 (through Regulation (EU) 2020/1044) use IPCC AR5 (CH4 28, N2O 265); FuelEU, RED II and (EU) 2023/1185 use CH4 25 and N2O 298. Convert only when CH4 and N2O are given separately.
+- GWP sets differ: IMO, ICAO CORSIA (LCA methodology, Version 7, Part II, section 1.4.2) and (EU) 2025/2359 (through Regulation (EU) 2020/1044) use IPCC AR5 (CH4 28, N2O 265); FuelEU, RED II and (EU) 2023/1185 use CH4 25 and N2O 298. Convert only when CH4 and N2O are given separately.
 - Boundaries differ: well-to-tank (WtT), tank-to-wake (TtW) and well-to-wake (WtW) values are not interchangeable. FuelEU adds methane slip on board, so its WtW for a biofuel differs from the RED value E.
 - CORSIA life-cycle emissions are the core value plus ILUC. RED totals exclude ILUC. Compare only CORSIA core values with RED totals, and say that the products differ.
 - Combustion factors (g per g fuel) and calorific values have the same definition in IMO and FuelEU, but some values differ, for example the LCV of LNG (0.0480 MJ/g in IMO, 0.0491 MJ/g in FuelEU) and the methane slip of LNG engines.
