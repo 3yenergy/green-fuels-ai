@@ -12,7 +12,8 @@ Examples:
   python ghg_lookup.py fueleu-wtw --wtt 18.5 --lcv 0.0491 --cf-co2 2.750 --cf-ch4 0 --cf-n2o 0.00011 --cslip 3.1
   python ghg_lookup.py saving --e 14.9 --comparator 94
 
-Frameworks: imo (IMO LCA Guidelines), fueleu (FuelEU Maritime), red (EU RED II), corsia (ICAO CORSIA).
+Frameworks: imo (IMO LCA Guidelines), fueleu (FuelEU Maritime), red (EU RED II), corsia (ICAO CORSIA),
+eu-rfnbo (EU methods for RFNBOs and recycled carbon fuels: (EU) 2023/1185 and (EU) 2025/2359).
 """
 import argparse
 import json

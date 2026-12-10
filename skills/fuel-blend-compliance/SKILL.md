@@ -5,7 +5,7 @@ license: Apache-2.0
 compatibility: Needs network access to https://3yenergy.com (read-only API, no key) and Python 3.8 or later. Works without the script if the 3Y Green Fuels MCP server is connected.
 metadata:
   author: 3Y Energy
-  version: "1.1"
+  version: "1.1.1"
   data-source: https://3yenergy.com/database
 ---
 
