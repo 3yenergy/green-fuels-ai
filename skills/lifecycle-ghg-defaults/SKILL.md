@@ -6,7 +6,7 @@ compatibility: Needs network access to https://3yenergy.com (read-only API, no k
 metadata:
   author: 3Y Energy
   version: "1.1.2"
-  data-source: https://3yenergy.com/database/lifecycle
+  data-source: https://3yenergy.com/database/standards#lifecycle
 ---
 
 # Life-cycle GHG default values
