@@ -15,7 +15,7 @@ The skills call the read-only interfaces of the 3Y Energy Green Fuels Database. 
 
 - MCP server: `https://3yenergy.com/mcp`
 - REST API: `https://3yenergy.com/api/v1` ([OpenAPI description](https://3yenergy.com/api/v1/openapi.json))
-- Documentation: <https://3yenergy.com/database/api>
+- Documentation: <https://3yenergy.com/database/developers>
 
 ## Quick start
 
