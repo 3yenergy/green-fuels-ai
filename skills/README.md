@@ -6,8 +6,8 @@ library only.
 
 | Skill | Use it for |
 |---|---|
-| [`fuel-blend-compliance`](fuel-blend-compliance/SKILL.md) | Predicting density, viscosity and flash point of HVO, FAME, n-butanol, PODE/OME or HEFA-SPK blends in diesel, marine gas oil or Jet A-1, checking them against EN 590, ISO 8217 DMA or ASTM D7566, and finding the largest compliant blend share |
-| [`lifecycle-ghg-defaults`](lifecycle-ghg-defaults/SKILL.md) | Finding default life-cycle GHG values from IMO, FuelEU Maritime, RED II and CORSIA, comparing them on a stated basis, and computing FuelEU well-to-wake intensity and percentage savings |
+| [`fuel-blend-compliance`](fuel-blend-compliance/SKILL.md) | Predicting density, viscosity, flash point, cetane number and lower heating value of HVO, FAME, n-butanol, PODE/OME or HEFA-SPK blends in diesel, marine gas oil or Jet A-1, from typical or the user's own pure-fuel values, checking them against EN 590, ISO 8217 DMA or ASTM D7566, and finding the range of compliant blend shares |
+| [`lifecycle-ghg-defaults`](lifecycle-ghg-defaults/SKILL.md) | Finding default life-cycle GHG values from IMO, FuelEU Maritime, RED II, CORSIA and the EU methods for RFNBOs and low-carbon fuels (ranges, and each published value with its table and row), comparing them on a stated basis, and computing FuelEU well-to-wake intensity and percentage savings |
 
 ## Installation
 

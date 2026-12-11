@@ -15,7 +15,7 @@ Examples:
   python ghg_lookup.py saving --e 14.9 --comparator 94
 
 Frameworks: imo (IMO LCA Guidelines), fueleu (FuelEU Maritime), red (EU RED II), corsia (ICAO CORSIA),
-eu-rfnbo (EU methods for RFNBOs and recycled carbon fuels: (EU) 2023/1185 and (EU) 2025/2359).
+eu-rfnbo (EU methods for RFNBOs and recycled carbon fuels, (EU) 2023/1185, and for low-carbon fuels, (EU) 2025/2359).
 """
 import argparse
 import json

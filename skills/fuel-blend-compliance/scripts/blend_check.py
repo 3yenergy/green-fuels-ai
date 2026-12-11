@@ -7,7 +7,13 @@ Examples:
   python blend_check.py --base diesel --green hvo --pct 30
   python blend_check.py --base mgo --green fame --max
   python blend_check.py --base jet --green saf --pct 40 --json
+  python blend_check.py --base diesel --green hvo --max --base-cetane 48 --green-cetane 75
+  python blend_check.py --base diesel --green fame --pct 10 --base-density 0.835 --green-cetane 52
   python blend_check.py --list
+
+Own pure-fuel values (optional, for either fuel): density g/mL at 15 °C; viscosity mm²/s at 40 °C
+(at -20 °C for jet fuel and SAF); flash point °C; cetane number; lower heating value MJ/kg; water
+mg/kg; acid value mg KOH/g. Values not given are the database's typical values.
 
 Fuel keys: base fuels diesel, mgo, jet; green fuels hvo, fame, butanol, pode, saf.
 Supported pairs: diesel or mgo with hvo, fame, butanol or pode; jet with saf.
@@ -21,7 +27,8 @@ import urllib.parse
 import urllib.request
 
 API = os.environ.get("GREEN_FUELS_API", "https://3yenergy.com/api/v1").rstrip("/")
-UA = "green-fuels-ai-skill/1.0 (+https://github.com/3yenergy/green-fuels-ai)"
+UA = "green-fuels-ai-skill/1.2 (+https://github.com/3yenergy/green-fuels-ai)"
+OWN = ("density", "viscosity", "flash", "cetane", "lhv", "water", "acid")
 
 
 def get(path, **params):
@@ -64,6 +71,9 @@ def show_predict(data):
                 lim = f"max {fmt(hi)}"
         print(f"{p['label']:<14}{fmt(p['value']):>10}  {p['unit']:<18}{lim:<20}{spec.get('status', '-'):<16}"
               f"{p.get('method') or ''}")
+        pv = p.get("perVolume")
+        if pv:
+            print(f"{'':<14}{fmt(pv.get('value')):>10}  {pv.get('unit', '')}")
         if p.get("typicalError"):
             print(f"    typical error: {p['typicalError']}")
         for w in p.get("warnings") or []:
@@ -83,15 +93,33 @@ def show_predict(data):
         print(sc.get("note", ""))
     for w in data.get("warnings") or []:
         print(f"note: {w.get('text', w) if isinstance(w, dict) else w}")
+    show_inputs(data)
     print(f"\n{data.get('disclaimer', '')}\nSource: {data.get('page', '')}")
+
+
+def show_inputs(data):
+    """Pure-fuel values the prediction used: supplied by the caller or typical values from the database."""
+    inp = data.get("inputs") or {}
+    for side in ("baseFuel", "greenFuel"):
+        vals = inp.get(side) or {}
+        supplied = [f"{k} {fmt(v.get('value'))}" for k, v in vals.items() if isinstance(v, dict) and v.get("origin") == "supplied"]
+        missing = [k for k, v in vals.items() if isinstance(v, dict) and v.get("origin") == "not available"]
+        if supplied:
+            print(f"{side}: supplied {', '.join(supplied)}; other values typical")
+        if missing:
+            print(f"{side}: no value in the database for {', '.join(missing)}")
 
 
 def show_max(data):
     print(data.get("summary", ""))
-    per = data.get("perPropertyMaxVolPct") or {}
-    for k, v in per.items():
-        print(f"  {k:<10} max {fmt(v)} vol%")
+    lo_per = data.get("perPropertyMinVolPct") or {}
+    for k, v in (data.get("perPropertyMaxVolPct") or {}).items():
+        lo = lo_per.get(k)
+        print(f"  {k:<10} " + (f"min {fmt(lo)} vol%, " if lo else "") + f"max {fmt(v)} vol%")
+    if "minCompliantVolPct" in data:
+        print(f"Compliant range: {fmt(data.get('minCompliantVolPct'))} to {fmt(data.get('maxCompliantVolPct'))} vol%")
     print(data.get("note", ""))
+    show_inputs(data)
     print(f"\n{data.get('disclaimer', '')}\nSource: {data.get('page', '')}")
 
 
@@ -104,18 +132,22 @@ def main():
     ap.add_argument("--max", action="store_true", help="find the largest blend share within the limits")
     ap.add_argument("--list", action="store_true", help="list fuels and supported pairs")
     ap.add_argument("--json", action="store_true", help="print the raw API response")
+    for side in ("base", "green"):
+        for k in OWN:
+            ap.add_argument(f"--{side}-{k}", type=float, metavar="X", help=f"own {k} value of the {side} fuel")
     a = ap.parse_args()
+    own = {f"{side}_{k}": getattr(a, f"{side}_{k}") for side in ("base", "green") for k in OWN}
 
     if a.list:
         res = get("fuels")
     elif a.max:
         if not (a.base and a.green):
             ap.error("--max needs --base and --green")
-        res = get("max-blend", base=a.base, green=a.green)
+        res = get("max-blend", base=a.base, green=a.green, **own)
     else:
         if not (a.base and a.green and a.pct is not None):
             ap.error("give --base, --green and --pct, or --max, or --list")
-        res = get("predict", base=a.base, green=a.green, pct=a.pct, months=a.months)
+        res = get("predict", base=a.base, green=a.green, pct=a.pct, months=a.months, **own)
 
     if a.json or a.list:
         print(json.dumps(res, ensure_ascii=False, indent=2))
