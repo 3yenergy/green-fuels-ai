@@ -5,7 +5,7 @@ license: Apache-2.0
 compatibility: Needs network access to https://3yenergy.com (read-only API, no key) and Python 3.8 or later. Works without the script if the 3Y Green Fuels MCP server is connected.
 metadata:
   author: 3Y Energy
-  version: "1.2.0"
+  version: "1.3.0"
   data-source: https://3yenergy.com/database
 ---
 
@@ -31,11 +31,10 @@ Any other pair is not supported. Say so and do not extrapolate from a different 
    ```bash
    python scripts/blend_check.py --base diesel --green hvo --pct 30
    python scripts/blend_check.py --base mgo --green fame --max
-   python scripts/blend_check.py --base diesel --green fame --pct 20 --months 6   # water and acid value after storage
    python scripts/blend_check.py --base diesel --green hvo --max --base-cetane 48 --green-cetane 75   # own values
    ```
 
-   Own values can be given for density (g/mL at 15 °C), viscosity (mm²/s at 40 °C, at −20 °C for jet fuel and SAF), flash point (°C), cetane number, lower heating value (MJ/kg), water (mg/kg) and acid value (mg KOH/g). The response lists which inputs were supplied and which are typical values.
+   Own values can be given for density (g/mL at 15 °C), viscosity (mm²/s at 40 °C, at −20 °C for jet fuel and SAF), flash point (°C), cetane number, and lower heating value (MJ/kg). The response lists which inputs were supplied and which are typical values.
 
 3. Apply the limits that the tool does not check (see below).
 4. Report each predicted value with its unit, the limit, the status and the method; give the overall verdict; state that the values are indicative; name the laboratory methods that would confirm them; cite `https://3yenergy.com/database` and the specification by name and edition.
@@ -59,7 +58,7 @@ When the user gives measured properties of the components, calculate with the sa
 - Largest share under a density limit: x_max = (ρ_limit − ρ_base) / (ρ_green − ρ_base).
 - Cetane number: linear by volume, CN_blend = x·CN_green + (1 − x)·CN_base. The smallest share that reaches a minimum is x_min = (CN_limit − CN_base) / (CN_green − CN_base).
 - Lower heating value: linear by mass, LHV_blend = w·LHV_green + (1 − w)·LHV_base in MJ/kg; per litre, multiply by the blend density in g/mL (kg/L) to get MJ/L.
-- Mass-based properties such as sulfur content, water content (mg/kg) and acid value (mg KOH/g) blend by mass fraction, not volume fraction.
+- Mass-based properties such as sulfur content, water content (mg/kg) and acid value (mg KOH/g) blend by mass fraction, not volume fraction. The tool does not predict water content or acid value: they depend on storage and handling (FAME takes up water and oxidises; PODE/OME hydrolyses), so use measured values of the blend and compare them with the limits of the standard.
 - Flash point does not blend linearly. Alcohols depress it strongly: in the tool, 1 vol% n-butanol already takes a typical marine gas oil below 60 °C. Use the tool, and recommend a measurement.
 
 ## Rules

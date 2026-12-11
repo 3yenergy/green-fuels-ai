@@ -12,8 +12,8 @@ Examples:
   python blend_check.py --list
 
 Own pure-fuel values (optional, for either fuel): density g/mL at 15 °C; viscosity mm²/s at 40 °C
-(at -20 °C for jet fuel and SAF); flash point °C; cetane number; lower heating value MJ/kg; water
-mg/kg; acid value mg KOH/g. Values not given are the database's typical values.
+(at -20 °C for jet fuel and SAF); flash point °C; cetane number; lower heating value MJ/kg. Values not given are the database's typical values.
+Predictions are for fresh fuel; water content, acid value and storage are not modelled.
 
 Fuel keys: base fuels diesel, mgo, jet; green fuels hvo, fame, butanol, pode, saf.
 Supported pairs: diesel or mgo with hvo, fame, butanol or pode; jet with saf.
@@ -27,8 +27,8 @@ import urllib.parse
 import urllib.request
 
 API = os.environ.get("GREEN_FUELS_API", "https://3yenergy.com/api/v1").rstrip("/")
-UA = "green-fuels-ai-skill/1.2 (+https://github.com/3yenergy/green-fuels-ai)"
-OWN = ("density", "viscosity", "flash", "cetane", "lhv", "water", "acid")
+UA = "green-fuels-ai-skill/1.3 (+https://github.com/3yenergy/green-fuels-ai)"
+OWN = ("density", "viscosity", "flash", "cetane", "lhv")
 
 
 def get(path, **params):
@@ -55,8 +55,7 @@ def fmt(v):
 
 def show_predict(data):
     b = data["blend"]
-    print(f"Blend: {b['greenVolPct']:g} vol% {b['greenFuelName']} in {b['baseFuelName']}"
-          + (f", after {b['storageMonths']:g} months of storage" if b.get("storageMonths") else ""))
+    print(f"Blend: {b['greenVolPct']:g} vol% {b['greenFuelName']} in {b['baseFuelName']} (fresh fuel)")
     print(f"{'Property':<14}{'Value':>10}  {'Unit':<18}{'Limit':<20}{'Status':<16}Method")
     for p in data["properties"]:
         spec = p.get("specification") or {}
@@ -128,7 +127,6 @@ def main():
     ap.add_argument("--base", help="base fuel: diesel, mgo or jet")
     ap.add_argument("--green", help="green fuel: hvo, fame, butanol, pode or saf")
     ap.add_argument("--pct", type=float, help="green fuel share, vol%% (0 to 100)")
-    ap.add_argument("--months", type=float, help="storage time in months (affects water and acid value only)")
     ap.add_argument("--max", action="store_true", help="find the largest blend share within the limits")
     ap.add_argument("--list", action="store_true", help="list fuels and supported pairs")
     ap.add_argument("--json", action="store_true", help="print the raw API response")
@@ -147,7 +145,7 @@ def main():
     else:
         if not (a.base and a.green and a.pct is not None):
             ap.error("give --base, --green and --pct, or --max, or --list")
-        res = get("predict", base=a.base, green=a.green, pct=a.pct, months=a.months, **own)
+        res = get("predict", base=a.base, green=a.green, pct=a.pct, **own)
 
     if a.json or a.list:
         print(json.dumps(res, ensure_ascii=False, indent=2))
