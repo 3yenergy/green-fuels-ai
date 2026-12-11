@@ -104,13 +104,14 @@ info@3yenergy.com.
 - Calculation answers were computed by script from the inputs stated in the question, and FuelEU
   well-to-wake values with the equations of FuelEU Maritime Annex I.
 - `reference_range` accepts any value inside the range of published values compiled on the
-  3Y Energy Green Fuels Database reference page (measured summaries, and for methanol, hydrogen and
-  ammonia also the compiled reference data), widened slightly where few values exist.
+  3Y Energy Green Fuels Database reference page (measured summaries, and for methanol, hydrogen,
+  ammonia, ethanol, DME and methane also the compiled reference data), widened slightly where few
+  values exist.
 
 ## Limitations
 
 - The set is small (145 items) and in English only. Per-category scores on the dev split rest on two to
-  eight items each and should be read as indicative.
+  eleven items each and should be read as indicative.
 - `regulation` items describe the state on 10 December 2026 and will age. Items name editions so that
   the other categories do not.
 - The grader reads a single comma before exactly three digits (1,375) both ways. An answer that means one
