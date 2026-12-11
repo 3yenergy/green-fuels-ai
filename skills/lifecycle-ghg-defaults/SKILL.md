@@ -5,7 +5,7 @@ license: Apache-2.0
 compatibility: Needs network access to https://3yenergy.com (read-only API, no key) for lookups, and Python 3.8 or later. The calculations run offline. Works without the script if the 3Y Green Fuels MCP server is connected.
 metadata:
   author: 3Y Energy
-  version: "1.2.0"
+  version: "1.2.1"
   data-source: https://3yenergy.com/database/standards#lifecycle
 ---
 
@@ -77,3 +77,5 @@ For one fuel, with no wind-assisted propulsion and no shore power:
 - Default values are for reporting under each framework. They are not measurements of a particular batch, and certified actual values may replace them where the framework allows.
 - If a framework does not publish a value, say so rather than borrowing one from another framework. FuelEU Annex II prints N/A ("not available", so a certified actual value is needed) for the WtT of bio-hydrogen, e-ammonia and e-DME; a dash there means "not applicable".
 - RED II Annex VI totals for biomethane exclude compression for use as a transport fuel: add 3.3 gCO2e/MJ (typical) or 4.6 gCO2e/MJ (default) before comparing them with the listed savings.
+- FuelEU Annex II prints the LCV, WtT and combustion factors of LNG, Bio-LNG and e-LNG once for all four LNG engine classes; only the methane slip differs by engine. For biofuels the LCV and WtT are rules, not numbers: the LCV from Annex III of Directive (EU) 2018/2001 and WtT = E − Cf CO2/LCV, with E from that Directive.
+- CORSIA core values come with correction values in the pathway specifications (for example when hydrogen or process heat is produced from coal); the entries carry them in `feedstockOrProcess`. Add a correction only when its condition applies. Core values of Table 4 marked [ILUC #.#] may be combined only with the ILUC values named, and the entries carry these codes in `applicability`.
