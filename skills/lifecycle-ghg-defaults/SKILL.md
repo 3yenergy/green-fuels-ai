@@ -5,7 +5,7 @@ license: Apache-2.0
 compatibility: Needs network access to https://3yenergy.com (read-only API, no key) for lookups, and Python 3.8 or later. The calculations run offline. Works without the script if the 3Y Green Fuels MCP server is connected.
 metadata:
   author: 3Y Energy
-  version: "1.1.2"
+  version: "1.2.0"
   data-source: https://3yenergy.com/database/standards#lifecycle
 ---
 
@@ -27,16 +27,18 @@ If the question does not say which framework applies and the answer differs betw
 
 ## Steps
 
-1. Look up the values. With the 3Y MCP server connected, call `get_lifecycle_ghg_defaults`. Otherwise:
+1. Look up the values. With the 3Y MCP server connected, call `get_lifecycle_ghg_entries` for the individual published values of one pathway, and `get_lifecycle_ghg_defaults` for ranges and framework parameters. Otherwise:
 
    ```bash
    python scripts/ghg_lookup.py lookup --framework fueleu --fuel methanol
    python scripts/ghg_lookup.py lookup --framework corsia --q "used cooking oil"
    python scripts/ghg_lookup.py lookup --framework eu-rfnbo --fuel ammonia
    python scripts/ghg_lookup.py lookup            # which fuels each framework covers
+   python scripts/ghg_lookup.py entries --framework corsia --fuel "used cooking oil" --quantity core
+   python scripts/ghg_lookup.py entries --framework fueleu --fuel methanol --quantity well-to-tank
    ```
 
-   The database gives the range of the published values for each fuel and quantity, the document, edition, GWP basis and fossil reference, and notes on specific values (the script prints them; read them before quoting a value). Where a framework publishes a single value (for example most fossil fuels in FuelEU and IMO), the value itself is returned. For a specific pathway entry, read the cited table in the official document and quote it with the table and row.
+   The database gives the range of the published values for each fuel and quantity, the document, edition, GWP basis and fossil reference, and notes on specific values (the script prints them; read them before quoting a value). `entries` returns each published value on its own, with the table and row it comes from, the document edition and the date it was last compared with the source. Quote the value with its entry id, table and row.
 
 2. Calculate where needed, offline:
 
@@ -70,7 +72,7 @@ For one fuel, with no wind-assisted propulsion and no shore power:
 
 ## Rules
 
-- Do not present a range as a single value. If only the range is available, give the range and point to the table that holds the specific entry.
+- Do not present a range as a single value. Use `entries` for the value of one pathway; if a pathway is not in the database, say so and point to the table that would hold it.
 - Name the edition. The database holds the 9th edition of CORSIA document 06 (November 2026); its values for the pathways in the 7th edition (June 2025) are unchanged. ICAO revises the document about once a year, so check the ICAO page for entries added since. RED values are from the text before its amendment by Directive (EU) 2023/2413.
 - Default values are for reporting under each framework. They are not measurements of a particular batch, and certified actual values may replace them where the framework allows.
 - If a framework does not publish a value, say so rather than borrowing one from another framework. FuelEU Annex II prints N/A ("not available", so a certified actual value is needed) for the WtT of bio-hydrogen, e-ammonia and e-DME; a dash there means "not applicable".
