@@ -8,6 +8,8 @@ Examples:
   python ghg_lookup.py lookup --framework fueleu --fuel methanol
   python ghg_lookup.py lookup --framework corsia --q "used cooking oil"
   python ghg_lookup.py lookup                       # fuels covered by each framework
+  python ghg_lookup.py entries --framework corsia --fuel "used cooking oil" --quantity core
+  python ghg_lookup.py entries --id ghg-0060
   python ghg_lookup.py fueleu-wtw --wtt 14.4 --lcv 0.0427 --cf-co2 3.206 --cf-ch4 0.00005 --cf-n2o 0.00018
   python ghg_lookup.py fueleu-wtw --wtt 18.5 --lcv 0.0491 --cf-co2 2.750 --cf-ch4 0 --cf-n2o 0.00011 --cslip 3.1
   python ghg_lookup.py saving --e 14.9 --comparator 94
@@ -107,6 +109,28 @@ def fueleu_wtw(wtt, lcv, cf_co2, cf_ch4, cf_n2o, cslip=0.0):
     return wtt + ttw, ttw
 
 
+def show_entries(data):
+    entries = [data["entry"]] if "entry" in data else data.get("entries", [])
+    if not entries:
+        print("No matching entries.")
+    for e in entries:
+        val = e.get("valueAsPrinted") if e.get("value") is None else e.get("value")
+        parts = [e.get("pathway") or e.get("fuel"), e.get("feedstockOrProcess"), e.get("region"), e.get("conversion")]
+        print(f"- {e['id']} [{e['framework']}] {' | '.join(p for p in parts if p)}")
+        print(f"    {e['quantity']}: {val} {e.get('unit') or ''}".rstrip())
+        print(f"    {e['location']}; last compared with the source {e.get('lastConfirmed')}")
+        for k in ("boundary", "gwp", "applicability", "note"):
+            if e.get(k):
+                print(f"    {k}: {e[k]}")
+    docs = data.get("documents") or {}
+    if docs:
+        print("\nDocuments:")
+        for d in docs.values():
+            print(f"- {d.get('document')}; {d.get('edition')}")
+    if data.get("nextOffset") is not None:
+        print(f"\n{data.get('total')} matches; more with --offset {data['nextOffset']}")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -115,6 +139,16 @@ def main():
     lk.add_argument("--fuel", help="fuel key or name, e.g. methanol, lng, hvo, saf")
     lk.add_argument("--q", help="free-text filter, e.g. 'used cooking oil'")
     lk.add_argument("--json", action="store_true", help="print the raw API response")
+    en = sub.add_parser("entries", help="individual published values with table and row, from the 3Y API")
+    en.add_argument("--id", help="entry id, e.g. ghg-0060")
+    en.add_argument("--framework", choices=["imo", "fueleu", "red", "corsia", "eu-rfnbo"])
+    en.add_argument("--fuel", help="fuel, pathway or feedstock words, e.g. 'used cooking oil'")
+    en.add_argument("--quantity", help="e.g. well-to-tank, core, ILUC, 'Cf CO2', slip")
+    en.add_argument("--region", help="CORSIA region, e.g. USA, Brazil, Global")
+    en.add_argument("--q", help="free-text filter")
+    en.add_argument("--limit", type=int, default=50)
+    en.add_argument("--offset", type=int, default=0)
+    en.add_argument("--json", action="store_true", help="print the raw API response")
     fw = sub.add_parser("fueleu-wtw", help="FuelEU Maritime well-to-wake intensity of one fuel")
     fw.add_argument("--wtt", type=float, required=True, help="WtT factor, gCO2e/MJ")
     fw.add_argument("--lcv", type=float, required=True, help="lower calorific value, MJ/g")
@@ -134,6 +168,16 @@ def main():
             print(json.dumps(res, ensure_ascii=False, indent=2))
         else:
             show_lookup(res.get("data", res))
+    elif a.cmd == "entries":
+        if a.id:
+            res = get(f"lifecycle/entries/{urllib.parse.quote(a.id)}")
+        else:
+            res = get("lifecycle/entries", framework=a.framework, fuel=a.fuel, quantity=a.quantity,
+                      region=a.region, q=a.q, limit=a.limit, offset=a.offset or None)
+        if a.json:
+            print(json.dumps(res, ensure_ascii=False, indent=2))
+        else:
+            show_entries(res.get("data", res))
     elif a.cmd == "fueleu-wtw":
         wtw, ttw = fueleu_wtw(a.wtt, a.lcv, a.cf_co2, a.cf_ch4, a.cf_n2o, a.cslip)
         print(f"TtW {ttw:.2f} gCO2e/MJ; WtW {wtw:.2f} gCO2e/MJ "
