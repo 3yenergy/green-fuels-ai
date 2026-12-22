@@ -9,13 +9,15 @@ Examples:
   python ghg_lookup.py lookup --framework corsia --q "used cooking oil"
   python ghg_lookup.py lookup                       # fuels covered by each framework
   python ghg_lookup.py entries --framework corsia --fuel "used cooking oil" --quantity core
+  python ghg_lookup.py entries --framework cn-electricity
   python ghg_lookup.py entries --id ghg-0060
   python ghg_lookup.py fueleu-wtw --wtt 14.4 --lcv 0.0427 --cf-co2 3.206 --cf-ch4 0.00005 --cf-n2o 0.00018
   python ghg_lookup.py fueleu-wtw --wtt 18.5 --lcv 0.0491 --cf-co2 2.750 --cf-ch4 0 --cf-n2o 0.00011 --cslip 3.1
   python ghg_lookup.py saving --e 14.9 --comparator 94
 
 Frameworks: imo (IMO LCA Guidelines), fueleu (FuelEU Maritime), red (EU RED II), corsia (ICAO CORSIA),
-eu-rfnbo (EU methods for RFNBOs and recycled carbon fuels, (EU) 2023/1185, and for low-carbon fuels, (EU) 2025/2359).
+eu-rfnbo (EU methods for RFNBOs and recycled carbon fuels, (EU) 2023/1185, and for low-carbon fuels, (EU) 2025/2359),
+cn-electricity (China's 2024 electricity carbon footprint factors), greet (R&D GREET 2024, US model results).
 """
 import argparse
 import json
@@ -27,6 +29,8 @@ import urllib.request
 
 API = os.environ.get("GREEN_FUELS_API", "https://3yenergy.com/api/v1").rstrip("/")
 UA = "green-fuels-ai-skill/1.0 (+https://github.com/3yenergy/green-fuels-ai)"
+
+FRAMEWORKS = ["imo", "fueleu", "red", "corsia", "eu-rfnbo", "cn-electricity", "greet"]
 
 # FuelEU Maritime Annex I refers to Directive (EU) 2018/2001, Annex V Part C point 4.
 FUELEU_GWP_CH4 = 25
@@ -135,13 +139,13 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
     lk = sub.add_parser("lookup", help="framework default values from the 3Y API")
-    lk.add_argument("--framework", choices=["imo", "fueleu", "red", "corsia", "eu-rfnbo"])
+    lk.add_argument("--framework", choices=FRAMEWORKS)
     lk.add_argument("--fuel", help="fuel key or name, e.g. methanol, lng, hvo, saf")
     lk.add_argument("--q", help="free-text filter, e.g. 'used cooking oil'")
     lk.add_argument("--json", action="store_true", help="print the raw API response")
     en = sub.add_parser("entries", help="individual published values with table and row, from the 3Y API")
     en.add_argument("--id", help="entry id, e.g. ghg-0060")
-    en.add_argument("--framework", choices=["imo", "fueleu", "red", "corsia", "eu-rfnbo"])
+    en.add_argument("--framework", choices=FRAMEWORKS)
     en.add_argument("--fuel", help="fuel, pathway or feedstock words, e.g. 'used cooking oil'")
     en.add_argument("--quantity", help="e.g. well-to-tank, core, ILUC, 'Cf CO2', slip")
     en.add_argument("--region", help="CORSIA region, e.g. USA, Brazil, Global")
