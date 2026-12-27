@@ -1,0 +1,702 @@
+[
+  {
+    "id": "GFB-0001",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0002",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0003",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0004",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0005",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0006",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0007",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0008",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0009",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0010",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0011",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0012",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0013",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0014",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0015",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0016",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0017",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0018",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0019",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0020",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0021",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0022",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0023",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0024",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0025",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0026",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0027",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0028",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0029",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0030",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0031",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0032",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0033",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0034",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0035",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0036",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0037",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0038",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0039",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0040",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0041",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0042",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0043",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0044",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0045",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0046",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0047",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0048",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0049",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0050",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0051",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0052",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0053",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0054",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0055",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0056",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0057",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0058",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0059",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0060",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0061",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0062",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0063",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0064",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0065",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0066",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0067",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0068",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0069",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0070",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0071",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0072",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0073",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0074",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0075",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0076",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0077",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0078",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0079",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0080",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0081",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0082",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0083",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0084",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0085",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0086",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0087",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0088",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0089",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0090",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0091",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0092",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0093",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0094",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0095",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0096",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0097",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0098",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0099",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0100",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0101",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0102",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0103",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0104",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0105",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0106",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0107",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0108",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0109",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0110",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0111",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0112",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0114",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0116",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0117",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0118",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0119",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0120",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0121",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0122",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0123",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0124",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0125",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0126",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0127",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0128",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0129",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0130",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0131",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0132",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0133",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0136",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0137",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0138",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0139",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0140",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0141",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0142",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0143",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  },
+  {
+    "id": "GFB-0144",
+    "retired_in": "1.0",
+    "reason": "not carried into release 1.0"
+  }
+]

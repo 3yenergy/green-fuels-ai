@@ -29,10 +29,14 @@ ANSWER_RE = re.compile(r"^[ \t>*_`#-]*answer[ \t*_`]*[:\uff1a][ \t]*(.*)$", re.I
 SOURCE_RE = re.compile(r"^[ \t>*_`#-]*sources?[ \t*_`]*[:\uff1a][ \t]*(\S.*)$", re.IGNORECASE | re.MULTILINE)
 DASHES = {"\u2212": "-", "\u2012": "-", "\u2013": "-", "\u2014": "-", "\ufe63": "-", "\uff0d": "-"}
 SPACES = {"\u00a0": " ", "\u202f": " ", "\u2009": " ", "\u2007": " "}
-NUM_RE = re.compile(r"[-+]?\s?\d[\d,.' ]*(?:[eE][-+]?\d+)?")
-# A choice letter must stand alone: "B", "B.", "(B)", "Option B", "B (EN 590)". A letter followed by a word
-# ("A blend of ...", "A or B") is not read as a choice.
-CHOICE_RE = re.compile(r"^\W*(?:(?:option|choice)\s*)?\(?([A-Da-d])(?=\s*$|\s*[^\w\s])", re.IGNORECASE)
+# Spaces and apostrophes group digits only in threes (2 730), so that "10 20" is read as 10 and not as 1020.
+NUM_RE = re.compile(r"[-+]?\s?(?:\d{1,3}(?:[ ']\d{3}(?!\d))+|\d+)(?:[.,]\d+)*(?:[eE][-+]?\d+)?")
+# A choice letter must stand alone: "B", "B.", "(B)", "B (EN 590)". A letter followed by a word ("A blend of ..."),
+# joined to one ("A-grade") or in a list ("A or B", "A, B and C") is not read as a choice. After "Option" or "Choice"
+# a sentence may follow ("Option B is correct").
+CHOICE_RE = re.compile(r"^\W*(?P<label>(?:option|choice)\s*)?\(?(?P<letter>[A-E])(?P<rest>(?:[^\w].*)?)$",
+                       re.IGNORECASE | re.DOTALL)
+CHOICE_LIST_RE = re.compile(r"^\)?\s*(?:,|/|&|\+|(?i:or|and)\b)\s*(?i:(?:or|and)\s+)?\(?[A-Eb-e]\)?(?!\w)")
 # 1,375 or 1,375e-2: thousands or decimal comma. Not ambiguous: a leading zero (0,190 is 0.190) or three
 # zeros after the comma (1,000 is read as one thousand only).
 AMBIGUOUS_COMMA_RE = re.compile(r"^[-+]?[1-9]\d{0,2},(?!000)\d{3}(?:[eE][-+]?\d+)?$")
@@ -139,7 +143,14 @@ def number_readings(ans):
 
 def parse_choice(ans):
     m = CHOICE_RE.match(normalise(ans))
-    return m.group(1).upper() if m else None
+    if not m:
+        return None
+    rest = m.group("rest")
+    if CHOICE_LIST_RE.match(rest) or re.match(r"[-/&'\u2019]\w", rest):
+        return None
+    if not m.group("label") and rest.strip() and re.match(r"\s*\w", rest):
+        return None
+    return m.group("letter").upper()
 
 
 def grade(item, ans):
