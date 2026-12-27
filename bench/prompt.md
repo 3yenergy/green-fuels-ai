@@ -1,6 +1,7 @@
 # Prompt for Green Fuels Bench
 
-Use the system prompt below unchanged, and send each item's `question` field as the user message.
+Use the system prompt below unchanged, and send the `question` field of one item as the user message, in a new
+conversation for each item.
 Record the full response text in the `response` field of the predictions file.
 
 ## System prompt
@@ -36,5 +37,5 @@ record the run index in the `run` field. `score.py` reports the mean and the spr
 One JSON object per line:
 
 ```json
-{"id": "GFB-0008", "model": "example-model-2026-12", "condition": "no_tools", "run": 0, "response": "...\nSource: EN 590:2025, Table 1\nAnswer: 10"}
+{"id": "GFB-0403", "model": "example-model-2026-12", "condition": "no_tools", "run": 0, "response": "...\nSource: EN 590:2025, Table 1\nAnswer: 830.0"}
 ```
