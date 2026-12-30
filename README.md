@@ -9,6 +9,12 @@ them correctly with the 3Y Energy Green Fuels Database.
 | [`bench/`](bench/) | **Green Fuels Bench 1.0**: 120 questions from practice on fuel specifications, blending, fuel selection, regulations and GHG accounting; 60 public, 60 held out; programmatic grader |
 | [`skills/`](skills/) | Agent skills in the open `SKILL.md` format: fuel blend compliance check, and life-cycle GHG default values |
 
+## Report
+
+[Green Fuels Bench 1.0: A Benchmark of Large Language Models for Fuel Specifications and Carbon Accounting](https://3yenergy.com/reports/Green_Fuels_Bench_1.0.pdf)
+(3Y Energy, 1 January 2027). A copy is in this repository:
+[`bench/report/Green_Fuels_Bench_1.0.pdf`](bench/report/Green_Fuels_Bench_1.0.pdf).
+
 ## Related services
 
 The skills call the read-only interfaces of the 3Y Energy Green Fuels Database. No key is needed.
@@ -34,6 +40,8 @@ folder as a ZIP file in the skills settings). See [`skills/README.md`](skills/RE
 
 - Code and skill instructions: Apache License 2.0 ([`LICENSE`](LICENSE)).
 - Benchmark items and data: CC BY 4.0 ([`LICENSE-DATA.md`](LICENSE-DATA.md)).
+- The report (`bench/report/`) is not covered by these two licences. Product names and logos in it belong to their
+  owners.
 - Values quoted from third-party sources (IMO, EU legislation, ICAO CORSIA, fuel standards and openly
   licensed datasets) remain subject to the terms of those sources.
 
