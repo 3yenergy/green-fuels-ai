@@ -9,6 +9,9 @@ them correctly with the 3Y Energy Green Fuels Database.
 | [`bench/`](bench/) | **Green Fuels Bench 1.0**: 120 questions from practice on fuel specifications, blending, fuel selection, regulations and GHG accounting; 60 public, 60 held out; programmatic grader |
 | [`skills/`](skills/) | Agent skills in the open `SKILL.md` format: fuel blend compliance check, and life-cycle GHG default values |
 
+The 60 public items are also available as a dataset on Hugging Face:
+[`3yenergy/green-fuels-bench`](https://huggingface.co/datasets/3yenergy/green-fuels-bench).
+
 ## Report
 
 [Green Fuels Bench 1.0: A Benchmark of Large Language Models for Fuel Specifications and Carbon Accounting](https://3yenergy.com/reports/Green_Fuels_Bench_1.0.pdf)
