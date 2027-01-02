@@ -1,16 +1,19 @@
 # Green Fuels AI
 
 Open resources from [3Y Energy](https://3yenergy.com) for using AI models on green fuels questions:
-a benchmark that measures how accurately models answer them, and agent skills that help models answer
-them correctly with the 3Y Energy Green Fuels Database.
+a benchmark that measures how accurately models answer them, agent skills that help models answer
+them correctly with the 3Y Energy Green Fuels Database, and the final test of a model that predicts fuel
+properties from molecular structure.
 
 | Folder | Contents |
 |---|---|
 | [`bench/`](bench/) | **Green Fuels Bench 1.0**: 120 questions from practice on fuel specifications, blending, fuel selection, regulations and GHG accounting; 60 public, 60 held out; programmatic grader |
 | [`skills/`](skills/) | Agent skills in the open `SKILL.md` format: fuel blend compliance check, and life-cycle GHG default values |
+| [`fuelcompass/`](fuelcompass/) | **FuelCompass**: final test of a model that predicts six fuel properties of novel molecules; 720 questions, 583 measured values, predictions of four models and the scoring program |
 
 The 60 public items are also available as a dataset on Hugging Face:
-[`3yenergy/green-fuels-bench`](https://huggingface.co/datasets/3yenergy/green-fuels-bench).
+[`3yenergy/green-fuels-bench`](https://huggingface.co/datasets/3yenergy/green-fuels-bench). The FuelCompass files are
+there as [`3yenergy/fuelcompass-final-test`](https://huggingface.co/datasets/3yenergy/fuelcompass-final-test).
 
 ## Report
 
@@ -41,8 +44,10 @@ folder as a ZIP file in the skills settings). See [`skills/README.md`](skills/RE
 
 ## Licence
 
-- Code and skill instructions: Apache License 2.0 ([`LICENSE`](LICENSE)).
-- Benchmark items and data: CC BY 4.0 ([`LICENSE-DATA.md`](LICENSE-DATA.md)).
+- Code, including the scoring programs, and skill instructions: Apache License 2.0 ([`LICENSE`](LICENSE)).
+- Benchmark items and data, and the questions and predictions of FuelCompass: CC BY 4.0 ([`LICENSE-DATA.md`](LICENSE-DATA.md)).
+- Measured values in `fuelcompass/`: terms of their sources, given for each value
+  ([`fuelcompass/README.md`](fuelcompass/README.md)).
 - The report (`bench/report/`) is not covered by these two licences. Product names and logos in it belong to their
   owners.
 - Values quoted from third-party sources (IMO, EU legislation, ICAO CORSIA, fuel standards and openly
@@ -50,4 +55,4 @@ folder as a ZIP file in the skills settings). See [`skills/README.md`](skills/RE
 
 ## Citation
 
-See [`CITATION.cff`](CITATION.cff). Contact: info@3yenergy.com.
+See [`CITATION.cff`](CITATION.cff), and for FuelCompass [`fuelcompass/README.md`](fuelcompass/README.md). Contact: info@3yenergy.com.

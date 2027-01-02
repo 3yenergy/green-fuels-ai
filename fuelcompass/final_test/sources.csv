@@ -1,0 +1,17 @@
+source,properties,questions,terms_class,terms,reference,link
+LG-Transformer database,"density, viscosity, heating value, cetane number",226,open,CC BY 4.0,"Zhang et al. (2026), LG-Transformer database",10.6084/m9.figshare.29571449
+NIST ThermoML,"density, viscosity, heating value",85,open,US government work; terms of NIST,NIST ThermoML Archive,10.18434/mds2-2422
+NIST mds2-2962,viscosity,9,open,US government work; terms of NIST,"Bilodeau et al. (2023), viscosity of binary liquid mixtures, pure end points",10.18434/mds2-2962
+NIST Bartlesville reports,heating value,4,open,US government work; terms of NIST,NIST / NIPER Bartlesville data publications,10.18434 (one DOI per compound)
+Chew 2024 collection,viscosity,51,open,CC BY + CC0,"Chew et al. (2024), J. Cheminform. 16, 31, additional file 2",10.1186/s13321-024-00820-5
+Sandia cycloalkane study 2022,"density, viscosity, flash point, heating value",6,open,CC BY 4.0,"Front. Energy Res., data sheet 1",10.3389/fenrg.2021.771697
+Sun 2020 compilation,flash point,116,open,MIT (repository uw-cmg/MoleProp),"Sun et al. (2020), Mol. Inf.",10.1002/minf.201900101
+YSI database 2018,YSI,86,open,MIT (repository pstjohn/ysi-fragment-prediction),"Das et al. (2018), Combust. Flame 190, 349-364",10.1016/j.combustflame.2017.12.005
+Panwar 2023,"density, viscosity",59,non-commercial or not stated,CC BY-NC 4.0,"Panwar et al. (2023), J. Chem. Inf. Model., table S2; original: API Research Project 42",10.1021/acs.jcim.3c00231
+Goussard 2020 collection,viscosity,6,non-commercial or not stated,CC BY-NC 4.0,"Collection of Goussard et al. (2020), read from the supplement of the article given",10.1021/acssuschemeng.1c00841
+Yale YSI collection 2024,YSI,34,non-commercial or not stated,CC BY-NC 4.0,"Yale list of measured YSI, read from the supplement of the article given",10.1021/acsomega.5c08720
+Schweidtmann 2020,cetane number,9,non-commercial or not stated,CC BY-NC 4.0,"Schweidtmann et al. (2020), Energy Fuels, supplement",10.1021/acs.energyfuels.0c01533
+NAWCWD China Lake supplements,"density, viscosity, flash point, heating value",15,non-commercial or not stated,CC BY-NC 4.0,"Harvey group, supplements of four articles",10.1021/acssuschemeng.2c05297; 10.1021/acs.energyfuels.4c03203; 10.1021/acs.energyfuels.0c00274; 10.1021/acs.energyfuels.1c04271
+NAWCWD China Lake papers,"heating value, cetane number",5,non-commercial or not stated,no licence for the data,"Harvey et al. (2014), Phys. Chem. Chem. Phys. 16, 9448; Harrison and Harvey (2017), Sustainable Energy Fuels",
+CNpred,cetane number,7,non-commercial or not stated,no licence stated,Collection CN_merged_210831 of CNpred,github.com/BioE-KimLab/CNpred
+Serat 2017,flash point,2,non-commercial or not stated,no licence stated,"Serat et al. (2017), experimental flash points of DIPPR",

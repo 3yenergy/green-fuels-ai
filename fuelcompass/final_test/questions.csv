@@ -1,0 +1,721 @@
+id,property,unit,group,hard,new,scored,smiles,inchikey14,name,formula,carbon_number,family,temperature_K,answer,source
+Q001,density,g/mL,ordinary,False,False,True,CCCCC,OFBQJSOFQDEBGM,pentane,C5H12,5,alkane,293.15,open,NIST ThermoML
+Q002,density,g/mL,ordinary,False,False,True,CCCC(C)(C)C,CXOWYJMDMMMMJO,"2,2-dimethylpentane",C7H16,7,alkane,293.15,open,LG-Transformer database
+Q003,density,g/mL,ordinary,False,False,True,CCC(C)C(CC)CC,OKCRKWVABWILDR,3-ethyl-4-methylhexane,C9H20,9,alkane,293.15,open,LG-Transformer database
+Q004,density,g/mL,ordinary,False,False,True,CCCCC(CC)CCC,NRJUFUBKIFIKFI,4-ethyloctane,C10H22,10,alkane,293.15,open,LG-Transformer database
+Q005,density,g/mL,ordinary,False,False,True,CCCCCCCC(C)C,SGVYKUFIHHTIFL,2-methylnonane,C10H22,10,alkane,293.15,open,NIST ThermoML
+Q006,density,g/mL,ordinary,False,False,True,CCCCCCCCCCC,RSJKGSCJYJTIGS,,C11H24,11,alkane,293.15,open,NIST ThermoML
+Q007,density,g/mL,ordinary,False,True,True,CCCCCC(C)CCC(C)C,DQHKBYZSYRJBMD,"2,5-dimethyldecane",C12H26,12,alkane,293.15,not reproduced,NAWCWD China Lake supplements
+Q008,density,g/mL,ordinary,False,True,True,CCCCCCC(C)CCCC,QULNVKABFWNUCW,5-methylundecane,C12H26,12,alkane,288.15,not reproduced,NAWCWD China Lake supplements
+Q009,density,g/mL,ordinary,False,False,True,CC1CCCCC1C,KVZJLSYJROEPSQ,"cis-1,2-dimethylcyclohexane",C8H16,8,naphthene_one_ring,293.15,open,LG-Transformer database
+Q010,density,g/mL,ordinary,False,False,True,CCC1CCCC1C,BSKOLJVTLRLTHE,trans-1-ethyl-2-methylcyclopentane,C8H16,8,naphthene_one_ring,293.15,open,LG-Transformer database
+Q011,density,g/mL,ordinary,False,False,True,CC(C)CC1CCCC1,DPUYDFJBHDYVQM,isobutylcyclopentane,C9H18,9,naphthene_one_ring,293.15,open,LG-Transformer database
+Q012,density,g/mL,ordinary,False,False,True,CC1CCCC(C)(C)C1,PYOLJOJPIPCRDP,cyclogeraniolane,C9H18,9,naphthene_one_ring,293.15,open,LG-Transformer database
+Q013,density,g/mL,ordinary,False,False,True,CCC1CCCCC1C,XARGIVYWQPXRTC,1-ethyl-2-methylcyclohexane,C9H18,9,naphthene_one_ring,293.15,open,LG-Transformer database
+Q014,density,g/mL,ordinary,False,True,True,CC1CCCCC(C)CC1,GUOSBMCHCJXBMH,,C10H20,10,naphthene_one_ring,288.15,not reproduced,NAWCWD China Lake supplements
+Q015,density,g/mL,ordinary,False,False,True,CCC(C)C1CCCCC1,QTYARKOMFKRPSY,sec-butylcyclohexane,C10H20,10,naphthene_one_ring,293.15,open,LG-Transformer database
+Q016,density,g/mL,ordinary,False,False,True,CCCCCCCC1CCCC1,BOFNAOHMSHEKQL,n-heptylcyclopentane,C12H24,12,naphthene_one_ring,293.15,open,LG-Transformer database
+Q017,density,g/mL,ordinary,False,False,True,C=C=CCC,LVMTVPFRTKXRPH,"1,2-pentadiene",C5H8,5,unsaturated,293.15,open,LG-Transformer database
+Q018,density,g/mL,ordinary,False,False,True,C=CC(C)C,YHQXBTXEYZIYOV,3-methyl-1-butene,C5H10,5,unsaturated,293.15,open,LG-Transformer database
+Q019,density,g/mL,ordinary,False,False,True,C=CCCC,YWAKXRMUMFPDSH,1-pentene,C5H10,5,unsaturated,293.15,open,LG-Transformer database
+Q020,density,g/mL,ordinary,False,False,True,CC=CCC,QMMOXUPEWRXHJS,cis-2-pentene,C5H10,5,unsaturated,293.15,open,LG-Transformer database
+Q021,density,g/mL,ordinary,False,False,True,CCC=CCC,ZQDPJFUHLCOCRG,cis-3-hexene,C6H12,6,unsaturated,293.15,open,LG-Transformer database
+Q022,density,g/mL,ordinary,False,False,True,C=C(CC)C(C)C,ADHCYQWFCLQBFG,2-ethyl-3-methylbut-1-ene,C7H14,7,unsaturated,293.15,open,LG-Transformer database
+Q023,density,g/mL,ordinary,False,False,True,C=C(CC)CCC,TWCRBBJSQAZZQB,2-ethyl-1-pentene,C7H14,7,unsaturated,293.15,open,LG-Transformer database
+Q024,density,g/mL,ordinary,False,False,True,C=C(C)C1CC=C(C)CC1,XMGQYMWWDOXHJM,dipentene,C10H16,10,unsaturated,293.15,open,NIST ThermoML
+Q025,density,g/mL,ordinary,False,False,True,C=Cc1ccccc1C,NVZWEEGUWXZOKI,2-methylstyrene,C9H10,9,aromatic_one_ring,293.15,open,LG-Transformer database
+Q026,density,g/mL,ordinary,False,False,True,Cc1cc(C)cc(C)c1,AUHZEENZYGFFBQ,mesitylene,C9H12,9,aromatic_one_ring,293.15,open,NIST ThermoML
+Q027,density,g/mL,ordinary,False,False,True,CCCc1cccc(C)c1,QUEBYVKXYIKVSO,3-propyltoluene,C10H14,10,aromatic_one_ring,293.15,open,LG-Transformer database
+Q028,density,g/mL,ordinary,False,False,True,Cc1cc(C)c(C)c(C)c1,BFIMMTCNYPIMRN,isodurene,C10H14,10,aromatic_one_ring,293.15,open,LG-Transformer database
+Q029,density,g/mL,ordinary,False,False,True,Cc1cccc(C(C)C)c1,XCYJPXQACVEIOS,m-cymene,C10H14,10,aromatic_one_ring,293.15,open,LG-Transformer database
+Q030,density,g/mL,ordinary,False,False,True,Cc1ccccc1C(C)C,WWRCMNKATXZARA,o-cymene,C10H14,10,aromatic_one_ring,293.15,open,LG-Transformer database
+Q031,density,g/mL,ordinary,False,False,True,Cc1ccc(C(C)(C)C)cc1,QCWXDVFBZVHKLV,4-tert-butyltoluene,C11H16,11,aromatic_one_ring,293.15,open,LG-Transformer database
+Q032,density,g/mL,ordinary,False,False,True,CC(C)c1cccc(C(C)C)c1,UNEATYXSUBPPKP,"1,3-diisopropylbenzene",C12H18,12,aromatic_one_ring,293.15,open,LG-Transformer database
+Q033,density,g/mL,ordinary,False,False,True,CC(CO)CO,QWGRWMMWNDWRQN,"2-methyl-1,3-propanediol",C4H10O2,4,alcohol,293.15,open,LG-Transformer database
+Q034,density,g/mL,ordinary,False,True,True,CC(O)C(C)O,OWBTYPJTUOEWEK,"2,3-butanediol",C4H10O2,4,alcohol,298.15,open,NIST ThermoML
+Q035,density,g/mL,ordinary,False,False,True,CCOCC(C)O,JOLQKTGDSGKSKJ,1-ethoxy-2-propanol,C5H12O2,5,alcohol,293.15,open,NIST ThermoML
+Q036,density,g/mL,ordinary,False,False,True,CC(O)COC(C)C,AFHJYKBGDDJSRR,"2-propanol, 1-(1-methylethoxy)-",C6H14O2,6,alcohol,293.15,open,LG-Transformer database
+Q037,density,g/mL,ordinary,False,False,True,CCOCCOCCOCCO,WFSMVVDJSNMRAR,ethyltriglycol,C8H18O4,8,alcohol,293.15,open,NIST ThermoML
+Q038,density,g/mL,ordinary,False,False,True,CC(O)Cc1ccccc1,WYTRYIUQUDTGSX,1-phenyl-2-propanol,C9H12O,9,alcohol,293.15,open,LG-Transformer database
+Q039,density,g/mL,ordinary,False,False,True,CCCCCCCCCCC(C)O,XSWSEQPWKOWORN,2-dodecanol,C12H26O,12,alcohol,293.15,open,LG-Transformer database
+Q040,density,g/mL,ordinary,False,False,True,CC1COC(=O)O1,RUOJZAUFBMNUDX,propylene carbonate,C4H6O3,4,ester,293.15,open,NIST ThermoML
+Q041,density,g/mL,ordinary,False,True,True,C=COC(=O)CC,UIWXSTHGICQLQT,vinyl propionate,C5H8O2,5,ester,298.17,open,NIST ThermoML
+Q042,density,g/mL,ordinary,False,True,True,COC(=O)C(C)CO,ATCCIZURPPEVIZ,methyl 3-hydroxy-2-methylpropanoate,C5H10O3,5,ester,298.15,open,NIST ThermoML
+Q043,density,g/mL,ordinary,False,True,True,CC(C)OC(=O)C(C)O,KIWATKANDHUUOB,isopropyl lactate,C6H12O3,6,ester,298.15,open,NIST ThermoML
+Q044,density,g/mL,ordinary,False,True,True,CCCCOC(=O)OCCCC,QLVWOKQMDLQXNN,dibutyl carbonate,C9H18O3,9,ester,298.15,open,NIST ThermoML
+Q045,density,g/mL,ordinary,False,True,True,CCC(=O)OC(C)c1ccccc1,WCIQNYOXLZQQMU,1-phenylethyl propionate,C11H14O2,11,ester,298.2,open,NIST ThermoML
+Q046,density,g/mL,ordinary,False,True,True,CCCCCC(=O)OC(=O)CCCCC,PKHMTIRCAFTBDS,hexanoic anhydride,C12H22O3,12,ester,298.15,open,NIST ThermoML
+Q047,density,g/mL,ordinary,False,False,True,COC(C)OC,SPEUIVXLLWOEMJ,"1,1-dimethoxyethane",C4H10O2,4,ether,293.15,open,LG-Transformer database
+Q048,density,g/mL,ordinary,False,False,True,C=CCOCC1CO1,LSWYGACWGAICNM,allyl glycidyl ether,C6H10O2,6,ether,293.15,open,LG-Transformer database
+Q049,density,g/mL,ordinary,False,False,True,CCOC(C)(C)C,NUMQCACRALPSHD,tert-butyl ethyl ether,C6H14O,6,ether,293.15,open,NIST ThermoML
+Q050,density,g/mL,ordinary,False,False,True,CCOC(C)(C)CC,KFRVYYGHSPLXSZ,ethyl tert-amyl ether,C7H16O,7,ether,293.15,open,LG-Transformer database
+Q051,density,g/mL,ordinary,False,False,True,CCOC(OCC)OCC,GKASDNZWUGIAMG,triethyl orthoformate,C7H16O3,7,ether,293.15,open,NIST ThermoML
+Q052,density,g/mL,ordinary,False,True,True,CCOCOCC(C)C,QESKZLDEMUWERV,,C7H16O2,7,ether,298.15,open,NIST ThermoML
+Q053,density,g/mL,ordinary,False,False,True,CCCCOCOCCCC,QLCJOAMJPCOIDI,dibutoxymethane,C9H20O2,9,ether,293.15,open,LG-Transformer database
+Q054,density,g/mL,ordinary,False,False,True,CCC(C)=O,ZWEHNKRNPOVVGH,2-butanone,C4H8O,4,aldehyde_or_ketone,293.15,open,NIST ThermoML
+Q055,density,g/mL,ordinary,False,False,True,CCCC(C)CC=O,ZSJUABCTGCNBPF,3-methylhexanal,C7H14O,7,aldehyde_or_ketone,293.15,open,LG-Transformer database
+Q056,density,g/mL,ordinary,False,False,True,CC1=CC(=O)CC(C)(C)C1,HJOVHMDZYOCNQW,isophorone,C9H14O,9,aldehyde_or_ketone,293.15,open,LG-Transformer database
+Q057,density,g/mL,ordinary,False,True,True,C=C(C)C1CC=C(C)C(=O)C1,ULDHMXUKGWMISQ,carvone,C10H14O,10,aldehyde_or_ketone,298.15,open,NIST ThermoML
+Q058,density,g/mL,ordinary,False,True,True,CC(C)=CCCC(C)CC=O,NEHNMFOYXAPHSD,citronellal,C10H18O,10,aldehyde_or_ketone,298.2,open,NIST ThermoML
+Q059,density,g/mL,ordinary,False,False,True,CCCCCCCCCC=O,KSMVZQYAVGTKIV,decanal,C10H20O,10,aldehyde_or_ketone,298.15,open,NIST ThermoML
+Q060,density,g/mL,ordinary,False,False,True,CC(C)CC(=O)CC(C)CC(C)C,GFWVDQCGGDBTBS,"2,6,8-trimethyl-4-nonanone",C12H24O,12,aldehyde_or_ketone,293.15,open,LG-Transformer database
+Q061,density,g/mL,saturated_polycyclic,True,False,True,C1CCC2CCCC2C1,BNRNAKTVFSZAFA,"1h-indene, octahydro-",C9H16,9,saturated_polycyclic,293.15,open,LG-Transformer database
+Q062,density,g/mL,saturated_polycyclic,True,False,True,C1CC1C(C1CC1)C1CC1,FTOQDVQNXMABKE,,C10H16,10,saturated_polycyclic,298.15,open,NIST ThermoML
+Q063,density,g/mL,saturated_polycyclic,True,False,True,C1CC2C3CCC(C3)C2C1,LPSXSORODABQKT,tetrahydrodicyclopentadiene,C10H16,10,saturated_polycyclic,293.15,open,NIST ThermoML
+Q064,density,g/mL,saturated_polycyclic,True,False,True,C1CCC(C2CCCC2)C1,MAWOHFOSAIXURX,bicyclopentyl,C10H18,10,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q065,density,g/mL,saturated_polycyclic,True,False,True,C1CCC2(CC1)CCCC2,CTDQAGUNKPRERK,spiro[4.5]decane,C10H18,10,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q066,density,g/mL,saturated_polycyclic,True,False,True,CCCC1CC2CCC1C2,IMTYSALDLNNZKO,,C10H18,10,saturated_polycyclic,293.15,not reproduced,NAWCWD China Lake supplements
+Q067,density,g/mL,saturated_polycyclic,True,False,True,C1CCC(C2CCCCC2)CC1,WVIIMZNLDWSIRH,bicyclohexyl,C12H22,12,saturated_polycyclic,293.15,open,NIST ThermoML
+Q068,density,g/mL,saturated_polycyclic,True,False,True,C1CCCC2(CC1)CCCCC2,ZDNANLAHKKNCTC,spiro[5.6]dodecane,C12H22,12,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q069,density,g/mL,saturated_polycyclic,True,False,True,CC(C1CCCC1)C1CCCC1,XWKIKXOZAGBKSO,"ethane, 1,1-dicyclopentyl-",C12H22,12,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q070,density,g/mL,saturated_polycyclic,True,False,True,CC12CC3CC(C1)CC(C)(C3)C2,CWNOIUTVJRWADX,"1,3-dimethyladamantane",C12H20,12,saturated_polycyclic,293.15,open,NIST ThermoML
+Q071,density,g/mL,saturated_polycyclic,True,False,True,CCC12CC3CC(CC(C3)C1)C2,LXTHCCWEYOKFSR,1-ethyladamantane,C12H20,12,saturated_polycyclic,293.15,open,NIST ThermoML
+Q072,density,g/mL,saturated_polycyclic,True,False,True,CCCCCCC1CC2CCC1C2,YFWPGLBKKLNIFT,,C13H24,13,saturated_polycyclic,293.15,not reproduced,NAWCWD China Lake supplements
+Q073,density,g/mL,saturated_polycyclic,True,False,True,C1CCC(CCC2CCCCC2)CC1,IBLVSWYGUFGDMF,"1,2-dicyclohexylethane",C14H26,14,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q074,density,g/mL,saturated_polycyclic,True,False,True,C1CCC2C(C1)CCC1CCCCC12,GNMCGMFNBARSIY,"phenanthrene, tetradecahydro-",C14H24,14,saturated_polycyclic,293.15,open,LG-Transformer database
+Q075,density,g/mL,saturated_polycyclic,True,False,True,C1CCC(C2CCC(C3CCCC3)C2)C1,VUIQTOLVCLYLAF,"1,3-dicyclopentylcyclopentane",C15H26,15,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q076,density,g/mL,saturated_polycyclic,True,False,True,CC1CCCC(C)C2CC(C)(C)C2CC1,SITKOPDZOGHVLY,,C15H28,15,saturated_polycyclic,298.15,open,Sandia cycloalkane study 2022
+Q077,density,g/mL,saturated_polycyclic,True,False,True,C1CCC2CCC3CCCCC3CCC2C1,FEIXWKDIXSTLKX,,C16H28,16,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q078,density,g/mL,saturated_polycyclic,True,False,True,C1CCC2C(C1)CCC1CCC3CCCCC3C12,NMKYQSKRIOAMCJ,,C18H30,18,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q079,density,g/mL,saturated_polycyclic,True,False,True,CCCCCCC(C1CCCCC1)C1CCCCC1,HPTHOHVOEWQDAX,"1,1-dicyclohexylheptane",C19H36,19,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q080,density,g/mL,saturated_polycyclic,True,False,True,CCCCCCC1C(CCCC)CC2CCCCC21,OBZNUBKKZWNPIK,,C19H36,19,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q081,density,g/mL,saturated_polycyclic,True,False,True,CCCCCCC1CCC2CC(CCCC)CC2C1,FLHBJKDPWVFHDH,,C19H36,19,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q082,density,g/mL,saturated_polycyclic,True,False,True,CCCCCCCCCCC1CCC2CCCC2C1,KQVBGIINSUKIBB,,C19H36,19,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q083,density,g/mL,saturated_polycyclic,True,False,True,CCCCCCC1CC2CCCCC2CC1CCCC,JYUNEDWDLIQLBW,,C20H38,20,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q084,density,g/mL,saturated_polycyclic,True,False,True,CCCCCCC1CCCC2CCC(CCCC)CC12,JSFODJXKGRSKEU,,C20H38,20,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q085,density,g/mL,saturated_polycyclic,True,False,True,CCCCCCCCC1CC2CC(C)CCC2CC1C,WYHUFBHZXGAZJH,"2,6-dimethyl-3-n-octyldecahydronaphthalene",C20H38,20,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q086,density,g/mL,saturated_polycyclic,True,False,True,CCCCCCCCC1CCCC2C(C)CCC(C)C12,MOLLEMOFURMEID,"1,4-dimethyl-5-n-octyldecahydronaphthalene",C20H38,20,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q087,density,g/mL,saturated_polycyclic,True,False,True,CCCCCCCCCCC1CCC2CCCCC2C1,GJNBXCVAYSBLOZ,,C20H38,20,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q088,density,g/mL,saturated_polycyclic,True,False,True,C1CCC2C(C1)CCC1C2CC2C3CCCCC3CCC21,AXAQHVIIZMRCDU,,C21H34,21,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q089,density,g/mL,saturated_polycyclic,True,False,True,CCCCCCCCCCCC1CCCC2CCCCC12,PSFVHQPJROETNH,,C21H40,21,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q090,density,g/mL,saturated_polycyclic,True,False,True,C1CCC(CCC(CCC2CCCC2)CCC2CCCC2)C1,YJNCHJAXCNQATD,,C22H40,22,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q091,density,g/mL,polycyclic_aromatic,True,False,True,c1ccc(C2CC2)cc1,VFSFCYAQBIPUSL,cyclopropylbenzene,C9H10,9,polycyclic_aromatic,293.15,open,LG-Transformer database
+Q092,density,g/mL,polycyclic_aromatic,True,False,True,C1=Cc2ccccc2CC1,KEIFWROAQVVDBN,"1,2-dihydronaphthalene",C10H10,10,polycyclic_aromatic,293.15,open,LG-Transformer database
+Q093,density,g/mL,polycyclic_aromatic,True,False,True,CC1C=Cc2ccccc21,LRTOHSLOFCWHRF,1-methyl-1h-indene,C10H10,10,polycyclic_aromatic,293.15,open,LG-Transformer database
+Q094,density,g/mL,polycyclic_aromatic,True,False,True,c1ccc(C2CCCCC2)cc1,IGARGHRYKHJQSM,cyclohexylbenzene,C12H16,12,polycyclic_aromatic,293.15,open,NIST ThermoML
+Q095,density,g/mL,polycyclic_aromatic,True,False,True,Cc1cccc(-c2ccccc2)c1,NPDIDUXTRAITDE,3-methylbiphenyl,C13H12,13,polycyclic_aromatic,293.15,open,LG-Transformer database
+Q096,density,g/mL,polycyclic_aromatic,True,False,True,CC(c1ccccc1)c1ccccc1,BSZXAFXFTLXUFV,"1,1-diphenylethane",C14H14,14,polycyclic_aromatic,293.15,open,LG-Transformer database
+Q097,density,g/mL,polycyclic_aromatic,True,False,True,Cc1ccccc1-c1ccccc1C,ABMKWMASVFVTMD,"2,2'-dimethylbiphenyl",C14H14,14,polycyclic_aromatic,293.15,open,LG-Transformer database
+Q098,density,g/mL,polycyclic_aromatic,True,False,True,CCCCCCC(c1ccccc1)c1ccccc1,MZLKNWMNBXHXMA,"1,1-diphenylheptane",C19H24,19,polycyclic_aromatic,293.15,not reproduced,Panwar 2023
+Q099,density,g/mL,polycyclic_aromatic,True,False,True,CCCCCCCCc1cc2c(cc1C)CCC(C)C2,QXCGTKPQXLLOQZ,,C20H32,20,polycyclic_aromatic,293.15,not reproduced,Panwar 2023
+Q100,density,g/mL,polycyclic_aromatic,True,False,True,CCCCCCC1CCC2CCc3ccc(CCCC)cc3C2C1,UOJLAKPMCMEEMO,,C24H38,24,polycyclic_aromatic,293.15,not reproduced,Panwar 2023
+Q101,density,g/mL,large,True,False,True,CCCCCCCCCCCCCCCC,DCAYPVUWAIABOU,,C16H34,16,alkane,293.15,open,NIST ThermoML
+Q102,density,g/mL,large,True,False,True,CCCCCCCCCCCCCC(CCC)CCC,KWOQMARCKSGDGU,4-n-propylheptadecane,C20H42,20,alkane,293.15,not reproduced,Panwar 2023
+Q103,density,g/mL,large,True,False,True,CCCCCCCCC(CCCCCC)CCCCCCCC,ZUSMXUXZJCOSPV,9-n-hexylheptadecane,C23H48,23,alkane,293.15,not reproduced,Panwar 2023
+Q104,density,g/mL,large,True,False,True,CCCCCCCCCCC1CCCCC1,STWFZICHPLEOIC,decylcyclohexane,C16H32,16,naphthene_one_ring,293.15,open,NIST ThermoML
+Q105,density,g/mL,large,True,False,True,CCCCCCC(CCCCCC)C1CCCCC1,UVRPAYBHYYNXMX,7-cyclohexyltridecane,C19H38,19,naphthene_one_ring,293.15,not reproduced,Panwar 2023
+Q106,density,g/mL,large,True,False,True,CCCCCCCCCCCCCC1CCCCC1,DKRUJKKWJGNYQN,tridecylcyclohexane,C19H38,19,naphthene_one_ring,293.15,open,LG-Transformer database
+Q107,density,g/mL,large,True,True,True,C=C1CCC=C(C)CCC2C1CC2(C)C,NPNUFJAVOOONJE,beta-caryophyllene,C15H24,15,unsaturated,298.15,open,NIST ThermoML
+Q108,density,g/mL,large,True,False,True,CC(C)=CCCC(C)=C1CC=C(C)CC1,XBGUIVFBMBVUEG,,C15H24,15,unsaturated,293.15,open,LG-Transformer database
+Q109,density,g/mL,large,True,False,True,C=CCCCCCCCCCCCCCCCCC,NHLUYCJZUXOUBX,1-nonadecene,C19H38,19,unsaturated,293.15,open,LG-Transformer database
+Q110,density,g/mL,large,True,False,True,CCCCCCCc1ccccc1,LBNXAWYDQUGHGX,heptylbenzene,C13H20,13,aromatic_one_ring,293.15,open,LG-Transformer database
+Q111,density,g/mL,large,True,False,True,CCCCCCCCc1ccccc1,CDKDZKXSXLNROY,1-phenyloctane,C14H22,14,aromatic_one_ring,293.15,open,NIST ThermoML
+Q112,density,g/mL,large,True,False,True,Cc1ccc(C)c(CCC(C)CCCC(C)C)c1,GDGPOTBJJLOPRZ,"1,4-dimethyl-2-(3,7-dimethyloctyl)benzene",C18H30,18,aromatic_one_ring,293.15,not reproduced,Panwar 2023
+Q113,density,g/mL,large,True,False,True,CCCCCCCCC=CCCCCCCCCO,ALSTYHKOOCGGFT,,C18H36O,18,alcohol,293.15,open,NIST ThermoML
+Q114,density,g/mL,large,True,False,True,CCCCCCCCCCCCCCCC(=O)OCC,XIRNKXNNONJFQO,ethyl palmitate,C18H36O2,18,ester,293.15,open,LG-Transformer database
+Q115,density,g/mL,large,True,False,True,CCCCCC=CCC=CCC=CCCCCC(=O)OC,JFRWATCOFCPIBM,"6,9,12-octadecatrienoic acid, methyl ester, (6z,9z,12e)-",C19H32O2,19,ester,293.15,open,LG-Transformer database
+Q116,density,g/mL,large,True,True,True,CCCCCCCCOC(=O)c1ccccc1C(=O)OCCCCCCCC,MQIUGAXCHLFZKX,dioctyl phthalate,C24H38O4,24,ester,298.15,open,NIST ThermoML
+Q117,density,g/mL,large,True,False,True,c1ccc(COCc2ccccc2)cc1,MHDVGSVTJDSBDK,benzyl ether,C14H14O,14,ether,293.15,open,LG-Transformer database
+Q118,density,g/mL,large,True,False,True,CCCCOc1cc(C)cc(OCCCC)c1,GRDRUFJNSCOGCL,,C15H24O2,15,ether,298.1,open,NIST ThermoML
+Q119,density,g/mL,large,True,False,True,CCCCCCCCCCCC(C)=O,CYIFVRUOHKNECG,2-tridecanone,C13H26O,13,aldehyde_or_ketone,293.15,open,LG-Transformer database
+Q120,density,g/mL,large,True,False,True,CCCCCCCCCCCCC=O,BGEHHAVMRVXCGR,tridecanal,C13H26O,13,aldehyde_or_ketone,293.15,open,LG-Transformer database
+Q121,viscosity,mPa s,ordinary,False,True,True,CCC(C)(C)CC,AEXMKKGTQYQZCS,"3,3-dimethylpentane",C7H16,7,alkane,293.1,open,Chew 2024 collection
+Q122,viscosity,mPa s,ordinary,False,True,True,CC(C)CCC(C)C,UWNADWZGEHDQAB,"2,5-dimethylhexane",C8H18,8,alkane,293.1,open,Chew 2024 collection
+Q123,viscosity,mPa s,ordinary,False,True,True,CC(C)(C)CC(C)(C)C,GUMULFRCHLJNDY,"2,2,4,4-tetramethylpentane",C9H20,9,alkane,298.15,open,Chew 2024 collection
+Q124,viscosity,mPa s,ordinary,False,True,True,CCCC(C)CC(C)(C)C,IIYGOARYARWJBO,"2,2,4-trimethylheptane",C10H22,10,alkane,298.15,open,Chew 2024 collection
+Q125,viscosity,mPa s,ordinary,False,True,True,CCCC(C)CCC(C)C,HOAAQUNESXYFDT,"2,5-dimethyloctane",C10H22,10,alkane,293.15,not reproduced,NAWCWD China Lake supplements
+Q126,viscosity,mPa s,ordinary,False,True,True,CCCC(C)CC(C)CC(C)C,QCQMRLDBNMVKOZ,"nonane, 2,4,6-trimethyl-",C12H26,12,alkane,298.15,open,Chew 2024 collection
+Q127,viscosity,mPa s,ordinary,False,True,True,CCCCCC(C)CCC(C)C,DQHKBYZSYRJBMD,"2,5-dimethyldecane",C12H26,12,alkane,293.15,not reproduced,NAWCWD China Lake supplements
+Q128,viscosity,mPa s,ordinary,False,True,True,CCCCCCCCCC(C)C,GTJOHISYCKPIMT,2-methylundecane,C12H26,12,alkane,293.1,open,Chew 2024 collection
+Q129,viscosity,mPa s,ordinary,False,True,True,C1CCCCCC1,DMEGYFMYUHOHGS,,C7H14,7,naphthene_one_ring,298.15,open,Chew 2024 collection
+Q130,viscosity,mPa s,ordinary,False,False,True,CC1CCCCC1,UAEPNZWRGJTJPN,methylcyclohexane,C7H14,7,naphthene_one_ring,293.15,open,NIST ThermoML
+Q131,viscosity,mPa s,ordinary,False,False,True,CC(C)C1CCCC1,TVSBRLGQVHJIKT,isopropylcyclopentane,C8H16,8,naphthene_one_ring,293.1,open,Chew 2024 collection
+Q132,viscosity,mPa s,ordinary,False,True,True,CC1CCC(C)CC1,QRMPKOFEUHIBNM,,C8H16,8,naphthene_one_ring,293.1,open,Chew 2024 collection
+Q133,viscosity,mPa s,ordinary,False,False,True,CCCC1CCCC1,KDIAMAVWIJYWHN,"cyclopentane, propyl-",C8H16,8,naphthene_one_ring,293.15,open,LG-Transformer database
+Q134,viscosity,mPa s,ordinary,False,True,True,CC(C)CC1CCCC1,DPUYDFJBHDYVQM,isobutylcyclopentane,C9H18,9,naphthene_one_ring,298.15,open,Chew 2024 collection
+Q135,viscosity,mPa s,ordinary,False,False,True,CC1CCC(C)C(C)C1,VCJPCEVERINRSG,"1,2,4-trimethylcyclohexane",C9H18,9,naphthene_one_ring,293.15,open,NIST ThermoML
+Q136,viscosity,mPa s,ordinary,False,True,True,CC1CCC(C(C)C)CC1,CFJYNSNXFXLKNS,p-menthane,C10H20,10,naphthene_one_ring,288.15,open,Sandia cycloalkane study 2022
+Q137,viscosity,mPa s,ordinary,False,True,True,CC=C(C)C,BKOOMYPCSUNDGP,2-methyl-2-butene,C5H10,5,unsaturated,293.16,open,Chew 2024 collection
+Q138,viscosity,mPa s,ordinary,False,True,True,CC1C=CCC1,CXOZQHPXKPDQGT,3-methylcyclopentene,C6H10,6,unsaturated,298.15,open,Chew 2024 collection
+Q139,viscosity,mPa s,ordinary,False,True,True,CC=CCCC,RYPKRALMXUUNKS,2-hexene,C6H12,6,unsaturated,298.15,not reproduced,Goussard 2020 collection
+Q140,viscosity,mPa s,ordinary,False,True,True,CC1=CCCCC1,CTMHWPIWNRWQEG,"cyclohexene, 1-methyl-",C7H12,7,unsaturated,298.15,open,Chew 2024 collection
+Q141,viscosity,mPa s,ordinary,False,True,True,C#CCCCCCC,UMIPWJGWASORKV,1-octyne,C8H14,8,unsaturated,298.15,open,Chew 2024 collection
+Q142,viscosity,mPa s,ordinary,False,True,True,CC=CCCCCC,ILPBINAXDRFYPL,trans-2-octene,C8H16,8,unsaturated,298.15,not reproduced,Goussard 2020 collection
+Q143,viscosity,mPa s,ordinary,False,True,True,C1=CC2C3C=CC(C3)C2C1,HECLRDQVFMWTQS,dicyclopentadiene,C10H12,10,unsaturated,293.15,open,NIST mds2-2962
+Q144,viscosity,mPa s,ordinary,False,True,True,CC1=CCC(C(C)C)=CC1,YKFLAYDHMOASIY,gamma-terpinene,C10H16,10,unsaturated,298.17,open,NIST ThermoML
+Q145,viscosity,mPa s,ordinary,False,True,True,C#Cc1ccccc1,UEXCJVNBTNXOEH,phenylacetylene,C8H6,8,aromatic_one_ring,298.15,open,NIST mds2-2962
+Q146,viscosity,mPa s,ordinary,False,True,True,CCc1cccc(C)c1,ZLCSFXXPPANWQY,3-ethyltoluene,C9H12,9,aromatic_one_ring,298.15,open,Chew 2024 collection
+Q147,viscosity,mPa s,ordinary,False,True,True,CCc1ccccc1C,HYFLWBNQFMXCPA,2-ethyltoluene,C9H12,9,aromatic_one_ring,298.15,open,Chew 2024 collection
+Q148,viscosity,mPa s,ordinary,False,True,True,Cc1cccc(C)c1C,FYGHSUNMUKGBRK,"1,2,3-trimethylbenzene",C9H12,9,aromatic_one_ring,298.15,open,Chew 2024 collection
+Q149,viscosity,mPa s,ordinary,False,True,True,CC(C)(C)c1ccccc1,YTZKOQUCBOVLHL,tert-butylbenzene,C10H14,10,aromatic_one_ring,293.15,open,NIST mds2-2962
+Q150,viscosity,mPa s,ordinary,False,True,True,CCc1ccc(CC)cc1,DSNHSQKRULAAEI,"1,4-diethylbenzene",C10H14,10,aromatic_one_ring,298.15,open,Chew 2024 collection
+Q151,viscosity,mPa s,ordinary,False,True,True,CCc1ccccc1CC,KVNYFPKFSJIPBJ,"1,2-diethylbenzene",C10H14,10,aromatic_one_ring,298.15,open,Chew 2024 collection
+Q152,viscosity,mPa s,ordinary,False,True,True,Cc1ccccc1C(C)C,WWRCMNKATXZARA,o-cymene,C10H14,10,aromatic_one_ring,298.15,open,Chew 2024 collection
+Q153,viscosity,mPa s,ordinary,False,True,True,OC1COCOC1,VCKSNYNNVSOWEE,"1,3-dioxan-5-ol",C4H8O3,4,alcohol,298.15,open,NIST mds2-2962
+Q154,viscosity,mPa s,ordinary,False,True,True,CC(C)C(C)O,MXLMTQWGSQIYOW,3-methyl-2-butanol,C5H12O,5,alcohol,298.15,open,Chew 2024 collection
+Q155,viscosity,mPa s,ordinary,False,True,True,C=CCOCC(C)O,CJNXVNXBZXMHKG,"2-propanol, 1-(2-propenyloxy)-",C6H12O2,6,alcohol,298.1,open,Chew 2024 collection
+Q156,viscosity,mPa s,ordinary,False,True,True,CC(C)COCCO,HHAPGMVKBLELOE,2-isobutoxyethanol,C6H14O2,6,alcohol,298.15,open,NIST mds2-2962
+Q157,viscosity,mPa s,ordinary,False,True,True,CC1CCCCC1O,NDVWOBYBJYUSMF,2-methylcyclohexanol,C7H14O,7,alcohol,293.15,open,NIST mds2-2962
+Q158,viscosity,mPa s,ordinary,False,True,True,COCC(C)OCC(C)O,WGYZMNBUZFHYRX,"2-propanol, 1-(2-methoxy-1-methylethoxy)-",C7H16O3,7,alcohol,298.15,open,NIST mds2-2962
+Q159,viscosity,mPa s,ordinary,False,True,True,CCCCOC(C)COC(C)CO,WMDZKDKPYCNCDZ,,C10H22O3,10,alcohol,298.15,open,Chew 2024 collection
+Q160,viscosity,mPa s,ordinary,False,True,True,COCCOC(C)=O,XLLIQLLCWZCATF,2-methoxyethyl acetate,C5H10O3,5,ester,298.15,open,Chew 2024 collection
+Q161,viscosity,mPa s,ordinary,False,True,True,C=C(C)C(=O)OCC,SUPCQIBBMFXVTL,ethyl methacrylate,C6H10O2,6,ester,298.15,open,NIST mds2-2962
+Q162,viscosity,mPa s,ordinary,False,True,True,CCCCCCOC=O,OUGPMNMLWKSBRI,hexyl formate,C7H14O2,7,ester,298.15,open,Chew 2024 collection
+Q163,viscosity,mPa s,ordinary,False,True,True,CCOC(=O)C(C)(C)C(C)=O,NVAHZHOCRQCUBY,"ethyl 2,2-dimethyl-3-oxobutanoate",C8H14O3,8,ester,298.15,open,Chew 2024 collection
+Q164,viscosity,mPa s,ordinary,False,True,True,CCCCCCCCC(=O)OCC,BYEVBITUADOIGY,ethyl nonanoate,C11H22O2,11,ester,298.15,open,Chew 2024 collection
+Q165,viscosity,mPa s,ordinary,False,True,True,CCOC(=O)C=C(CC(=O)OCC)C(=O)OCC,IDDWGDKSBYYEPL,triethyl aconitate,C12H18O6,12,ester,298.15,open,Chew 2024 collection
+Q166,viscosity,mPa s,ordinary,False,True,True,CCOC(=O)CCCCCCC(=O)OCC,PEUGOJXLBSIJQS,diethyl suberate,C12H22O4,12,ester,298.15,open,Chew 2024 collection
+Q167,viscosity,mPa s,ordinary,False,True,True,CCCCOC,CXBDYQVECUFKRK,1-methoxybutane,C5H12O,5,ether,298.15,open,Chew 2024 collection
+Q168,viscosity,mPa s,ordinary,False,True,True,CCOC(C)OCC,DHKHKXVYLBGOIT,acetal,C6H14O2,6,ether,298.15,open,Chew 2024 collection
+Q169,viscosity,mPa s,ordinary,False,True,True,C1CC2OC2CC1C1CO1,OECTYKWYRCHAKR,4-vinylcyclohexene diepoxide,C8H12O2,8,ether,293.15,open,Chew 2024 collection
+Q170,viscosity,mPa s,ordinary,False,True,True,CCCCCCOCC,ZXHQLEQLZPJIFG,"ether, ethyl hexyl",C8H18O,8,ether,298.15,open,Chew 2024 collection
+Q171,viscosity,mPa s,ordinary,False,True,True,CCCOc1ccccc1,DSNYFFJTZPIKFZ,"benzene, propoxy-",C9H12O,9,ether,293.15,open,Chew 2024 collection
+Q172,viscosity,mPa s,ordinary,False,True,True,CCCCCOCCCCC,AOPDRZXCEAKHHW,pentyl ether,C10H22O,10,ether,288.15,open,Chew 2024 collection
+Q173,viscosity,mPa s,ordinary,False,True,True,CCCCCCOCCCCCC,BPIUIOXAFBGMNB,dihexyl ether,C12H26O,12,ether,298.15,not reproduced,Goussard 2020 collection
+Q174,viscosity,mPa s,ordinary,False,True,True,CC(=O)C(C)(C)C,PJGSXYOJTGTZAV,pinacolone,C6H12O,6,aldehyde_or_ketone,298.15,open,Chew 2024 collection
+Q175,viscosity,mPa s,ordinary,False,True,True,CC1CCCCC1=O,LFSAPCRASZRSKS,2-methylcyclohexanone,C7H12O,7,aldehyde_or_ketone,293.15,open,Chew 2024 collection
+Q176,viscosity,mPa s,ordinary,False,True,True,CCCCCCC=O,FXHGMKSSBGDXIY,heptanal,C7H14O,7,aldehyde_or_ketone,288.15,open,Chew 2024 collection
+Q177,viscosity,mPa s,ordinary,False,True,True,O=C1CCCCCC1,CGZZMOTZOONQIA,cycloheptanone,C7H12O,7,aldehyde_or_ketone,298.15,open,Chew 2024 collection
+Q178,viscosity,mPa s,ordinary,False,True,True,CC(C)=CCCC(C)CC=O,NEHNMFOYXAPHSD,citronellal,C10H18O,10,aldehyde_or_ketone,298.2,open,NIST ThermoML
+Q179,viscosity,mPa s,ordinary,False,True,True,CC1CCC(C(C)C)C(=O)C1,NFLGAXVYCFJBMK,menthone,C10H18O,10,aldehyde_or_ketone,298.15,open,Chew 2024 collection
+Q180,viscosity,mPa s,ordinary,False,True,True,CCCCCCCCCC(C)=O,KYWIYKKSMDLRDC,2-undecanone,C11H22O,11,aldehyde_or_ketone,298.15,open,Chew 2024 collection
+Q181,viscosity,mPa s,saturated_polycyclic,True,False,True,C1CC2CCCC2C1,AEBWATHAIVJLTA,"pentalene, octahydro-",C8H14,8,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q182,viscosity,mPa s,saturated_polycyclic,True,False,True,C1CCC(C2CCCC2)C1,MAWOHFOSAIXURX,bicyclopentyl,C10H18,10,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q183,viscosity,mPa s,saturated_polycyclic,True,False,True,C1CCC2(CC1)CCCC2,CTDQAGUNKPRERK,spiro[4.5]decane,C10H18,10,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q184,viscosity,mPa s,saturated_polycyclic,True,True,True,CC1CCC2CC1C2(C)C,XOKSLPVRUOBDEW,pinane,C10H18,10,saturated_polycyclic,298.15,open,Sandia cycloalkane study 2022
+Q185,viscosity,mPa s,saturated_polycyclic,True,False,True,CCCC1CC2CCC1C2,IMTYSALDLNNZKO,,C10H18,10,saturated_polycyclic,293.15,not reproduced,NAWCWD China Lake supplements
+Q186,viscosity,mPa s,saturated_polycyclic,True,False,True,C1CCC2(CC1)CCCCC2,NECLQTPQJZSWOE,spiro[5.5]undecane,C11H20,11,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q187,viscosity,mPa s,saturated_polycyclic,True,False,True,CCCCC1CC2CCC1C2,KAYVFZJAIXHFTB,,C11H20,11,saturated_polycyclic,293.15,not reproduced,NAWCWD China Lake supplements
+Q188,viscosity,mPa s,saturated_polycyclic,True,False,True,CCC12CC3CC(CC(C3)C1)C2,LXTHCCWEYOKFSR,1-ethyladamantane,C12H20,12,saturated_polycyclic,293.15,open,NIST ThermoML
+Q189,viscosity,mPa s,saturated_polycyclic,True,False,True,CCCCCC1CC2CCC1C2,YHHHDVHFZWMDID,,C12H22,12,saturated_polycyclic,293.15,not reproduced,NAWCWD China Lake supplements
+Q190,viscosity,mPa s,saturated_polycyclic,True,False,True,C1CCC(CCC2CCCCC2)CC1,IBLVSWYGUFGDMF,"1,2-dicyclohexylethane",C14H26,14,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q191,viscosity,mPa s,saturated_polycyclic,True,False,True,CC(C1CCCCC1)C1CCCCC1,FUZBYNWONHYNOB,"cyclohexane, 1,1'-ethylidenebis-",C14H26,14,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q192,viscosity,mPa s,saturated_polycyclic,True,False,True,C1CCC(C2CCC(C3CCCC3)C2)C1,VUIQTOLVCLYLAF,"1,3-dicyclopentylcyclopentane",C15H26,15,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q193,viscosity,mPa s,saturated_polycyclic,True,False,True,CC1CCCC(C)C2CC(C)(C)C2CC1,SITKOPDZOGHVLY,,C15H28,15,saturated_polycyclic,298.15,open,Sandia cycloalkane study 2022
+Q194,viscosity,mPa s,saturated_polycyclic,True,False,True,C1CCC(C(C2CCCC2)C2CCCC2)C1,NOTANCVPTDLROZ,"1,1',1''-methanetriyltricyclopentane",C16H28,16,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q195,viscosity,mPa s,saturated_polycyclic,True,False,True,C1CCC2C(C1)C1CCCC3CCCC2C31,FEBHUAJIEVOXIJ,,C16H26,16,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q196,viscosity,mPa s,saturated_polycyclic,True,False,True,C1CCC2CCC3CCCCC3CCC2C1,FEIXWKDIXSTLKX,,C16H28,16,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q197,viscosity,mPa s,saturated_polycyclic,True,False,True,CC1CCCC2CCC3CCCC(C)C3C12,LRCLMXSQZAMLRS,,C16H28,16,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q198,viscosity,mPa s,saturated_polycyclic,True,False,True,C1CCC2C(C1)CCC1CCC3CCCCC3C12,NMKYQSKRIOAMCJ,,C18H30,18,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q199,viscosity,mPa s,saturated_polycyclic,True,False,True,CCCCCCC(C1CCCCC1)C1CCCCC1,HPTHOHVOEWQDAX,"1,1-dicyclohexylheptane",C19H36,19,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q200,viscosity,mPa s,saturated_polycyclic,True,False,True,CCCCCCC1CC2CCCC2CC1CCCC,AZGPNRBWIVZVPD,,C19H36,19,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q201,viscosity,mPa s,saturated_polycyclic,True,False,True,CCCCCCCCCCC1CC2CCCCC2C1,AFLBFEWFPKHXHU,,C19H36,19,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q202,viscosity,mPa s,saturated_polycyclic,True,False,True,CCCCCCCCCCC1CCC2CCCC2C1,KQVBGIINSUKIBB,,C19H36,19,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q203,viscosity,mPa s,saturated_polycyclic,True,False,True,CCCCCCC1CC2CCCCC2CC1CCCC,JYUNEDWDLIQLBW,,C20H38,20,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q204,viscosity,mPa s,saturated_polycyclic,True,False,True,CCCCCCC1CCCC2CCC(CCCC)CC12,JSFODJXKGRSKEU,,C20H38,20,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q205,viscosity,mPa s,saturated_polycyclic,True,False,True,CCCCCCCCC1CC2CC(C)CCC2CC1C,WYHUFBHZXGAZJH,"2,6-dimethyl-3-n-octyldecahydronaphthalene",C20H38,20,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q206,viscosity,mPa s,saturated_polycyclic,True,False,True,C1CCC2C(C1)CCC1C2CC2C3CCCCC3CCC21,AXAQHVIIZMRCDU,,C21H34,21,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q207,viscosity,mPa s,saturated_polycyclic,True,False,True,C1CCC2C(C1)CCCC2CC1CCCC2CCCCC21,XUXHXEMDOZHKDH,,C21H36,21,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q208,viscosity,mPa s,saturated_polycyclic,True,False,True,CCCCCCCCCCCC1CCCC2CCCCC12,PSFVHQPJROETNH,,C21H40,21,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q209,viscosity,mPa s,saturated_polycyclic,True,False,True,C1CCC(CCC(CCC2CCCC2)CCC2CCCC2)C1,YJNCHJAXCNQATD,,C22H40,22,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q210,viscosity,mPa s,saturated_polycyclic,True,False,True,C1CCC2C(C1)CCCC2CCC1CCCC2CCCCC21,HMDCHOYMNYXBBN,,C22H38,22,saturated_polycyclic,293.15,not reproduced,Panwar 2023
+Q211,viscosity,mPa s,polycyclic_aromatic,True,True,True,c1ccc2c(c1)CCC2,PQNFLJBBNBOBRQ,indan,C9H10,9,polycyclic_aromatic,293.1,open,Chew 2024 collection
+Q212,viscosity,mPa s,polycyclic_aromatic,True,False,True,c1ccc2c(c1)CCCC2,CXWXQJXEFPUFDZ,"1,2,3,4-tetrahydronaphthalene",C10H12,10,polycyclic_aromatic,293.15,open,NIST ThermoML
+Q213,viscosity,mPa s,polycyclic_aromatic,True,False,True,CCCCc1ccc2ccccc2c1,UKAMWVYNAVUZEA,2-butylnaphthalene,C14H16,14,polycyclic_aromatic,293.15,not reproduced,Panwar 2023
+Q214,viscosity,mPa s,polycyclic_aromatic,True,False,True,c1cc2c(c3c1CCCC3)CCCC2,YSZLFGZFQTTZIQ,"1,2,3,4,5,6,7,8-octahydrophenanthrene",C14H18,14,polycyclic_aromatic,293.15,not reproduced,Panwar 2023
+Q215,viscosity,mPa s,polycyclic_aromatic,True,True,True,CCCCCCc1cccc2ccccc12,XRJWGFXUIIXRNM,1-hexylnaphthalene,C16H20,16,polycyclic_aromatic,293.1,open,Chew 2024 collection
+Q216,viscosity,mPa s,polycyclic_aromatic,True,False,True,CCCCCCC1c2ccccc2CC1CCCC,GTLIAIQJFVHQPN,,C19H30,19,polycyclic_aromatic,293.15,not reproduced,Panwar 2023
+Q217,viscosity,mPa s,polycyclic_aromatic,True,False,True,CCCCCCCCCCc1ccc2c(c1)CCC2,YENKJAOZMNDXMK,,C19H30,19,polycyclic_aromatic,293.15,not reproduced,Panwar 2023
+Q218,viscosity,mPa s,polycyclic_aromatic,True,False,True,CCCCCCCCc1cc2c(cc1C)CCC(C)C2,QXCGTKPQXLLOQZ,,C20H32,20,polycyclic_aromatic,293.15,not reproduced,Panwar 2023
+Q219,viscosity,mPa s,polycyclic_aromatic,True,False,True,CCCCCCc1cc2ccccc2cc1CCCC,KIOGLHSMEPYIQR,2-butyl-3-hexylnaphthalene,C20H28,20,polycyclic_aromatic,293.15,not reproduced,Panwar 2023
+Q220,viscosity,mPa s,polycyclic_aromatic,True,False,True,CCCCCc1ccc(C2CCC(CCC)CC2)cc1,RSUADYMBPNVXJC,,C20H32,20,polycyclic_aromatic,290.15,open,NIST ThermoML
+Q221,viscosity,mPa s,large,True,True,True,CCC(C)CCCC(C)CCCC(C)C,YFHFHLSMISYUAQ,farnesan,C15H32,15,alkane,298.15,not reproduced,Goussard 2020 collection
+Q222,viscosity,mPa s,large,True,True,True,CCCCCCCC(C)CC(C)CC(C)C,FDTKZAFIMWJYKA,,C16H34,16,alkane,298.15,open,Chew 2024 collection
+Q223,viscosity,mPa s,large,True,True,True,CCCCCCCCCC(C)CC(C)CC(C)C,GOSMPOWFJYLNCO,,C18H38,18,alkane,298.15,open,Chew 2024 collection
+Q224,viscosity,mPa s,large,True,True,True,CCCCCCCCCCCC(C)CC(C)CC(C)C,VIFFBXZBERJIPU,,C20H42,20,alkane,298.15,open,Chew 2024 collection
+Q225,viscosity,mPa s,large,True,True,True,CC(C)C1CC(C(C)C)CC(C(C)C)C1,NPNNVCRGZWDXKY,,C15H30,15,naphthene_one_ring,293.15,open,NIST ThermoML
+Q226,viscosity,mPa s,large,True,False,True,CC(C)CCCC1CCCCC(CCCC(C)C)CC1,WJZANJPKXCMMKS,,C20H40,20,naphthene_one_ring,293.15,not reproduced,NAWCWD China Lake supplements
+Q227,viscosity,mPa s,large,True,True,True,CCCCCCCCCCCCCCC1CCCCC1,NQAVPKIJZCHUNS,tetradecylcyclohexane,C20H40,20,naphthene_one_ring,298.15,open,Chew 2024 collection
+Q228,viscosity,mPa s,large,True,False,True,CC(=CC(C)(C)C(C)(C)C)C(C)(C)C,RVZGQICOUDJTHV,,C14H28,14,unsaturated,293.15,not reproduced,Panwar 2023
+Q229,viscosity,mPa s,large,True,False,True,C=CCCCCCCCCCCCCCCC,ADOBXTDBFNCOBN,1-heptadecene,C17H34,17,unsaturated,293.15,open,LG-Transformer database
+Q230,viscosity,mPa s,large,True,True,True,C=CCCCCCCCCCCCCCCCCC,NHLUYCJZUXOUBX,1-nonadecene,C19H38,19,unsaturated,298.15,open,Chew 2024 collection
+Q231,viscosity,mPa s,large,True,False,True,CCCCCCC(C)c1ccccc1,GTYIGAUPHJCMLF,2-phenyloctane,C14H22,14,aromatic_one_ring,293.15,not reproduced,Panwar 2023
+Q232,viscosity,mPa s,large,True,False,True,CCCCCCCCCCCCc1ccccc1,KWKXNDCHNDYVRT,dodecylbenzene,C18H30,18,aromatic_one_ring,293.15,open,NIST ThermoML
+Q233,viscosity,mPa s,large,True,False,True,CCCCCCCCCCCCCCCc1ccccc1,JIRNEODMTPGRGV,pentadecylbenzene,C21H36,21,aromatic_one_ring,293.15,open,LG-Transformer database
+Q234,viscosity,mPa s,large,True,True,True,CCCCOC(C)COC(C)COC(C)CO,JDSQBDGCMUXRBM,,C13H28O4,13,alcohol,298.15,open,Chew 2024 collection
+Q235,viscosity,mPa s,large,True,True,True,CCCC(=O)OCC(COC(=O)CCC)OC(=O)CCC,UYXTWWCETRIEDR,tributyrin,C15H26O6,15,ester,298.0,open,NIST mds2-2962
+Q236,viscosity,mPa s,large,True,True,True,CCCCCCC(=O)OC(C)CCCCCC,MXOQDIDFDGDUME,,C15H30O2,15,ester,298.15,open,Chew 2024 collection
+Q237,viscosity,mPa s,large,True,True,True,CCCCCCC(=O)OCC(C)(C)COC(=O)CCCCCC,NRTKYSGFUISGRQ,,C19H36O4,19,ester,298.15,not reproduced,Goussard 2020 collection
+Q238,viscosity,mPa s,large,True,False,True,c1ccc(COCc2ccccc2)cc1,MHDVGSVTJDSBDK,benzyl ether,C14H14O,14,ether,293.15,open,LG-Transformer database
+Q239,viscosity,mPa s,large,True,True,True,CCCCCCCCOCCCCCCCC,NKJOXAZJBOMXID,octyl ether,C16H34O,16,ether,298.15,not reproduced,Goussard 2020 collection
+Q240,viscosity,mPa s,large,True,True,True,O=C(c1ccccc1)c1ccccc1,RWCCWEUUXYIKHB,benzophenone,C13H10O,13,aldehyde_or_ketone,298.15,open,Chew 2024 collection
+Q241,flash_point,degC,ordinary,False,True,True,CCC(C)CC(C)(C)C,AFTPEBDOGXRMNQ,"2,2,4-trimethylhexane",C9H20,9,alkane,,open,Sun 2020 compilation
+Q242,flash_point,degC,ordinary,False,True,True,CCCC(C)(CC)CC,CYWROHZCELEGSE,3-ethyl-3-methylhexane,C9H20,9,alkane,,open,Sun 2020 compilation
+Q243,flash_point,degC,ordinary,False,True,True,CCCC(CC)C(C)C,MVLOWDRGPHBNNF,3-ethyl-2-methylhexane,C9H20,9,alkane,,open,Sun 2020 compilation
+Q244,flash_point,degC,ordinary,False,True,True,CCC(C)(C)C(C)C(C)C,XDRDDPSGUQMOBO,"hexane, 2,3,4,4-tetramethyl-",C10H22,10,alkane,,open,Sun 2020 compilation
+Q245,flash_point,degC,ordinary,False,True,True,CCC(C)C(C)(C)C(C)C,HIHSOGFAVTVMCY,"hexane, 2,3,3,4-tetramethyl-",C10H22,10,alkane,,open,Sun 2020 compilation
+Q246,flash_point,degC,ordinary,False,True,True,CCC(C)C(C)CC(C)C,YMBNRMDSLJNNPF,"2,4,5-trimethylheptane",C10H22,10,alkane,,open,Sun 2020 compilation
+Q247,flash_point,degC,ordinary,False,True,True,CCCC(C)(C)CC(C)C,QALGVLROELGEEM,"2,4,4-trimethylheptane",C10H22,10,alkane,,open,Sun 2020 compilation
+Q248,flash_point,degC,ordinary,False,True,True,CCCC(CC)C(C)(C)C,XYDYODCWVCBIOQ,"3-ethyl-2,2-dimethylhexane",C10H22,10,alkane,,open,Sun 2020 compilation
+Q249,flash_point,degC,ordinary,False,True,True,CCCCC(CC)CCC,NRJUFUBKIFIKFI,4-ethyloctane,C10H22,10,alkane,,open,Sun 2020 compilation
+Q250,flash_point,degC,ordinary,False,True,True,CCCCCC(C)(C)CC,DBULLUBYDONGLT,"3,3-dimethyloctane",C10H22,10,alkane,,open,Sun 2020 compilation
+Q251,flash_point,degC,ordinary,False,True,True,CC1CC(C)C(C)C1,PNUFYSGVPVMNRN,"1,2,4-trimethylcyclopentane",C8H16,8,naphthene_one_ring,,open,Sun 2020 compilation
+Q252,flash_point,degC,ordinary,False,True,True,CC1CCC(C)(C)C1,OBKHYUIZSOIEPG,"1,1,3-trimethylcyclopentane",C8H16,8,naphthene_one_ring,,open,Sun 2020 compilation
+Q253,flash_point,degC,ordinary,False,True,True,CC1CCCCCC1,GYNNXHKOJHMOHS,methylcycloheptane,C8H16,8,naphthene_one_ring,,open,Sun 2020 compilation
+Q254,flash_point,degC,ordinary,False,True,True,C1CCCCCCCC1,GPTJTTCOVDDHER,cyclononane,C9H18,9,naphthene_one_ring,,open,Sun 2020 compilation
+Q255,flash_point,degC,ordinary,False,True,True,CC1CC(C)C(C)CC1C,VWWAILZUSKHANH,"1,2,4,5-tetramethylcyclohexane",C10H20,10,naphthene_one_ring,,open,Sun 2020 compilation
+Q256,flash_point,degC,ordinary,False,True,True,CC1CC(C)CC(C)(C)C1,WOJSMJIXPQLESQ,"1,1,3,5-tetramethylcyclohexane",C10H20,10,naphthene_one_ring,,open,Sun 2020 compilation
+Q257,flash_point,degC,ordinary,False,True,True,CC1CCCCC(C)CC1,GUOSBMCHCJXBMH,,C10H20,10,naphthene_one_ring,,not reproduced,NAWCWD China Lake supplements
+Q258,flash_point,degC,ordinary,False,True,True,CCCC1CCCC(C)C1,HFHJBWYDQAWSIA,1-methyl-3-propylcyclohexane,C10H20,10,naphthene_one_ring,,open,Sun 2020 compilation
+Q259,flash_point,degC,ordinary,False,True,True,CCCC1CCCCC1C,BVYJEKBXVYKYRA,trans-1-methyl-2-propylcyclohexane,C10H20,10,naphthene_one_ring,,open,Sun 2020 compilation
+Q260,flash_point,degC,ordinary,False,True,True,C1CCCCCCCCCCC1,DDTBPAQBQHZRDW,cyclododecane,C12H24,12,naphthene_one_ring,,open,Sun 2020 compilation
+Q261,flash_point,degC,ordinary,False,True,True,C1=CC2CCC1C2,JFNLZVQOOSMTJK,bicyclo[2.2.1]hept-2-ene,C7H10,7,unsaturated,,open,Sun 2020 compilation
+Q262,flash_point,degC,ordinary,False,True,True,CC1=CCCCC1,CTMHWPIWNRWQEG,"cyclohexene, 1-methyl-",C7H12,7,unsaturated,,open,Sun 2020 compilation
+Q263,flash_point,degC,ordinary,False,True,True,CC1C=CCCC1,UZPWKTCMUADILM,3-methyl-1-cyclohexene,C7H12,7,unsaturated,,open,Sun 2020 compilation
+Q264,flash_point,degC,ordinary,False,True,True,CC1=C(C)CCCC1,TXNWMICHNKMOBR,"cyclohexene, 1,2-dimethyl-",C8H14,8,unsaturated,,open,Sun 2020 compilation
+Q265,flash_point,degC,ordinary,False,True,True,CC=CCCC=CC,LAGGTOBQMQHXON,"2,6-octadiene",C8H14,8,unsaturated,,open,Sun 2020 compilation
+Q266,flash_point,degC,ordinary,False,True,True,CCC1C=CCCC1,BAGSBIKCNLYDJO,"cyclohexene, 3-ethyl-",C8H14,8,unsaturated,,open,Sun 2020 compilation
+Q267,flash_point,degC,ordinary,False,True,True,C=CCCCCCC=C,VJHGSLHHMIELQD,"1,8-nonadiene",C9H16,9,unsaturated,,open,Sun 2020 compilation
+Q268,flash_point,degC,ordinary,False,True,True,C=C1C2CCC(C2)C1(C)C,CRPUJAZIXJMDBK,camphene,C10H16,10,unsaturated,,open,Sun 2020 compilation
+Q269,flash_point,degC,ordinary,False,True,True,CC1CC=C(C(C)C)CC1,YYCPSEFQLGXPCO,3-menthene,C10H18,10,unsaturated,,open,Sun 2020 compilation
+Q270,flash_point,degC,ordinary,False,True,True,C#CCCCCCCCCCC,ZVDBUOGYYYNMQI,1-dodecyne,C12H22,12,unsaturated,,open,Sun 2020 compilation
+Q271,flash_point,degC,ordinary,False,True,True,C=C(C)c1cccc(C)c1,XXTQHVKTTBLFRI,1-methyl-3-(prop-1-en-2-yl)benzene,C10H12,10,aromatic_one_ring,,open,Sun 2020 compilation
+Q272,flash_point,degC,ordinary,False,True,True,C=CCc1ccccc1C,SVIHJJUMPAUQNO,1-allyl-2-methylbenzene,C10H12,10,aromatic_one_ring,,open,Sun 2020 compilation
+Q273,flash_point,degC,ordinary,False,True,True,CC=CCc1ccccc1,VUKHQPGJNTXTPY,"benzene, 2-butenyl-",C10H12,10,aromatic_one_ring,,open,Sun 2020 compilation
+Q274,flash_point,degC,ordinary,False,True,True,C=Cc1c(C)cc(C)cc1C,PDELBHCVXBSVPJ,"2,4,6-trimethylstyrene",C11H14,11,aromatic_one_ring,,open,Sun 2020 compilation
+Q275,flash_point,degC,ordinary,False,True,True,CCC(C)Cc1ccccc1,IFDLFCDWOFLKEB,(2-methylbutyl)benzene,C11H16,11,aromatic_one_ring,,open,Sun 2020 compilation
+Q276,flash_point,degC,ordinary,False,True,True,CCCCc1cccc(C)c1,OAPCPUDMDJIBOQ,,C11H16,11,aromatic_one_ring,,open,Sun 2020 compilation
+Q277,flash_point,degC,ordinary,False,True,True,CCCc1cccc(C)c1C,IRUSTUOJENXLMN,"1,2-dimethyl-3-propylbenzene",C11H16,11,aromatic_one_ring,,open,Sun 2020 compilation
+Q278,flash_point,degC,ordinary,False,True,True,CCc1ccc(C(C)C)cc1,GUUDUUDWUWUTPD,"cumene, p-ethyl-",C11H16,11,aromatic_one_ring,,open,Sun 2020 compilation
+Q279,flash_point,degC,ordinary,False,True,True,CCc1cccc(C(C)C)c1,GSLSBTNLESMZTN,"cumene, m-ethyl-",C11H16,11,aromatic_one_ring,,open,Sun 2020 compilation
+Q280,flash_point,degC,ordinary,False,True,True,Cc1ccc(C)c(C(C)C)c1,CLSBTDGUHSQYTO,"cumene, 2,5-dimethyl-",C11H16,11,aromatic_one_ring,,open,Sun 2020 compilation
+Q281,flash_point,degC,ordinary,False,True,True,OC1C=CCC1,PSBABBDEUFNFKJ,2-cyclopenten-1-ol,C5H8O,5,alcohol,,open,Sun 2020 compilation
+Q282,flash_point,degC,ordinary,False,True,True,CCC(C)OCCO,HUWFDQSAXOIUNP,2-sec-butoxyethanol,C6H14O2,6,alcohol,,open,Sun 2020 compilation
+Q283,flash_point,degC,ordinary,False,True,True,CCCC#CCO,BTDWSZJDLLLTMI,2-hexyn-1-ol,C6H10O,6,alcohol,,open,Sun 2020 compilation
+Q284,flash_point,degC,ordinary,False,True,True,C=CCC(O)CC=C,UTGFOWQYZKTZTN,"hepta-1,6-dien-4-ol",C7H12O,7,alcohol,,open,Sun 2020 compilation
+Q285,flash_point,degC,ordinary,False,True,True,C=CCC(C)(O)CC=C,WAXJJHZQRWWQIR,diallyl methyl carbinol,C8H14O,8,alcohol,,open,Sun 2020 compilation
+Q286,flash_point,degC,ordinary,False,True,True,CC1(O)CCCCCC1,XFFKAYOHINCUNU,1-methylcycloheptanol,C8H16O,8,alcohol,,open,Sun 2020 compilation
+Q287,flash_point,degC,ordinary,False,True,True,CCCCCC(C)(O)CC,JEWXYDDSLPIBBO,3-methyl-3-octanol,C9H20O,9,alcohol,,open,Sun 2020 compilation
+Q288,flash_point,degC,ordinary,False,True,True,COc1ccccc1C(C)O,DHHGVIOVURMJEA,1-(2-methoxyphenyl)ethanol,C9H12O2,9,alcohol,,open,Sun 2020 compilation
+Q289,flash_point,degC,ordinary,False,True,True,C#CC(C)(O)c1ccccc1,KSLSOBUAIFEGLT,2-phenyl-3-butyn-2-ol,C10H10O,10,alcohol,,open,Sun 2020 compilation
+Q290,flash_point,degC,ordinary,False,True,True,COc1ccccc1OCC(O)CO,HSRJKNPTNIJEKV,guaifenesin,C10H14O4,10,alcohol,,open,Sun 2020 compilation
+Q291,flash_point,degC,ordinary,False,True,True,COC(=O)CCO,RVGLEPQPVDUSOJ,methyl 3-hydroxypropanoate,C4H8O3,4,ester,,open,Sun 2020 compilation
+Q292,flash_point,degC,ordinary,False,True,True,O=C1C=CCO1,VIHAEDVKXSOUAT,2(5h)-furanone,C4H4O2,4,ester,,open,Sun 2020 compilation
+Q293,flash_point,degC,ordinary,False,True,True,CCC(C)(C)OC(C)=O,JCCIFDCPHCKATH,tert-amyl acetate,C7H14O2,7,ester,,open,Sun 2020 compilation
+Q294,flash_point,degC,ordinary,False,True,True,C=C(C)C(=O)OCCOC(=O)CC(C)=O,IBDVWXAVKPRHCU,,C10H14O5,10,ester,,not reproduced,Serat 2017
+Q295,flash_point,degC,ordinary,False,True,True,C=CCOC(=O)COCCC(C)C,XCWPXUNHSPOFGV,,C10H18O3,10,ester,,open,Sun 2020 compilation
+Q296,flash_point,degC,ordinary,False,True,True,CC=CC(C(=O)OCC)C(=O)OCC,RGFYSRRTXBEBCF,,C10H16O4,10,ester,,open,Sun 2020 compilation
+Q297,flash_point,degC,ordinary,False,True,True,COC(=O)c1ccc(OC)c(OC)c1,BIGQPYZPEWAPBG,"methyl 3,4-dimethoxybenzoate",C10H12O4,10,ester,,open,Sun 2020 compilation
+Q298,flash_point,degC,ordinary,False,True,True,CCCCCCCCC(=O)OCC,BYEVBITUADOIGY,ethyl nonanoate,C11H22O2,11,ester,,open,Sun 2020 compilation
+Q299,flash_point,degC,ordinary,False,True,True,C=C(C)C1CC=C(C)C(OC(C)=O)C1,YTHRBOFHFYZBRJ,carvyl acetate,C12H18O2,12,ester,,open,Sun 2020 compilation
+Q300,flash_point,degC,ordinary,False,True,True,CCCC(=O)OCCc1ccccc1,WFNDDSQUKATKNX,phenethyl butyrate,C12H16O2,12,ester,,open,Sun 2020 compilation
+Q301,flash_point,degC,ordinary,False,True,True,CC1=CCCO1,BGCWDXXJMUHZHE,"2,3-dihydro-5-methylfuran",C5H8O,5,ether,,open,Sun 2020 compilation
+Q302,flash_point,degC,ordinary,False,True,True,CCOCC1CO1,HQCSZRIVJVOYSU,ethyl glycidyl ether,C5H10O2,5,ether,,open,Sun 2020 compilation
+Q303,flash_point,degC,ordinary,False,True,True,CC=CCOC=CC,QOCZFYYPDLVJLP,,C7H12O,7,ether,,open,Sun 2020 compilation
+Q304,flash_point,degC,ordinary,False,True,True,CCOC(C)(C)OCC,FGQLGYBGTRHODR,"2,2-diethoxypropane",C7H16O2,7,ether,,open,Sun 2020 compilation
+Q305,flash_point,degC,ordinary,False,True,True,CCCCCCC1CO1,NJWSNNWLBMSXQR,"1,2-epoxyoctane",C8H16O,8,ether,,open,Sun 2020 compilation
+Q306,flash_point,degC,ordinary,False,True,True,CCOC(CC)(OCC)OCC,FGWYWKIOMUZSQF,triethyl orthopropionate,C9H20O3,9,ether,,open,Sun 2020 compilation
+Q307,flash_point,degC,ordinary,False,True,True,CCOc1ccccc1C=O,DUVJMSPTZMCSTQ,2-ethoxybenzaldehyde,C9H10O2,9,ether,,open,Sun 2020 compilation
+Q308,flash_point,degC,ordinary,False,True,True,Cc1ccccc1OCC1CO1,KFUSXMDYOPXKKT,o-cresyl glycidyl ether,C10H12O2,10,ether,,open,Sun 2020 compilation
+Q309,flash_point,degC,ordinary,False,True,True,COC(C=Cc1ccccc1)OC,MBAOABFNWSOOLU,cinnamic aldehyde dimethyl acetal,C11H14O2,11,ether,,open,Sun 2020 compilation
+Q310,flash_point,degC,ordinary,False,True,True,CCOc1cccc2ccccc12,APWZAIZNWQFZBK,1-ethoxynaphthalene,C12H12O,12,ether,,open,Sun 2020 compilation
+Q311,flash_point,degC,ordinary,False,True,True,C=C(C=O)CCC,RTTWLTLNKLTUJR,2-methylenepentanal,C6H10O,6,aldehyde_or_ketone,,open,Sun 2020 compilation
+Q312,flash_point,degC,ordinary,False,True,True,CCC(=O)C(C)CC,ULPMRIXXHGUZFA,4-methylhexan-3-one,C7H14O,7,aldehyde_or_ketone,,open,Sun 2020 compilation
+Q313,flash_point,degC,ordinary,False,True,True,CC(=O)CCCC(C)C,DPLGXGDPPMLJHN,6-methylheptan-2-one,C8H16O,8,aldehyde_or_ketone,,open,Sun 2020 compilation
+Q314,flash_point,degC,ordinary,False,True,True,CCC(C)=C(C)C(C)=O,WRHRFVOAEDXVPC,"3,4-dimethylhex-3-en-2-one",C8H14O,8,aldehyde_or_ketone,,open,Sun 2020 compilation
+Q315,flash_point,degC,ordinary,False,True,True,CC(=O)c1cc(C)ccc1O,YNPDFBFVMJNGKZ,1-(2-hydroxy-5-methylphenyl)ethanone,C9H10O2,9,aldehyde_or_ketone,,open,Sun 2020 compilation
+Q316,flash_point,degC,ordinary,False,True,True,CCc1ccc(C=O)cc1,QNGNSVIICDLXHT,4-ethylbenzaldehyde,C9H10O,9,aldehyde_or_ketone,,open,Sun 2020 compilation
+Q317,flash_point,degC,ordinary,False,True,True,Cc1ccc(C)c(C=O)c1,SMUVABOERCFKRW,"2,5-dimethylbenzaldehyde",C9H10O,9,aldehyde_or_ketone,,open,Sun 2020 compilation
+Q318,flash_point,degC,ordinary,False,True,True,CC(C)(C)C1CCC(=O)CC1,YKFKEYKJGVSEIX,4-tert-butylcyclohexanone,C10H18O,10,aldehyde_or_ketone,,open,Sun 2020 compilation
+Q319,flash_point,degC,ordinary,False,True,True,CC(C)CCC(=O)c1ccoc1,LVHLZMUFIYAEQB,perilla ketone,C10H14O2,10,aldehyde_or_ketone,,open,Sun 2020 compilation
+Q320,flash_point,degC,ordinary,False,True,True,CC1=CC(=O)C2CC1C2(C)C,DCSCXTJOXBUFGB,verbenone,C10H14O,10,aldehyde_or_ketone,,open,Sun 2020 compilation
+Q321,flash_point,degC,saturated_polycyclic,True,True,True,C1CC2CCC1CC2,GPRLTFBKWDERLU,bicyclo[2.2.2]octane,C8H14,8,saturated_polycyclic,,not reproduced,Serat 2017
+Q322,flash_point,degC,saturated_polycyclic,True,True,True,C1CC2CCCC(C1)C2,WNTGVOIBBXFMLR,bicyclo[3.3.1]nonane,C9H16,9,saturated_polycyclic,,open,Sun 2020 compilation
+Q323,flash_point,degC,saturated_polycyclic,True,True,True,CC1CCC2CC1C2(C)C,XOKSLPVRUOBDEW,pinane,C10H18,10,saturated_polycyclic,,open,Sandia cycloalkane study 2022
+Q324,flash_point,degC,saturated_polycyclic,True,True,True,CC12CC3CC(C1)CC(C)(C3)C2,CWNOIUTVJRWADX,"1,3-dimethyladamantane",C12H20,12,saturated_polycyclic,,open,Sun 2020 compilation
+Q325,flash_point,degC,saturated_polycyclic,True,True,True,C1CCC(CCC2CCCCC2)CC1,IBLVSWYGUFGDMF,"1,2-dicyclohexylethane",C14H26,14,saturated_polycyclic,,open,Sun 2020 compilation
+Q326,flash_point,degC,saturated_polycyclic,True,True,True,CC(C)(C1CCCCC1)C1CCCCC1,CCXLOQVMDTWRSP,"2,2-dicyclohexylpropane",C15H28,15,saturated_polycyclic,,open,Sun 2020 compilation
+Q327,flash_point,degC,saturated_polycyclic,True,True,True,CCC(C1CCCCC1)C1CCCCC1,ROFWOEQFASWFTK,(1-cyclohexylpropyl)cyclohexane,C15H28,15,saturated_polycyclic,,open,Sun 2020 compilation
+Q328,flash_point,degC,saturated_polycyclic,True,True,True,C1CCC(CCCCC2CCCCC2)CC1,UWSSRUCETFDRMI,"butane, 1,4-dicyclohexyl-",C16H30,16,saturated_polycyclic,,open,Sun 2020 compilation
+Q329,flash_point,degC,saturated_polycyclic,True,True,True,CC(CC1CCCCC1)CC1CCCCC1,MUNDOJMYSNYILP,"propane, 1,3-dicyclohexyl-2-methyl-",C16H30,16,saturated_polycyclic,,open,Sun 2020 compilation
+Q330,flash_point,degC,saturated_polycyclic,True,True,True,C1CCC(CCCCCC2CCCCC2)CC1,ALPSDJDPJHLYKS,(5-cyclohexylpentyl)cyclohexane,C17H32,17,saturated_polycyclic,,open,Sun 2020 compilation
+Q331,flash_point,degC,polycyclic_aromatic,True,True,True,Cc1ccc2c(c1)CC=C2,RIGBUHPGSPCSLT,6-methyl-1h-indene,C10H10,10,polycyclic_aromatic,,open,Sun 2020 compilation
+Q332,flash_point,degC,polycyclic_aromatic,True,True,True,Cc1cccc2c1C=CC2,IRAWLGHJHQBREM,4-methyl-1h-indene,C10H10,10,polycyclic_aromatic,,open,Sun 2020 compilation
+Q333,flash_point,degC,polycyclic_aromatic,True,True,True,CCC1CCc2ccccc2C1,JUANVGODPSRCGD,2-ethyltetralin,C12H16,12,polycyclic_aromatic,,open,Sun 2020 compilation
+Q334,flash_point,degC,polycyclic_aromatic,True,True,True,Cc1cc2ccccc2cc1C,WWGUMAYGTYQSGA,"2,3-dimethylnaphthalene",C12H12,12,polycyclic_aromatic,,open,Sun 2020 compilation
+Q335,flash_point,degC,polycyclic_aromatic,True,True,True,Cc1ccc(C)c2ccccc12,APQSQLNWAIULLK,"1,4-dimethylnaphthalene",C12H12,12,polycyclic_aromatic,,open,Sun 2020 compilation
+Q336,flash_point,degC,polycyclic_aromatic,True,True,True,Cc1cccc2c1CCCC2C,BMADLDGHUBLVMQ,"1,2,3,4-tetrahydro-1,5-dimethylnaphthalene",C12H16,12,polycyclic_aromatic,,open,Sun 2020 compilation
+Q337,flash_point,degC,polycyclic_aromatic,True,True,True,Cc1ccc(Cc2ccccc2)cc1,SIYISNUJKMAQBV,4-methyldiphenylmethane,C14H14,14,polycyclic_aromatic,,open,Sun 2020 compilation
+Q338,flash_point,degC,polycyclic_aromatic,True,True,True,Cc1ccccc1Cc1ccccc1,PQTAUFTUHHRKSS,2-methyldiphenylmethane,C14H14,14,polycyclic_aromatic,,open,Sun 2020 compilation
+Q339,flash_point,degC,polycyclic_aromatic,True,True,True,CCc1cc2ccccc2c2ccccc12,ZWANHXINCHPSIK,9-ethylphenanthrene,C16H14,16,polycyclic_aromatic,,open,Sun 2020 compilation
+Q340,flash_point,degC,polycyclic_aromatic,True,True,True,c1ccc2c(c1)Cc1c-2ccc2ccccc12,HKMTVMBEALTRRR,11h-benzo[a]fluorene,C17H12,17,polycyclic_aromatic,,open,Sun 2020 compilation
+Q341,flash_point,degC,large,True,True,True,CCCCC(CCCC)CCCC,YXSQPZMAIVSYDV,5-butylnonane,C13H28,13,alkane,,open,Sun 2020 compilation
+Q342,flash_point,degC,large,True,True,True,CCCCCCCCCCC(C)C,HGEMCUOAMCILCP,"dodecane, 2-methyl-",C13H28,13,alkane,,open,Sun 2020 compilation
+Q343,flash_point,degC,large,True,True,True,CC(C)CC(C)(C)CC(C)(C)CC(C)(C)C,RDUBCTHNBWFPTP,"2,2,4,4,6,6,8-heptamethylnonane",C16H34,16,alkane,,open,Sun 2020 compilation
+Q344,flash_point,degC,large,True,True,True,CCCCCCCC1CCCCC1,MSTLSCNJAHAQNU,heptylcyclohexane,C13H26,13,naphthene_one_ring,,open,Sun 2020 compilation
+Q345,flash_point,degC,large,True,True,True,CCCCCCCCCC1CCCCC1,CLMFECCMAVQYQA,nonylcyclohexane,C15H30,15,naphthene_one_ring,,open,Sun 2020 compilation
+Q346,flash_point,degC,large,True,True,True,CCCCCCCCCCCCC1CCCCC1,BLRBGKYYWDBAQQ,dodecylcyclohexane,C18H36,18,naphthene_one_ring,,open,Sun 2020 compilation
+Q347,flash_point,degC,large,True,True,True,C#CCCCCCCCCCCC,GZEDKDBFUBPZNG,1-tridecyne,C13H24,13,unsaturated,,open,Sun 2020 compilation
+Q348,flash_point,degC,large,True,True,True,C=C1CCC=C(C)CCC2C1CC2(C)C,NPNUFJAVOOONJE,beta-caryophyllene,C15H24,15,unsaturated,,open,Sun 2020 compilation
+Q349,flash_point,degC,large,True,True,True,CC=CCCCCCCCCCCCCCCCCC,VHMBMZSDFOQAHR,,C20H40,20,unsaturated,,open,Sun 2020 compilation
+Q350,flash_point,degC,large,True,True,True,CC(C)CC(C)Cc1ccccc1,QXXSGHXNHITGDL,"(2,4-dimethylpentyl)benzene",C13H20,13,aromatic_one_ring,,open,Sun 2020 compilation
+Q351,flash_point,degC,large,True,True,True,CCCCCCC(C)c1ccccc1,GTYIGAUPHJCMLF,2-phenyloctane,C14H22,14,aromatic_one_ring,,open,Sun 2020 compilation
+Q352,flash_point,degC,large,True,True,True,CC(C)(C)c1cc(C(C)(C)C)cc(C(C)(C)C)c1,GUFMBISUSZUUCB,"1,3,5-tri-tert-butylbenzene",C18H30,18,aromatic_one_ring,,open,Sun 2020 compilation
+Q353,flash_point,degC,large,True,True,True,OC(c1ccccc1)(c1ccccc1)c1ccccc1,LZTRCELOJRDYMQ,triphenylmethanol,C19H16O,19,alcohol,,open,Sun 2020 compilation
+Q354,flash_point,degC,large,True,True,True,OC(c1ccccc1)c1ccc(-c2ccccc2)cc1,WMFZVLIHQVUVGO,,C19H16O,19,alcohol,,open,Sun 2020 compilation
+Q355,flash_point,degC,large,True,True,True,O=C(OC1CCCCC1)c1ccccc1,DQZKGSRJOUYVPL,cyclohexyl benzoate,C13H16O2,13,ester,,open,Sun 2020 compilation
+Q356,flash_point,degC,large,True,True,True,CCCCCCCC(=O)OC(=O)CCCCCCC,RAFYDKXYXRZODZ,octanoic anhydride,C16H30O3,16,ester,,open,Sun 2020 compilation
+Q357,flash_point,degC,large,True,True,True,O=CC12CC=CCC1C1CC=CCC1O2,XNYGOEGATLFFOX,mgk repellent 11,C13H16O2,13,ether,,open,Sun 2020 compilation
+Q358,flash_point,degC,large,True,True,True,CC=Cc1ccc(OCc2ccccc2)c(OC)c1,YKSSSKBJDZDZTD,1-benzyloxy-2-methoxy-4-(1-propenyl)benzene,C17H18O2,17,ether,,open,Sun 2020 compilation
+Q359,flash_point,degC,large,True,True,True,CC12CCC(=O)C=C1CCC1C2CCC2(C)C1CCC2(C)O,GCKMFJBGXUYNAG,17-hydroxy-17-methylandrost-4-en-3-one,C20H30O2,20,aldehyde_or_ketone,,open,Sun 2020 compilation
+Q360,flash_point,degC,large,True,True,True,CCCCCCCCOc1ccc(C(=O)c2ccccc2)c(O)c1,QUAMTGJKVDWJEQ,octabenzone,C21H26O3,21,aldehyde_or_ketone,,open,Sun 2020 compilation
+Q361,heating_value,MJ/kg,ordinary,False,False,True,CCC(C)(C)CC,AEXMKKGTQYQZCS,"3,3-dimethylpentane",C7H16,7,alkane,,open,LG-Transformer database
+Q362,heating_value,MJ/kg,ordinary,False,False,True,CCC(CC)CC,AORMDLNPRGXHHL,3-ethylpentane,C7H16,7,alkane,,open,LG-Transformer database
+Q363,heating_value,MJ/kg,ordinary,False,False,True,CCCC(C)CCC,CHBAWFGIXDBEBT,4-methylheptane,C8H18,8,alkane,,open,LG-Transformer database
+Q364,heating_value,MJ/kg,ordinary,False,False,True,CC(C)(C)CC(C)(C)C,GUMULFRCHLJNDY,"2,2,4,4-tetramethylpentane",C9H20,9,alkane,,open,LG-Transformer database
+Q365,heating_value,MJ/kg,ordinary,False,False,True,CC(C)C(C)(C)C(C)C,JLCYYQOQSAMWTA,"2,3,3,4-tetramethylpentane",C9H20,9,alkane,,open,LG-Transformer database
+Q366,heating_value,MJ/kg,ordinary,False,False,True,CCC(C)(C)C(C)(C)C,QUKOJKFJIHSBKV,"2,2,3,3-tetramethylpentane",C9H20,9,alkane,,open,LG-Transformer database
+Q367,heating_value,MJ/kg,ordinary,False,False,True,CCC(C)(C)CC(C)C,SVEMKBCPZYWEPH,"2,4,4-trimethylhexane",C9H20,9,alkane,,open,LG-Transformer database
+Q368,heating_value,MJ/kg,ordinary,False,False,True,CCC(CC)C(C)(C)C,CLZCPQKGOAXOJT,"2,2-dimethyl-3-ethylpentane",C9H20,9,alkane,,open,LG-Transformer database
+Q369,heating_value,MJ/kg,ordinary,False,False,True,CCCCC(C)CCCC,TYSIILFJZXHVPU,5-methylnonane,C10H22,10,alkane,,open,LG-Transformer database
+Q370,heating_value,MJ/kg,ordinary,False,True,True,CCCCCCC(C)CCCC,QULNVKABFWNUCW,5-methylundecane,C12H26,12,alkane,,not reproduced,NAWCWD China Lake supplements
+Q371,heating_value,MJ/kg,ordinary,False,False,True,CC1CCCC1,GDOPTJXRTPNYNR,methylcyclopentane,C6H12,6,naphthene_one_ring,,open,LG-Transformer database
+Q372,heating_value,MJ/kg,ordinary,False,False,True,CC1(C)CCCC1,QWHNJUXXYKPLQM,gem-dimethylcyclopentane,C7H14,7,naphthene_one_ring,,open,LG-Transformer database
+Q373,heating_value,MJ/kg,ordinary,False,False,True,CC1CCCC1C,RIRARCHMRDHZAR,"trans-1,2-dimethylcyclopentane",C7H14,7,naphthene_one_ring,,open,LG-Transformer database
+Q374,heating_value,MJ/kg,ordinary,False,False,True,CCC1CCCC1,IFTRQJLVEBNKJK,ethylcyclopentane,C7H14,7,naphthene_one_ring,,open,LG-Transformer database
+Q375,heating_value,MJ/kg,ordinary,False,False,True,CC1CCCCC1C,KVZJLSYJROEPSQ,"cis-1,2-dimethylcyclohexane",C8H16,8,naphthene_one_ring,,open,LG-Transformer database
+Q376,heating_value,MJ/kg,ordinary,False,False,True,CCC1CCCCC1,IIEWJVIFRVWJOD,ethylcyclohexane,C8H16,8,naphthene_one_ring,,open,LG-Transformer database
+Q377,heating_value,MJ/kg,ordinary,False,False,True,C1CCCCCCCC1,GPTJTTCOVDDHER,cyclononane,C9H18,9,naphthene_one_ring,,open,LG-Transformer database
+Q378,heating_value,MJ/kg,ordinary,False,False,True,CC1CC(C)CC(C)C1,ODNRTOSCFYDTKF,"1,3,5-trimethylcyclohexane",C9H18,9,naphthene_one_ring,,open,LG-Transformer database
+Q379,heating_value,MJ/kg,ordinary,False,False,True,CCCC1(C)CCCC1,HICYLMKNNFKEMK,"cyclopentane, 1-methyl-1-propyl-",C9H18,9,naphthene_one_ring,,open,LG-Transformer database
+Q380,heating_value,MJ/kg,ordinary,False,False,True,CC1CCC(C)C(C)C1C,OOQVBBNTNKHXSN,"1,2,3,4-tetramethylcyclohexane",C10H20,10,naphthene_one_ring,,open,LG-Transformer database
+Q381,heating_value,MJ/kg,ordinary,False,False,True,C=CC=C,KAKZBPTYRLMSJV,"1,3-butadiene",C4H6,4,unsaturated,,open,LG-Transformer database
+Q382,heating_value,MJ/kg,ordinary,False,False,True,C=C=CCC,LVMTVPFRTKXRPH,"1,2-pentadiene",C5H8,5,unsaturated,,open,LG-Transformer database
+Q383,heating_value,MJ/kg,ordinary,False,False,True,C=C(C)C(=C)C,SDJHPPZKZZWAKF,biisopropenyl,C6H10,6,unsaturated,,open,LG-Transformer database
+Q384,heating_value,MJ/kg,ordinary,False,False,True,CC#CCCC,MELUCTCJOARQQG,2-hexyne,C6H10,6,unsaturated,,open,LG-Transformer database
+Q385,heating_value,MJ/kg,ordinary,False,False,True,CCC#CCC,DQQNMIPXXNPGCV,3-hexyne,C6H10,6,unsaturated,,open,LG-Transformer database
+Q386,heating_value,MJ/kg,ordinary,False,False,True,C1=CCCCCC1,ZXIJMRYMVAMXQP,cycloheptene,C7H12,7,unsaturated,,open,LG-Transformer database
+Q387,heating_value,MJ/kg,ordinary,False,False,True,C=CCCCCC,ZGEGCLOFRBLKSE,1-heptene,C7H14,7,unsaturated,,open,LG-Transformer database
+Q388,heating_value,MJ/kg,ordinary,False,False,True,C#CCCCCCC,UMIPWJGWASORKV,1-octyne,C8H14,8,unsaturated,,open,LG-Transformer database
+Q389,heating_value,MJ/kg,ordinary,False,False,True,C=C(C)CCC(=C)C,DSAYAFZWRDYBQY,bimethallyl,C8H14,8,unsaturated,,open,LG-Transformer database
+Q390,heating_value,MJ/kg,ordinary,False,False,True,C=CCCCCCCCCC,DCTOHCCUXLBQMS,1-undecene,C11H22,11,unsaturated,,open,LG-Transformer database
+Q391,heating_value,MJ/kg,ordinary,False,False,True,CCc1cccc(C)c1,ZLCSFXXPPANWQY,3-ethyltoluene,C9H12,9,aromatic_one_ring,,open,LG-Transformer database
+Q392,heating_value,MJ/kg,ordinary,False,False,True,Cc1ccc(C)c(C)c1,GWHJZXXIDMPWGX,"1,2,4-trimethylbenzene",C9H12,9,aromatic_one_ring,,open,LG-Transformer database
+Q393,heating_value,MJ/kg,ordinary,False,False,True,Cc1cccc(C)c1C,FYGHSUNMUKGBRK,"1,2,3-trimethylbenzene",C9H12,9,aromatic_one_ring,,open,LG-Transformer database
+Q394,heating_value,MJ/kg,ordinary,False,False,True,C=C(CC)c1ccccc1,SQHOHKQMTHROSF,but-1-en-2-ylbenzene,C10H12,10,aromatic_one_ring,,open,LG-Transformer database
+Q395,heating_value,MJ/kg,ordinary,False,False,True,C=Cc1cccc(CC)c1,XHUZSRRCICJJCN,3-ethylstyrene,C10H12,10,aromatic_one_ring,,open,LG-Transformer database
+Q396,heating_value,MJ/kg,ordinary,False,False,True,CCCc1cccc(C)c1,QUEBYVKXYIKVSO,3-propyltoluene,C10H14,10,aromatic_one_ring,,open,LG-Transformer database
+Q397,heating_value,MJ/kg,ordinary,False,False,True,CCCc1ccccc1C,YQZBFMJOASEONC,2-propyltoluene,C10H14,10,aromatic_one_ring,,open,LG-Transformer database
+Q398,heating_value,MJ/kg,ordinary,False,False,True,CCc1cc(C)cc(C)c1,LMAUULKNZLEMGN,5-ethyl-m-xylene,C10H14,10,aromatic_one_ring,,open,LG-Transformer database
+Q399,heating_value,MJ/kg,ordinary,False,False,True,CCc1cc(C)ccc1C,AXIUBBVSOWPLDA,2-ethyl-p-xylene,C10H14,10,aromatic_one_ring,,open,LG-Transformer database
+Q400,heating_value,MJ/kg,ordinary,False,False,True,Cc1cc(C)c(C)cc1C,SQNZJJAZBFDUTD,"1,2,4,5-tetramethylbenzene",C10H14,10,aromatic_one_ring,,open,LG-Transformer database
+Q401,heating_value,MJ/kg,ordinary,False,False,True,CC(C)(C)O,DKGAVHZHDRPRBM,tert-butanol,C4H10O,4,alcohol,,open,LG-Transformer database
+Q402,heating_value,MJ/kg,ordinary,False,False,True,CCC(O)CO,BMRWNKZVCUKKSR,"1,2-butanediol",C4H10O2,4,alcohol,,open,LG-Transformer database
+Q403,heating_value,MJ/kg,ordinary,False,False,True,CC(C)(CO)CO,SLCVBVWXLSEKPL,neopentyl glycol,C5H12O2,5,alcohol,,open,LG-Transformer database
+Q404,heating_value,MJ/kg,ordinary,False,False,True,CCOCC(C)O,JOLQKTGDSGKSKJ,1-ethoxy-2-propanol,C5H12O2,5,alcohol,,open,LG-Transformer database
+Q405,heating_value,MJ/kg,ordinary,False,True,True,OCC1OC(O)C(O)C(O)C1O,WQZGKKKJIJFFOK,hexopyranose,C6H12O6,6,alcohol,,open,NIST ThermoML
+Q406,heating_value,MJ/kg,ordinary,False,False,True,OCCCCCCO,XXMIOPMDWAUFGU,"1,6-hexanediol",C6H14O2,6,alcohol,,open,LG-Transformer database
+Q407,heating_value,MJ/kg,ordinary,False,False,True,CCCCCC(C)O,CETWDUZRCINIHU,2-heptanol,C7H16O,7,alcohol,,open,LG-Transformer database
+Q408,heating_value,MJ/kg,ordinary,False,False,True,CCCCCOCCO,QVQDALFNSIKMBH,"ethanol, 2-(pentyloxy)-",C7H16O2,7,alcohol,,open,LG-Transformer database
+Q409,heating_value,MJ/kg,ordinary,False,False,True,OCC1COc2ccccc2O1,GWQOQQVKVOOHTI,"(2,3-dihydro-1,4-benzodioxin-2-yl)methanol",C9H10O3,9,alcohol,,open,NIST ThermoML
+Q410,heating_value,MJ/kg,ordinary,False,True,True,OC12CC3CC(CC(C3)C1)C2,VLLNJDMHDJRNFK,1-adamantanol,C10H16O,10,alcohol,,open,NIST ThermoML
+Q411,heating_value,MJ/kg,ordinary,False,True,True,COC(=O)CCC(C)=O,UAGJVSRUFNSIHR,methyl levulinate,C6H10O3,6,ester,,open,NIST ThermoML
+Q412,heating_value,MJ/kg,ordinary,False,True,True,COC(=O)c1ccc(O)cc1,LXCFILQKKLGQFO,methyl 4-hydroxybenzoate,C8H8O3,8,ester,,open,NIST ThermoML
+Q413,heating_value,MJ/kg,ordinary,False,False,True,O=COCc1ccccc1,UYWQUFXKFGHYNT,benzyl formate,C8H8O2,8,ester,,open,LG-Transformer database
+Q414,heating_value,MJ/kg,ordinary,False,False,True,CCCCOC(=O)CCC(C)=O,ISBWNEKJSSLXOD,butyl levulinate,C9H16O3,9,ester,,open,NIST ThermoML
+Q415,heating_value,MJ/kg,ordinary,False,True,True,CCOC(=O)c1ccccc1O,GYCKQBWUSACYIF,ethyl salicylate,C9H10O3,9,ester,,open,NIST ThermoML
+Q416,heating_value,MJ/kg,ordinary,False,True,True,COC(=O)c1ccc(OC)cc1,DDIZAANNODHTRB,methyl 4-methoxybenzoate,C9H10O3,9,ester,,open,NIST ThermoML
+Q417,heating_value,MJ/kg,ordinary,False,False,True,CCCCCCCCOC(C)=O,YLYBTZIQSIBWLI,octyl acetate,C10H20O2,10,ester,,open,LG-Transformer database
+Q418,heating_value,MJ/kg,ordinary,False,True,True,COC(=O)C=Cc1ccc(O)c(OC)c1,AUJXJFHANFIVKH,,C11H12O4,11,ester,,open,NIST ThermoML
+Q419,heating_value,MJ/kg,ordinary,False,True,True,CCCCCCCCCC(=O)OCC,RGXWDWUGBIJHDO,ethyl caprate,C12H24O2,12,ester,,open,NIST ThermoML
+Q420,heating_value,MJ/kg,ordinary,False,True,True,CCCCCCOC(=O)CCCCC,NCDCLPBOMHPFCV,hexyl hexanoate,C12H24O2,12,ester,,open,NIST ThermoML
+Q421,heating_value,MJ/kg,ordinary,False,True,True,O=Cc1ccoc1,AZVSIHIBYRHSLB,3-furaldehyde,C5H4O2,5,ether,,open,NIST ThermoML
+Q422,heating_value,MJ/kg,ordinary,False,False,True,CCC(C)(C)OC,HVZJRWJGKQPSFL,tert-amyl methyl ether,C6H14O,6,ether,,open,LG-Transformer database
+Q423,heating_value,MJ/kg,ordinary,False,False,True,CCCOCCC,POLCUAVZOMRGSN,propyl ether,C6H14O,6,ether,,open,LG-Transformer database
+Q424,heating_value,MJ/kg,ordinary,False,True,True,Cc1cc(C=O)oc1C,JPTPEPVCVXGNJM,"4,5-dimethyl-2-furaldehyde",C7H8O2,7,ether,,open,NIST ThermoML
+Q425,heating_value,MJ/kg,ordinary,False,False,True,CC(C)COC(C)(C)C,UPOMCDPCTBJJDA,,C8H18O,8,ether,,open,LG-Transformer database
+Q426,heating_value,MJ/kg,ordinary,False,False,True,COCCOCCOCCOCCOC,ZUHZGEOKBKGPSW,tetraglyme,C10H22O5,10,ether,,open,LG-Transformer database
+Q427,heating_value,MJ/kg,ordinary,False,True,True,O=Cc1coc2ccccc2c1=O,FSMYWBQIMDSGQP,chromone-3-carboxaldehyde,C10H6O3,10,ether,,open,NIST ThermoML
+Q428,heating_value,MJ/kg,ordinary,False,True,True,CC(C)(C)OCc1ccccc1,TZGIRWVSWPFWBP,,C11H16O,11,ether,,open,NIST ThermoML
+Q429,heating_value,MJ/kg,ordinary,False,True,True,COc1ccc2oc(=O)cc(C)c2c1,KNGPIBWCWOQBEK,,C11H10O3,11,ether,,open,NIST ThermoML
+Q430,heating_value,MJ/kg,ordinary,False,True,True,Cc1ccc2occ(C=O)c(=O)c2c1,GBWMIOYSMWCYIZ,,C11H8O3,11,ether,,open,NIST ThermoML
+Q431,heating_value,MJ/kg,ordinary,False,True,True,CC(=O)c1ccco1,IEMMBWWQXVXBEU,2-acetylfuran,C6H6O2,6,aldehyde_or_ketone,,open,NIST ThermoML
+Q432,heating_value,MJ/kg,ordinary,False,True,True,CC1=CC(=O)C=CC1=O,VTWDKFNVVLAELH,p-toluquinone,C7H6O2,7,aldehyde_or_ketone,,open,NIST ThermoML
+Q433,heating_value,MJ/kg,ordinary,False,True,True,O=C1CCCc2occc21,DXWQOYPYNPSVRL,"6,7-dihydro-4(5h)-benzofuranone",C8H8O2,8,aldehyde_or_ketone,,open,NIST ThermoML
+Q434,heating_value,MJ/kg,ordinary,False,True,True,O=C1COc2ccccc21,MGKPCLNUSDGXGT,benzofuran-3(2h)-one,C8H6O2,8,aldehyde_or_ketone,,open,NIST ThermoML
+Q435,heating_value,MJ/kg,ordinary,False,True,True,COc1ccc(C(C)=O)cc1,NTPLXRHDUXRPNE,4'-methoxyacetophenone,C9H10O2,9,aldehyde_or_ketone,,open,NIST ThermoML
+Q436,heating_value,MJ/kg,ordinary,False,True,True,COc1cccc(C(C)=O)c1,BAYUSCHCCGXLAY,3'-methoxyacetophenone,C9H10O2,9,aldehyde_or_ketone,,open,NIST ThermoML
+Q437,heating_value,MJ/kg,ordinary,False,True,True,COc1ccccc1C(C)=O,DWPLEOPKBWNPQV,2'-methoxyacetophenone,C9H10O2,9,aldehyde_or_ketone,,open,NIST ThermoML
+Q438,heating_value,MJ/kg,ordinary,False,True,True,COc1cccc2c1CCCC2=O,BRCPWISABURVIH,5-methoxy-1-tetralone,C11H12O2,11,aldehyde_or_ketone,,open,NIST ThermoML
+Q439,heating_value,MJ/kg,ordinary,False,True,True,O=C1CCCC2=CCC=CC=C12,BGWYGFPEBUJQFM,,C11H12O,11,aldehyde_or_ketone,,open,NIST ThermoML
+Q440,heating_value,MJ/kg,ordinary,False,True,True,O=C1CCCCC1C1(O)CCCCC1,AERVJOBGBMEFDV,,C12H20O2,12,aldehyde_or_ketone,,open,NIST ThermoML
+Q441,heating_value,MJ/kg,saturated_polycyclic,True,False,True,C1CC1C(C1CC1)C1CC1,FTOQDVQNXMABKE,,C10H16,10,saturated_polycyclic,,open,NIST ThermoML
+Q442,heating_value,MJ/kg,saturated_polycyclic,True,False,True,C1CC2C3CCC(C3)C2C1,LPSXSORODABQKT,tetrahydrodicyclopentadiene,C10H16,10,saturated_polycyclic,,not reproduced,NAWCWD China Lake supplements
+Q443,heating_value,MJ/kg,saturated_polycyclic,True,False,True,C1CCC2CCCCC2C1,NNBZCPXTIHJBJL,decalin,C10H18,10,saturated_polycyclic,,open,LG-Transformer database
+Q444,heating_value,MJ/kg,saturated_polycyclic,True,False,True,CC1CCC2(C(C)C)CC12,GCTNBVHDRFKLLK,,C10H18,10,saturated_polycyclic,,not reproduced,NAWCWD China Lake supplements
+Q445,heating_value,MJ/kg,saturated_polycyclic,True,False,True,C1CCC(C2CCCCC2)CC1,WVIIMZNLDWSIRH,bicyclohexyl,C12H22,12,saturated_polycyclic,,open,LG-Transformer database
+Q446,heating_value,MJ/kg,saturated_polycyclic,True,False,True,CC(C)C1CCC2(C1)C(C)CCCC2C,HFHBKDQLMMKJAY,,C15H28,15,saturated_polycyclic,,not reproduced,NAWCWD China Lake papers
+Q447,heating_value,MJ/kg,saturated_polycyclic,True,False,True,CC(C)C1CCC2CCCC(C)C2(C)C1,AJWBFJHTFGRNDG,,C15H28,15,saturated_polycyclic,,not reproduced,NAWCWD China Lake papers
+Q448,heating_value,MJ/kg,saturated_polycyclic,True,False,True,CC1CCC23CC1C(C)(C)C2CCC3C,JJTQQGNEXQKQRF,,C15H26,15,saturated_polycyclic,,not reproduced,NAWCWD China Lake papers
+Q449,heating_value,MJ/kg,saturated_polycyclic,True,False,True,CC1CCCC(C)C2CC(C)(C)C2CC1,SITKOPDZOGHVLY,,C15H28,15,saturated_polycyclic,,open,Sandia cycloalkane study 2022
+Q450,heating_value,MJ/kg,saturated_polycyclic,True,False,True,C1C2CC3CC1CC(C14CC5CC(CC(C5)C1)C4)(C2)C3,MPXKIFWZOQVOLN,"1,1'-biadamantane",C20H30,20,saturated_polycyclic,,open,NIST ThermoML
+Q451,heating_value,MJ/kg,polycyclic_aromatic,True,True,True,Cc1ccccc1-c1ccccc1C,ABMKWMASVFVTMD,"2,2'-dimethylbiphenyl",C14H14,14,polycyclic_aromatic,,open,NIST Bartlesville reports
+Q452,heating_value,MJ/kg,polycyclic_aromatic,True,True,True,Cc1ccccc1Cc1ccccc1,PQTAUFTUHHRKSS,2-methyldiphenylmethane,C14H14,14,polycyclic_aromatic,,open,NIST Bartlesville reports
+Q453,heating_value,MJ/kg,polycyclic_aromatic,True,True,True,c1ccc2c(c1)Cc1ccccc1C2,WPDAVTSOEQEGMS,"9,10-dihydroanthracene",C14H12,14,polycyclic_aromatic,,open,NIST Bartlesville reports
+Q454,heating_value,MJ/kg,polycyclic_aromatic,True,True,True,c1ccc2cc3c(cc2c1)CCCC3,XBDYBAVJXHJMNQ,"1,2,3,4-tetrahydroanthracene",C14H14,14,polycyclic_aromatic,,open,NIST Bartlesville reports
+Q455,heating_value,MJ/kg,polycyclic_aromatic,True,True,True,Cc1c2ccccc2cc2ccccc12,CPGPAVAKSZHMBP,9-methylanthracene,C15H12,15,polycyclic_aromatic,,open,NIST ThermoML
+Q456,heating_value,MJ/kg,polycyclic_aromatic,True,True,True,CC(C)(C)c1ccc(-c2ccccc2)cc1,CDOYZTOFTGTGBC,4-tert-butylbiphenyl,C16H18,16,polycyclic_aromatic,,open,NIST ThermoML
+Q457,heating_value,MJ/kg,polycyclic_aromatic,True,True,True,CC(C)(C)c1ccc2c(c1)Cc1cc(C(C)(C)C)ccc1-2,DFZYPLLGAQIQTD,,C21H26,21,polycyclic_aromatic,,open,NIST ThermoML
+Q458,heating_value,MJ/kg,polycyclic_aromatic,True,True,True,c1cc2ccc3ccc4ccc5ccc6ccc1c1c2c3c4c5c61,VPUGDVKSAQVFFS,coronene,C24H12,24,polycyclic_aromatic,,open,NIST ThermoML
+Q459,heating_value,MJ/kg,polycyclic_aromatic,True,True,True,c1ccc(-c2cc(-c3ccccc3)cc(-c3ccccc3)c2)cc1,SXWIAEOZZQADEY,"1,3,5-triphenylbenzene",C24H18,24,polycyclic_aromatic,,open,NIST ThermoML
+Q460,heating_value,MJ/kg,polycyclic_aromatic,True,True,True,c1ccc(-c2cccc(-c3ccccc3)c2-c2ccccc2)cc1,CHBDXRNMDNRJJC,,C24H18,24,polycyclic_aromatic,,open,NIST ThermoML
+Q461,heating_value,MJ/kg,large,True,False,True,CCCCCCCCCCCCCC,BGHCVCJVXZWKCC,,C14H30,14,alkane,,open,LG-Transformer database
+Q462,heating_value,MJ/kg,large,True,False,True,CCCCCCCCCCCCCCC,YCOZIPAWZNQLMR,,C15H32,15,alkane,,open,LG-Transformer database
+Q463,heating_value,MJ/kg,large,True,False,True,CCCCCCCCCCCCCCCC,DCAYPVUWAIABOU,,C16H34,16,alkane,,open,LG-Transformer database
+Q464,heating_value,MJ/kg,large,True,False,True,CCCCCCCCCCCC1CCCC1,FIWKORYTHDYMGF,undecylcyclopentane,C16H32,16,naphthene_one_ring,,open,LG-Transformer database
+Q465,heating_value,MJ/kg,large,True,False,True,CCCCCCCCCCCCCCC1CCCCC1,NQAVPKIJZCHUNS,tetradecylcyclohexane,C20H40,20,naphthene_one_ring,,open,LG-Transformer database
+Q466,heating_value,MJ/kg,large,True,False,True,CCCCCCCCCCCCCCCCCCC1CCCC1,BMGGVLNZZWZSDT,,C23H46,23,naphthene_one_ring,,open,LG-Transformer database
+Q467,heating_value,MJ/kg,large,True,False,True,C=CCCCCCCCCCCC,VQOXUMQBYILCKR,1-tridecene,C13H26,13,unsaturated,,open,LG-Transformer database
+Q468,heating_value,MJ/kg,large,True,False,True,C=CCCCCCCCCCCCC,HFDVRLIODXPAHB,1-tetradecene,C14H28,14,unsaturated,,open,LG-Transformer database
+Q469,heating_value,MJ/kg,large,True,False,True,C=CCCCCCCCCCCCCC,PJLHTVIBELQURV,1-pentadecene,C15H30,15,unsaturated,,open,LG-Transformer database
+Q470,heating_value,MJ/kg,large,True,False,True,CCCCCCCCCc1ccccc1,LIXVMPBOGDCSRM,nonylbenzene,C15H24,15,aromatic_one_ring,,open,LG-Transformer database
+Q471,heating_value,MJ/kg,large,True,False,True,CCc1cc(CC)c(CC)c(CC)c1CC,JREJWHNDQOGSQT,pentaethylbenzene,C16H26,16,aromatic_one_ring,,open,LG-Transformer database
+Q472,heating_value,MJ/kg,large,True,False,True,CCCCCCCCCCCc1ccccc1,XBEADGFTLHRJRB,undecylbenzene,C17H28,17,aromatic_one_ring,,open,LG-Transformer database
+Q473,heating_value,MJ/kg,large,True,True,True,OC1c2ccccc2-c2ccccc21,AFMVESZOYKHDBJ,9-hydroxyfluorene,C13H10O,13,alcohol,,open,NIST ThermoML
+Q474,heating_value,MJ/kg,large,True,True,True,OC1c2ccccc2Oc2ccccc21,JFRMYMMIJXLMBB,9-hydroxyxanthene,C13H10O2,13,alcohol,,open,NIST ThermoML
+Q475,heating_value,MJ/kg,large,True,False,True,CCCCCCCCC(=O)OCCCC,DOLFPCDDMUMIMR,butyl nonanoate,C13H26O2,13,ester,,open,LG-Transformer database
+Q476,heating_value,MJ/kg,large,True,False,True,CCCCCCCCCCCC(=O)OC,UQDUPQYQJKYHQI,methyl laurate,C13H26O2,13,ester,,open,LG-Transformer database
+Q477,heating_value,MJ/kg,large,True,True,True,c1ccc2c(c1)Cc1ccccc1O2,GJCOSYZMQJWQCA,xanthene,C13H10O,13,ether,,open,NIST ThermoML
+Q478,heating_value,MJ/kg,large,True,True,True,CC1(C)c2ccccc2Oc2ccccc21,MTVNAPYHLASOSX,"9,9-dimethylxanthene",C15H14O,15,ether,,open,NIST ThermoML
+Q479,heating_value,MJ/kg,large,True,True,True,O=C1c2ccccc2-c2ccccc21,YLQWCDOCJODRMT,9-fluorenone,C13H8O,13,aldehyde_or_ketone,,open,NIST ThermoML
+Q480,heating_value,MJ/kg,large,True,True,True,O=Cc1ccc2c(c1)Cc1ccccc1-2,MNQGEQSXFDKAPY,2-fluorenecarboxaldehyde,C14H10O,14,aldehyde_or_ketone,,open,NIST ThermoML
+Q481,cetane_number,1,ordinary,False,False,True,CCCCC,OFBQJSOFQDEBGM,pentane,C5H12,5,alkane,,open,LG-Transformer database
+Q482,cetane_number,1,ordinary,False,False,True,CC(C)C(C)(C)C,ZISSAWUMDACLOM,"2,2,3-trimethylbutane",C7H16,7,alkane,,open,LG-Transformer database
+Q483,cetane_number,1,ordinary,False,False,True,CC(C)CC(C)C,BZHMBWZPUJHVEE,"2,4-dimethylpentane",C7H16,7,alkane,,open,LG-Transformer database
+Q484,cetane_number,1,ordinary,False,False,True,CCC(C)C(C)C,WGECXQBGLLYSFP,"2,3-dimethylpentane",C7H16,7,alkane,,open,LG-Transformer database
+Q485,cetane_number,1,ordinary,False,False,True,CC(C)C(C)C(C)C,RLPGDEORIPLBNF,"2,3,4-trimethylpentane",C8H18,8,alkane,,open,LG-Transformer database
+Q486,cetane_number,1,ordinary,False,False,True,CC(C)CC(C)(C)C,NHTMVDHEPJAVLT,"2,2,4-trimethylpentane",C8H18,8,alkane,,open,LG-Transformer database
+Q487,cetane_number,1,ordinary,False,False,True,CCCCC(C)CC,LAIUFBWHERIJIH,3-methylheptane,C8H18,8,alkane,,open,LG-Transformer database
+Q488,cetane_number,1,ordinary,False,False,True,CCCCCCCC,TVMXDCGIABBOFY,octane,C8H18,8,alkane,,open,LG-Transformer database
+Q489,cetane_number,1,ordinary,False,False,True,CCCCCCC(C)(C)C,GPBUTTSWJNPYJL,"2,2-dimethyloctane",C10H22,10,alkane,,open,LG-Transformer database
+Q490,cetane_number,1,ordinary,False,False,True,CCCCCCCCCCCC,SNRUBQQJIBEYMU,,C12H26,12,alkane,,open,LG-Transformer database
+Q491,cetane_number,1,ordinary,False,True,True,C1CCCCCC1,DMEGYFMYUHOHGS,,C7H14,7,naphthene_one_ring,,open,LG-Transformer database
+Q492,cetane_number,1,ordinary,False,False,True,CC1CC(C)C(C)C1,PNUFYSGVPVMNRN,"1,2,4-trimethylcyclopentane",C8H16,8,naphthene_one_ring,,open,LG-Transformer database
+Q493,cetane_number,1,ordinary,False,False,True,CC1CCCCC1C,KVZJLSYJROEPSQ,"cis-1,2-dimethylcyclohexane",C8H16,8,naphthene_one_ring,,open,LG-Transformer database
+Q494,cetane_number,1,ordinary,False,False,True,CCC1CCC(C)C1,PQXAPVOKLYINEI,"cyclopentane, 1-ethyl-3-methyl-",C8H16,8,naphthene_one_ring,,open,LG-Transformer database
+Q495,cetane_number,1,ordinary,False,False,True,CCCC1CCCC1,KDIAMAVWIJYWHN,"cyclopentane, propyl-",C8H16,8,naphthene_one_ring,,open,LG-Transformer database
+Q496,cetane_number,1,ordinary,False,False,True,CC1CCCC(C)(C)C1,PYOLJOJPIPCRDP,cyclogeraniolane,C9H18,9,naphthene_one_ring,,open,LG-Transformer database
+Q497,cetane_number,1,ordinary,False,False,True,CC1CCCCC1(C)C,MEBONNVPKOBPEA,"1,1,2-trimethylcyclohexane",C9H18,9,naphthene_one_ring,,open,LG-Transformer database
+Q498,cetane_number,1,ordinary,False,False,True,CC(C)CC1CCCCC1,FFROMNOQCNVNIH,isobutylcyclohexane,C10H20,10,naphthene_one_ring,,open,LG-Transformer database
+Q499,cetane_number,1,ordinary,False,False,True,CCC(C)C1CCCCC1,QTYARKOMFKRPSY,sec-butylcyclohexane,C10H20,10,naphthene_one_ring,,open,LG-Transformer database
+Q500,cetane_number,1,ordinary,False,False,True,CCCCCCC1CCCCC1,QHWAQXOSHHKCFK,hexylcyclohexane,C12H24,12,naphthene_one_ring,,open,LG-Transformer database
+Q501,cetane_number,1,ordinary,False,False,True,C=CC(=C)C,RRHGJUQNOFWUDK,isoprene,C5H8,5,unsaturated,,open,LG-Transformer database
+Q502,cetane_number,1,ordinary,False,False,True,CC=CCC,QMMOXUPEWRXHJS,cis-2-pentene,C5H10,5,unsaturated,,open,LG-Transformer database
+Q503,cetane_number,1,ordinary,False,False,True,C#CCCCCC,YVXHZKKCZYLQOP,1-heptyne,C7H12,7,unsaturated,,open,LG-Transformer database
+Q504,cetane_number,1,ordinary,False,False,True,CC1=CCCCC1,CTMHWPIWNRWQEG,"cyclohexene, 1-methyl-",C7H12,7,unsaturated,,open,LG-Transformer database
+Q505,cetane_number,1,ordinary,False,False,True,CC=CCCCC,OTTZHAVKAVGASB,cis-2-heptene,C7H14,7,unsaturated,,open,LG-Transformer database
+Q506,cetane_number,1,ordinary,False,False,True,C=CC1CCCCC1,LDLDYFCCDKENPD,vinylcyclohexane,C8H14,8,unsaturated,,open,LG-Transformer database
+Q507,cetane_number,1,ordinary,False,False,True,CC(C)=CC=C(C)C,DZPCYXCBXGQBRN,"2,5-dimethyl-2,4-hexadiene",C8H14,8,unsaturated,,open,LG-Transformer database
+Q508,cetane_number,1,ordinary,False,False,True,CC=CCCCCC,ILPBINAXDRFYPL,trans-2-octene,C8H16,8,unsaturated,,open,LG-Transformer database
+Q509,cetane_number,1,ordinary,False,False,True,C=C1CCC2CC1C2(C)C,WTARULDDTDQWMU,beta-pinene,C10H16,10,unsaturated,,open,LG-Transformer database
+Q510,cetane_number,1,ordinary,False,True,True,C=CC(C)=CC=CC(C)C,PMRMCTRIVCIICU,dimethyloctatriene (mixed isomer),C10H16,10,unsaturated,,not reproduced,Schweidtmann 2020
+Q511,cetane_number,1,ordinary,False,False,True,c1ccccc1,UHOVQNZJYSORNB,benzene,C6H6,6,aromatic_one_ring,,open,LG-Transformer database
+Q512,cetane_number,1,ordinary,False,False,True,CCc1ccccc1,YNQLUTRBYVCPMQ,ethylbenzene,C8H10,8,aromatic_one_ring,,open,LG-Transformer database
+Q513,cetane_number,1,ordinary,False,False,True,Cc1ccccc1C,CTQNGGLPUBDAKN,o-xylene,C8H10,8,aromatic_one_ring,,open,LG-Transformer database
+Q514,cetane_number,1,ordinary,False,False,True,CC(C)c1ccccc1,RWGFKTVRMDUZSP,,C9H12,9,aromatic_one_ring,,open,LG-Transformer database
+Q515,cetane_number,1,ordinary,False,False,True,Cc1ccc(C)c(C)c1,GWHJZXXIDMPWGX,"1,2,4-trimethylbenzene",C9H12,9,aromatic_one_ring,,open,LG-Transformer database
+Q516,cetane_number,1,ordinary,False,False,True,CC(C)(C)c1ccccc1,YTZKOQUCBOVLHL,tert-butylbenzene,C10H14,10,aromatic_one_ring,,open,LG-Transformer database
+Q517,cetane_number,1,ordinary,False,False,True,CCCc1ccc(C)cc1,JXFVMNFKABWTHD,4-propyltoluene,C10H14,10,aromatic_one_ring,,open,LG-Transformer database
+Q518,cetane_number,1,ordinary,False,False,True,CCCCCc1ccccc1,PWATWSYOIIXYMA,pentylbenzene,C11H16,11,aromatic_one_ring,,open,LG-Transformer database
+Q519,cetane_number,1,ordinary,False,False,True,CC(C)c1cccc(C(C)C)c1,UNEATYXSUBPPKP,"1,3-diisopropylbenzene",C12H18,12,aromatic_one_ring,,open,LG-Transformer database
+Q520,cetane_number,1,ordinary,False,False,True,CCc1cc(CC)cc(CC)c1,WJYMPXJVHNDZHD,"1,3,5-triethylbenzene",C12H18,12,aromatic_one_ring,,open,LG-Transformer database
+Q521,cetane_number,1,ordinary,False,False,True,CC(C)(C)O,DKGAVHZHDRPRBM,tert-butanol,C4H10O,4,alcohol,,open,LG-Transformer database
+Q522,cetane_number,1,ordinary,False,False,True,CCCCO,LRHPLDYGYMQRHN,1-butanol,C4H10O,4,alcohol,,open,LG-Transformer database
+Q523,cetane_number,1,ordinary,False,True,True,CC1(O)CC=CO1,CKISTVZVBFBSQM,,C5H8O2,5,alcohol,,not reproduced,Schweidtmann 2020
+Q524,cetane_number,1,ordinary,False,False,True,CC1(C)OCC(CO)O1,RNVYQYLELCKWAN,solketal,C6H12O3,6,alcohol,,open,LG-Transformer database
+Q525,cetane_number,1,ordinary,False,False,True,CCCCOCCO,POAOYUHQDCAZBD,2-butoxyethanol,C6H14O2,6,alcohol,,open,LG-Transformer database
+Q526,cetane_number,1,ordinary,False,False,True,CCCCCC(C)O,CETWDUZRCINIHU,2-heptanol,C7H16O,7,alcohol,,open,LG-Transformer database
+Q527,cetane_number,1,ordinary,False,False,True,OCC1CCCCC1,VSSAZBXXNIABDN,cyclohexanemethanol,C7H14O,7,alcohol,,open,LG-Transformer database
+Q528,cetane_number,1,ordinary,False,False,True,CCCC(C)C(O)CC,BKQICAFAUMRYLZ,4-methyl-3-heptanol,C8H18O,8,alcohol,,open,LG-Transformer database
+Q529,cetane_number,1,ordinary,False,False,True,OCCc1ccccc1,WRMNZCZEMHIOCP,2-phenylethanol,C8H10O,8,alcohol,,open,LG-Transformer database
+Q530,cetane_number,1,ordinary,False,False,True,COC(C)COC(C)COC(C)CO,WAEVWDZKMBQDEJ,tripropylene glycol monomethyl ether,C10H22O4,10,alcohol,,open,LG-Transformer database
+Q531,cetane_number,1,ordinary,False,False,True,COC(=O)CCC(C)=O,UAGJVSRUFNSIHR,methyl levulinate,C6H10O3,6,ester,,open,LG-Transformer database
+Q532,cetane_number,1,ordinary,False,False,True,CC(=O)OCCC(C)C,MLFHJEHSLIIPHL,isoamyl acetate,C7H14O2,7,ester,,open,LG-Transformer database
+Q533,cetane_number,1,ordinary,False,False,True,CCC=CCC(=O)OC,XEAIHUDTEINXFG,methyl hex-3-enoate,C7H12O2,7,ester,,open,LG-Transformer database
+Q534,cetane_number,1,ordinary,False,False,True,CCCCC(=O)OCC,ICMAFTSLXCXHRK,ethyl valerate,C7H14O2,7,ester,,open,LG-Transformer database
+Q535,cetane_number,1,ordinary,False,False,True,CCOC(=O)CCC(=O)OCC,DKMROQRQHGEIOW,diethyl succinate,C8H14O4,8,ester,,open,LG-Transformer database
+Q536,cetane_number,1,ordinary,False,False,True,CCCCOC(=O)CCC(C)=O,ISBWNEKJSSLXOD,butyl levulinate,C9H16O3,9,ester,,open,LG-Transformer database
+Q537,cetane_number,1,ordinary,False,False,True,CCCCCCOC(=O)CCC,XAPCMTMQBXLDBB,hexyl butyrate,C10H20O2,10,ester,,open,LG-Transformer database
+Q538,cetane_number,1,ordinary,False,False,True,CC(C)COC(=O)C(C)OCC(C)C,DEODWELNDOEZHC,,C11H22O3,11,ester,,open,LG-Transformer database
+Q539,cetane_number,1,ordinary,False,False,True,CCCCCCC1CCCC(=O)O1,YZRXRLLRSPQHDK,delta-undecalactone,C11H20O2,11,ester,,open,LG-Transformer database
+Q540,cetane_number,1,ordinary,False,True,True,CCCCCCCCC1CC(=O)O1,QVOWOUXELCKCEW,,C11H20O2,11,ester,,not reproduced,Schweidtmann 2020
+Q541,cetane_number,1,ordinary,False,False,True,C1=CCOC1,ARGCQEVBJHPOGB,"2,5-dihydrofuran",C4H6O,4,ether,,open,LG-Transformer database
+Q542,cetane_number,1,ordinary,False,False,True,C1CCOC1,WYURNTSHIVDZCO,tetrahydrofuran,C4H8O,4,ether,,open,LG-Transformer database
+Q543,cetane_number,1,ordinary,False,False,True,COCOCOCOC,NYENPQBYHWPGNG,,C5H12O4,5,ether,,open,LG-Transformer database
+Q544,cetane_number,1,ordinary,False,False,True,CCC1CCCO1,IHMXVSZXHFTOFN,2-ethyltetrahydrofuran,C6H12O,6,ether,,open,LG-Transformer database
+Q545,cetane_number,1,ordinary,False,False,True,CCC1OCC(C)O1,CSZCLQLJVFLXLI,"2-ethyl-4-methyl-1,3-dioxolane",C6H12O2,6,ether,,open,LG-Transformer database
+Q546,cetane_number,1,ordinary,False,True,True,CCCC(OCC)OCC,UVHXZFGCCJLFMX,"1,1-diethoxybutane",C8H18O2,8,ether,,not reproduced,Schweidtmann 2020
+Q547,cetane_number,1,ordinary,False,False,True,CCCC1OC(C)C(C)O1,OXFKWFMRSQUZND,,C8H16O2,8,ether,,open,LG-Transformer database
+Q548,cetane_number,1,ordinary,False,False,True,CCOCCCCOCC,IIHAWQOFHTYWGM,"1,4-diethoxybutane",C8H18O2,8,ether,,open,LG-Transformer database
+Q549,cetane_number,1,ordinary,False,False,True,CCOCOCOCOCOCC,JKBYKDXRRQROLD,"3,5,7,9,11-pentaoxa-tridecane",C8H18O5,8,ether,,open,LG-Transformer database
+Q550,cetane_number,1,ordinary,False,False,True,CCC(CC)COCC(CC)CC,YJBYJBXZLXFOCG,,C12H26O,12,ether,,open,LG-Transformer database
+Q551,cetane_number,1,ordinary,False,False,True,CCC(C)=O,ZWEHNKRNPOVVGH,2-butanone,C4H8O,4,aldehyde_or_ketone,,open,LG-Transformer database
+Q552,cetane_number,1,ordinary,False,False,True,O=C1CCCC1,BGTOWKSIORTVQH,cyclopentanone,C5H8O,5,aldehyde_or_ketone,,open,LG-Transformer database
+Q553,cetane_number,1,ordinary,False,False,True,O=C1CCCCC1,JHIVVAPYMSGYDF,cyclohexanone,C6H10O,6,aldehyde_or_ketone,,open,LG-Transformer database
+Q554,cetane_number,1,ordinary,False,False,True,CC(C)C(=O)C(C)C,HXVNBWAKAOHACI,"2,4-dimethyl-3-pentanone",C7H14O,7,aldehyde_or_ketone,,open,LG-Transformer database
+Q555,cetane_number,1,ordinary,False,False,True,CCCCCC(C)=O,CATSNJVOTSVZJV,2-heptanone,C7H14O,7,aldehyde_or_ketone,,open,LG-Transformer database
+Q556,cetane_number,1,ordinary,False,False,True,CCCCCC(=O)CC,RHLVCLIPMVJYKS,3-octanone,C8H16O,8,aldehyde_or_ketone,,open,LG-Transformer database
+Q557,cetane_number,1,ordinary,False,False,True,CCCCCCC(C)=O,ZPVFWPFBNIEHGJ,2-octanone,C8H16O,8,aldehyde_or_ketone,,open,LG-Transformer database
+Q558,cetane_number,1,ordinary,False,False,True,CC1CC(=O)CC(C)(C)C1,POSWICCRDBKBMH,"3,3,5-trimethylcyclohexanone",C9H16O,9,aldehyde_or_ketone,,open,LG-Transformer database
+Q559,cetane_number,1,ordinary,False,False,True,CCCCCC(=O)CCC,TYBCSQFBSWACAA,4-nonanone,C9H18O,9,aldehyde_or_ketone,,open,LG-Transformer database
+Q560,cetane_number,1,ordinary,False,False,True,O=CC=Cc1ccccc1,KJPRLNWUNMBNBZ,cinnamaldehyde,C9H8O,9,aldehyde_or_ketone,,open,LG-Transformer database
+Q561,cetane_number,1,saturated_polycyclic,True,False,True,C1CC2C3CCC(C3)C2C1,LPSXSORODABQKT,tetrahydrodicyclopentadiene,C10H16,10,saturated_polycyclic,,open,LG-Transformer database
+Q562,cetane_number,1,saturated_polycyclic,True,False,True,CCCC12CC3CC(CC(C3)C1)C2,SCKYQTNMKBTHDQ,,C13H22,13,saturated_polycyclic,,open,LG-Transformer database
+Q563,cetane_number,1,saturated_polycyclic,True,False,True,CCCC1C2CC3CC(C2)CC1C3,HMUYSRNQYPLWHB,,C13H22,13,saturated_polycyclic,,open,LG-Transformer database
+Q564,cetane_number,1,saturated_polycyclic,True,False,True,C1CCC2C(C1)CCC1CCCCC12,GNMCGMFNBARSIY,"phenanthrene, tetradecahydro-",C14H24,14,saturated_polycyclic,,open,LG-Transformer database
+Q565,cetane_number,1,saturated_polycyclic,True,False,True,CC(C)(C)C1CCCC2CCCCC21,WBLIUUUYEJAFDN,tert-butyldecalin,C14H26,14,saturated_polycyclic,,open,LG-Transformer database
+Q566,cetane_number,1,saturated_polycyclic,True,False,True,CCCCC1CCCC2CCCCC12,SVAKAMBIIAHLSL,1-butyl-decahydronaphthalene,C14H26,14,saturated_polycyclic,,open,LG-Transformer database
+Q567,cetane_number,1,saturated_polycyclic,True,False,True,CC(C)C1CCC2CCCC(C)C2(C)C1,AJWBFJHTFGRNDG,,C15H28,15,saturated_polycyclic,,not reproduced,NAWCWD China Lake papers
+Q568,cetane_number,1,saturated_polycyclic,True,False,True,CC1CCC23CC1C(C)(C)C2CCC3C,JJTQQGNEXQKQRF,,C15H26,15,saturated_polycyclic,,not reproduced,NAWCWD China Lake papers
+Q569,cetane_number,1,saturated_polycyclic,True,False,True,CCCCCCCCC1CCCC2CCCCC12,UNLGCEIRRPTKFZ,,C18H34,18,saturated_polycyclic,,not reproduced,CNpred
+Q570,cetane_number,1,saturated_polycyclic,True,False,True,CCCCCCC(C)(CC)C1CCCC2CCCCC21,ARCTXEMZWAZPIF,,C20H38,20,saturated_polycyclic,,open,LG-Transformer database
+Q571,cetane_number,1,polycyclic_aromatic,True,False,True,Cc1ccc2ccccc2c1,QIMMUPPBPVKWKM,2-methylnaphthalene,C11H10,11,polycyclic_aromatic,,open,LG-Transformer database
+Q572,cetane_number,1,polycyclic_aromatic,True,False,True,c1ccc(-c2ccccc2)cc1,ZUOUZKKEUPVFJK,biphenyl,C12H10,12,polycyclic_aromatic,,open,LG-Transformer database
+Q573,cetane_number,1,polycyclic_aromatic,True,True,True,CCCc1ccc2c(c1)CCCC2,DSPJLZIUEXVMGA,6-n-propyltetralin,C13H18,13,polycyclic_aromatic,,not reproduced,CNpred
+Q574,cetane_number,1,polycyclic_aromatic,True,False,True,CCC(C)C1CCCc2ccccc21,NGHUKXDJHDSEHE,,C14H20,14,polycyclic_aromatic,,not reproduced,CNpred
+Q575,cetane_number,1,polycyclic_aromatic,True,True,True,CCCCC(C)(C)c1ccc2ccccc2c1,DLNDRJABLNZXNX,,C17H22,17,polycyclic_aromatic,,not reproduced,Schweidtmann 2020
+Q576,cetane_number,1,polycyclic_aromatic,True,True,True,CCCC(C)(CCC)c1ccc2ccccc2c1,AIYXQJRSGVEZJD,,C18H24,18,polycyclic_aromatic,,not reproduced,CNpred
+Q577,cetane_number,1,polycyclic_aromatic,True,True,True,CCC(C)CC(C)(CC)c1ccc2ccccc2c1,FCFBOIMZNUVMRX,,C19H26,19,polycyclic_aromatic,,not reproduced,CNpred
+Q578,cetane_number,1,polycyclic_aromatic,True,True,True,CCC(C)CCC(C)(CC)c1ccc2ccccc2c1,AWRRAJLPOIRIOZ,,C20H28,20,polycyclic_aromatic,,not reproduced,Schweidtmann 2020
+Q579,cetane_number,1,polycyclic_aromatic,True,True,True,CCCCC(C)(CCCC)c1ccc2ccccc2c1,NRSKBLPMRJSJRU,,C20H28,20,polycyclic_aromatic,,not reproduced,Schweidtmann 2020
+Q580,cetane_number,1,polycyclic_aromatic,True,True,True,CCCCCCCCC(C)(C)c1ccc2ccccc2c1,FHNPVUVIEOKTMK,,C21H30,21,polycyclic_aromatic,,not reproduced,CNpred
+Q581,cetane_number,1,large,True,False,True,CCCCCCCCCCCCCCCCC(C)C,KVQVGSDBGJXNGV,2-methyloctadecane,C19H40,19,alkane,,open,LG-Transformer database
+Q582,cetane_number,1,large,True,False,True,CCCCCCCCC(CCCCCCC)CCCCCCCC,FQUUWOXCLLLUGA,,C24H50,24,alkane,,open,LG-Transformer database
+Q583,cetane_number,1,large,True,False,True,CCCCCCCCCC(C)CCC(C)CCCCCCCCC,UOWGDUWBNYEAQL,,C24H50,24,alkane,,open,LG-Transformer database
+Q584,cetane_number,1,large,True,False,True,CCCCCCCCCCCCC1CCCC(C)C1,IBPYRQACWYCFPT,1-dodecyl-3-methylcyclohexane,C19H38,19,naphthene_one_ring,,open,LG-Transformer database
+Q585,cetane_number,1,large,True,False,True,CCCCCCCCCCCCC(C)C1CCCCC1,PAVHCWTZPFZEEM,,C20H40,20,naphthene_one_ring,,open,LG-Transformer database
+Q586,cetane_number,1,large,True,False,True,CCCCCCCCCCCCCC(C)(C)C1CCCCC1,FMEFKVFXTVAAPX,,C22H44,22,naphthene_one_ring,,open,LG-Transformer database
+Q587,cetane_number,1,large,True,False,True,CCC(=CCCCCCCC=C(CC)CC)CC,FDLWPDTXOPFAML,,C18H34,18,unsaturated,,open,LG-Transformer database
+Q588,cetane_number,1,large,True,False,True,CCCCCCCC=C(C)CCCCCCCC,VUIBWQUQUHTCLY,,C18H36,18,unsaturated,,open,LG-Transformer database
+Q589,cetane_number,1,large,True,False,True,CCCCCCCC=C(CCCCCC)CCCCCC,PARVXTJPXYZULM,,C21H42,21,unsaturated,,open,LG-Transformer database
+Q590,cetane_number,1,large,True,False,True,CCCCCCC(C)c1ccccc1,GTYIGAUPHJCMLF,2-phenyloctane,C14H22,14,aromatic_one_ring,,open,LG-Transformer database
+Q591,cetane_number,1,large,True,True,True,CCCCCCCCc1cccc(C)c1C,USTUPLKUVYFWHJ,,C16H26,16,aromatic_one_ring,,not reproduced,CNpred
+Q592,cetane_number,1,large,True,True,True,CCCCCCCCCCCCCCCC(C)(C)c1ccccc1,ASHFQOFSYPSVQC,,C24H42,24,aromatic_one_ring,,not reproduced,Schweidtmann 2020
+Q593,cetane_number,1,large,True,False,True,CCCCCCCCCCCCCCCCO,BXWNKGSJHAJOGX,1-hexadecanol,C16H34O,16,alcohol,,open,LG-Transformer database
+Q594,cetane_number,1,large,True,False,True,CCCCCCCCC=CCCCCCCCCO,ALSTYHKOOCGGFT,,C18H36O,18,alcohol,,open,LG-Transformer database
+Q595,cetane_number,1,large,True,False,True,CCCCCCCCCCCCCCCCCCO,GLDOVTGHNKAZLK,1-octadecanol,C18H38O,18,alcohol,,open,LG-Transformer database
+Q596,cetane_number,1,large,True,False,True,CCCCCCCCCCCC(=O)OC,UQDUPQYQJKYHQI,methyl laurate,C13H26O2,13,ester,,open,LG-Transformer database
+Q597,cetane_number,1,large,True,False,True,C=COC(=O)CCCCCCCCCCC,GLVVKKSPKXTQRB,,C14H26O2,14,ester,,open,LG-Transformer database
+Q598,cetane_number,1,large,True,True,True,CCCCCCCCCCCCCCOC(=O)CCCC,JUMMJAUPZPGTRV,,C19H38O2,19,ester,,not reproduced,Schweidtmann 2020
+Q599,cetane_number,1,large,True,False,True,c1ccc(COCc2ccccc2)cc1,MHDVGSVTJDSBDK,benzyl ether,C14H14O,14,ether,,open,LG-Transformer database
+Q600,cetane_number,1,large,True,False,True,CC1CCC(C(C2CCC(C)O2)C2CCC(C)O2)O1,FOHZEUGAXJUYNG,,C16H28O3,16,ether,,open,LG-Transformer database
+Q601,ysi,1,ordinary,False,False,True,CCCC(C)C,AFABGHUZZDYHJO,,C6H14,6,alkane,,open,YSI database 2018
+Q602,ysi,1,ordinary,False,False,True,CCC(C)(C)CC,AEXMKKGTQYQZCS,"3,3-dimethylpentane",C7H16,7,alkane,,open,YSI database 2018
+Q603,ysi,1,ordinary,False,False,True,CCCC(C)CC,VLJXXKKOSFGPHI,3-methylhexane,C7H16,7,alkane,,open,YSI database 2018
+Q604,ysi,1,ordinary,False,False,True,CC(C)CC(C)(C)C,NHTMVDHEPJAVLT,"2,2,4-trimethylpentane",C8H18,8,alkane,,open,YSI database 2018
+Q605,ysi,1,ordinary,False,False,True,CCC(C)C(C)CC,RNTWWGNZUXGTAX,"3,4-dimethylhexane",C8H18,8,alkane,,open,YSI database 2018
+Q606,ysi,1,ordinary,False,False,True,CCCCC(C)(C)C,FLTJDUOFAQWHDF,"2,2-dimethylhexane",C8H18,8,alkane,,open,YSI database 2018
+Q607,ysi,1,ordinary,False,False,True,CCCCC(C)CC,LAIUFBWHERIJIH,3-methylheptane,C8H18,8,alkane,,open,YSI database 2018
+Q608,ysi,1,ordinary,False,False,True,CCCCCCCC,TVMXDCGIABBOFY,octane,C8H18,8,alkane,,open,YSI database 2018
+Q609,ysi,1,ordinary,False,False,True,CCCC(C)C(CC)CC,JZBKRUIGSVOOIC,3-ethyl-4-methylheptane,C10H22,10,alkane,,not reproduced,Yale YSI collection 2024
+Q610,ysi,1,ordinary,False,False,True,CCCCCCCCCCC,RSJKGSCJYJTIGS,,C11H24,11,alkane,,open,YSI database 2018
+Q611,ysi,1,ordinary,False,False,True,CC1CCCC1,GDOPTJXRTPNYNR,methylcyclopentane,C6H12,6,naphthene_one_ring,,open,YSI database 2018
+Q612,ysi,1,ordinary,False,False,True,C1CCCCCC1,DMEGYFMYUHOHGS,,C7H14,7,naphthene_one_ring,,open,YSI database 2018
+Q613,ysi,1,ordinary,False,False,True,CC1CCCCC1,UAEPNZWRGJTJPN,methylcyclohexane,C7H14,7,naphthene_one_ring,,open,YSI database 2018
+Q614,ysi,1,ordinary,False,False,True,CCC1CCCC1,IFTRQJLVEBNKJK,ethylcyclopentane,C7H14,7,naphthene_one_ring,,open,YSI database 2018
+Q615,ysi,1,ordinary,False,False,True,CC1CCC(C)CC1,QRMPKOFEUHIBNM,,C8H16,8,naphthene_one_ring,,open,YSI database 2018
+Q616,ysi,1,ordinary,False,False,True,CC1CCCC(C)C1,SGVUHPSBDNVHKL,"1,3-dimethylcyclohexane",C8H16,8,naphthene_one_ring,,open,YSI database 2018
+Q617,ysi,1,ordinary,False,False,True,CC1CCCCC1C,KVZJLSYJROEPSQ,"cis-1,2-dimethylcyclohexane",C8H16,8,naphthene_one_ring,,open,YSI database 2018
+Q618,ysi,1,ordinary,False,False,True,CCC1CCCCC1,IIEWJVIFRVWJOD,ethylcyclohexane,C8H16,8,naphthene_one_ring,,open,YSI database 2018
+Q619,ysi,1,ordinary,False,False,True,CC1CCC(C(C)C)CC1,CFJYNSNXFXLKNS,p-menthane,C10H20,10,naphthene_one_ring,,not reproduced,Yale YSI collection 2024
+Q620,ysi,1,ordinary,False,False,True,CC1CCCCC(C)CC1,GUOSBMCHCJXBMH,,C10H20,10,naphthene_one_ring,,not reproduced,Yale YSI collection 2024
+Q621,ysi,1,ordinary,False,False,True,C1=CCC=CC1,UVJHQYIOXKWHFD,"1,4-cyclohexadiene",C6H8,6,unsaturated,,open,YSI database 2018
+Q622,ysi,1,ordinary,False,False,True,C1=CCCC=C1,MGNZXYYWBUKAII,"1,3-cyclohexadiene",C6H8,6,unsaturated,,open,YSI database 2018
+Q623,ysi,1,ordinary,False,False,True,CC#CCCC,MELUCTCJOARQQG,2-hexyne,C6H10,6,unsaturated,,not reproduced,Yale YSI collection 2024
+Q624,ysi,1,ordinary,False,False,True,CC(C)=C(C)C,WGLLSSPDPJPLOR,"2,3-dimethyl-2-butene",C6H12,6,unsaturated,,open,YSI database 2018
+Q625,ysi,1,ordinary,False,False,True,C=CCC(C)CC,SUWJESCICIOQHO,4-methyl-1-hexene,C7H14,7,unsaturated,,open,YSI database 2018
+Q626,ysi,1,ordinary,False,False,True,C#CCCCCCC,UMIPWJGWASORKV,1-octyne,C8H14,8,unsaturated,,open,YSI database 2018
+Q627,ysi,1,ordinary,False,False,True,CCC=CCCCC,YCTDZYMMFQCTEO,cis-3-octene,C8H16,8,unsaturated,,open,YSI database 2018
+Q628,ysi,1,ordinary,False,False,True,C=C(C)C1CC=C(C)CC1,XMGQYMWWDOXHJM,dipentene,C10H16,10,unsaturated,,not reproduced,Yale YSI collection 2024
+Q629,ysi,1,ordinary,False,False,True,C=C1CCC2(C(C)C)CC12,NDVASEGYNIMXJL,sabinene,C10H16,10,unsaturated,,not reproduced,Yale YSI collection 2024
+Q630,ysi,1,ordinary,False,False,True,C=CC(=C)CCC=C(C)C,UAHWPYUMFXYFJY,myrcene,C10H16,10,unsaturated,,not reproduced,Yale YSI collection 2024
+Q631,ysi,1,ordinary,False,False,True,C=Cc1cccc(C)c1,JZHGRUMIRATHIU,3-methylstyrene,C9H10,9,aromatic_one_ring,,open,YSI database 2018
+Q632,ysi,1,ordinary,False,False,True,CC(C)c1ccccc1,RWGFKTVRMDUZSP,,C9H12,9,aromatic_one_ring,,open,YSI database 2018
+Q633,ysi,1,ordinary,False,False,True,Cc1cc(C)cc(C)c1,AUHZEENZYGFFBQ,mesitylene,C9H12,9,aromatic_one_ring,,open,YSI database 2018
+Q634,ysi,1,ordinary,False,False,True,C#CCCc1ccccc1,QDEOKXOYHYUKMS,4-phenyl-1-butyne,C10H10,10,aromatic_one_ring,,open,YSI database 2018
+Q635,ysi,1,ordinary,False,False,True,C=CCCc1ccccc1,PBGVMIDTGGTBFS,4-phenyl-1-butene,C10H12,10,aromatic_one_ring,,open,YSI database 2018
+Q636,ysi,1,ordinary,False,False,True,C=Cc1cc(C)ccc1C,DBWWINQJTZYDFK,"2,5-dimethylstyrene",C10H12,10,aromatic_one_ring,,open,YSI database 2018
+Q637,ysi,1,ordinary,False,False,True,CC(C)(C)c1ccccc1,YTZKOQUCBOVLHL,tert-butylbenzene,C10H14,10,aromatic_one_ring,,open,YSI database 2018
+Q638,ysi,1,ordinary,False,False,True,CCc1cccc(CC)c1,AFZZYIJIWUTJFO,m-diethylbenzene,C10H14,10,aromatic_one_ring,,open,YSI database 2018
+Q639,ysi,1,ordinary,False,False,True,Cc1ccc(C)c(C)c1C,UOHMMEJUHBCKEE,"1,2,3,4-tetramethylbenzene",C10H14,10,aromatic_one_ring,,open,YSI database 2018
+Q640,ysi,1,ordinary,False,False,True,CC(C)CCc1ccccc1,XNXIYYFOYIUJIW,isoamylbenzene,C11H16,11,aromatic_one_ring,,open,YSI database 2018
+Q641,ysi,1,ordinary,False,False,True,CCCCO,LRHPLDYGYMQRHN,1-butanol,C4H10O,4,alcohol,,open,YSI database 2018
+Q642,ysi,1,ordinary,False,False,True,COCCCO,JDFDHBSESGTDAL,3-methoxy-1-propanol,C4H10O2,4,alcohol,,open,YSI database 2018
+Q643,ysi,1,ordinary,False,False,True,CC(C)OCCO,HCGFUIQPSOCUHI,2-isopropoxyethanol,C5H12O2,5,alcohol,,open,YSI database 2018
+Q644,ysi,1,ordinary,False,False,True,COC(C)(C)CCO,MFKRHJVUCZRDTF,3-methoxy-3-methyl-1-butanol,C6H14O2,6,alcohol,,open,YSI database 2018
+Q645,ysi,1,ordinary,False,False,True,CCCC(O)CCC,YVBCULSIZWMTFY,4-heptanol,C7H16O,7,alcohol,,open,YSI database 2018
+Q646,ysi,1,ordinary,False,False,True,CCCCCCCO,BBMCTIGTTCKYKF,1-heptanol,C7H16O,7,alcohol,,open,YSI database 2018
+Q647,ysi,1,ordinary,False,False,True,CCCCOCC(C)O,RWNUSVWFHDHRCJ,1-butoxy-2-propanol,C7H16O2,7,alcohol,,open,YSI database 2018
+Q648,ysi,1,ordinary,False,False,True,CC(CO)CC(C)(C)C,ZNRVRWHPZZOTIE,"2,4,4-trimethyl-1-pentanol",C8H18O,8,alcohol,,open,YSI database 2018
+Q649,ysi,1,ordinary,False,False,True,CCCCC(O)CCC,WOFPPJOZXUTRAU,4-octanol,C8H18O,8,alcohol,,open,YSI database 2018
+Q650,ysi,1,ordinary,False,False,True,OCCc1ccccc1,WRMNZCZEMHIOCP,2-phenylethanol,C8H10O,8,alcohol,,not reproduced,Yale YSI collection 2024
+Q651,ysi,1,ordinary,False,False,True,CC=CC(=O)OC,MCVVUJPXSBQTRZ,methyl crotonate,C5H8O2,5,ester,,open,YSI database 2018
+Q652,ysi,1,ordinary,False,False,True,CCOC(=O)OCC,OIFBSDVPJOWBCH,diethyl carbonate,C5H10O3,5,ester,,open,YSI database 2018
+Q653,ysi,1,ordinary,False,False,True,CC(=O)OC(C)(C)C,WMOVHXAZOJBABW,tert-butyl acetate,C6H12O2,6,ester,,open,YSI database 2018
+Q654,ysi,1,ordinary,False,False,True,CCC=CC(=O)OC,MBAHGFJTIVZLFB,methyl pent-2-enoate,C6H10O2,6,ester,,open,YSI database 2018
+Q655,ysi,1,ordinary,False,False,True,CCCCCOC=O,DIQMPQMYFZXDAX,amyl formate,C6H12O2,6,ester,,open,YSI database 2018
+Q656,ysi,1,ordinary,False,False,True,CCC(=O)OC(C)(C)C,JAELLLITIZHOGQ,tert-butyl propionate,C7H14O2,7,ester,,open,YSI database 2018
+Q657,ysi,1,ordinary,False,False,True,CCC=CCC(=O)OC,XEAIHUDTEINXFG,methyl hex-3-enoate,C7H12O2,7,ester,,open,YSI database 2018
+Q658,ysi,1,ordinary,False,False,True,CCCCC(=O)OCC,ICMAFTSLXCXHRK,ethyl valerate,C7H14O2,7,ester,,open,YSI database 2018
+Q659,ysi,1,ordinary,False,False,True,CCOC(=O)C=C(C)C,UTXVCHVLDOLVPC,"ethyl 3,3-dimethylacrylate",C7H12O2,7,ester,,open,YSI database 2018
+Q660,ysi,1,ordinary,False,False,True,CCCCCCOC(=O)CCCCC,NCDCLPBOMHPFCV,hexyl hexanoate,C12H24O2,12,ester,,not reproduced,Yale YSI collection 2024
+Q661,ysi,1,ordinary,False,False,True,CCC1CO1,RBACIKXCRWGCBB,"1,2-epoxybutane",C4H8O,4,ether,,open,YSI database 2018
+Q662,ysi,1,ordinary,False,False,True,COCOCOCOC,NYENPQBYHWPGNG,,C5H12O4,5,ether,,not reproduced,Yale YSI collection 2024
+Q663,ysi,1,ordinary,False,False,True,CC(C)OC(C)C,ZAFNJMIOTHYJRJ,diisopropyl ether,C6H14O,6,ether,,open,YSI database 2018
+Q664,ysi,1,ordinary,False,False,True,CCOC(C)(C)C,NUMQCACRALPSHD,tert-butyl ethyl ether,C6H14O,6,ether,,open,YSI database 2018
+Q665,ysi,1,ordinary,False,False,False,COCOCOCOCOCOC,VBVRQNRIUBCFDL,,C7H16O6,7,ether,,not reproduced,Yale YSI collection 2024
+Q666,ysi,1,ordinary,False,False,True,CCOc1ccccc1,DLRJIFUOBPOJNS,phenetole,C8H10O,8,ether,,open,YSI database 2018
+Q667,ysi,1,ordinary,False,False,True,CCCCCCC1CCO1,VTWUWBXIWKJOAK,,C9H18O,9,ether,,not reproduced,Yale YSI collection 2024
+Q668,ysi,1,ordinary,False,False,True,CC(C)C12CCC(C)(CC1)O2,RFFOTVCVTJUTAD,"1,4-cineole",C10H18O,10,ether,,not reproduced,Yale YSI collection 2024
+Q669,ysi,1,ordinary,False,False,True,CCC(CC)C1OC(C)C(C)O1,IXZYZMXRSURAAV,,C10H20O2,10,ether,,not reproduced,Yale YSI collection 2024
+Q670,ysi,1,ordinary,False,False,True,CCCCCCC1(CC)CCO1,MPWHGSRLHAMDLG,,C11H22O,11,ether,,not reproduced,Yale YSI collection 2024
+Q671,ysi,1,ordinary,False,False,True,CCCC=O,ZTQSAGDEMFDKMZ,butyraldehyde,C4H8O,4,aldehyde_or_ketone,,open,YSI database 2018
+Q672,ysi,1,ordinary,False,False,True,CC(=O)C(C)C,SYBYTAAJFKOIEJ,3-methyl-2-butanone,C5H10O,5,aldehyde_or_ketone,,open,YSI database 2018
+Q673,ysi,1,ordinary,False,False,True,CC(=O)C(C)(C)C,PJGSXYOJTGTZAV,pinacolone,C6H12O,6,aldehyde_or_ketone,,open,YSI database 2018
+Q674,ysi,1,ordinary,False,False,True,CCCCC(C)=O,QQZOPKMRPOGIEB,2-hexanone,C6H12O,6,aldehyde_or_ketone,,open,YSI database 2018
+Q675,ysi,1,ordinary,False,False,True,CCCCCC=O,JARKCYVAAOWBJS,hexanal,C6H12O,6,aldehyde_or_ketone,,open,YSI database 2018
+Q676,ysi,1,ordinary,False,False,True,CCCCCC(C)=O,CATSNJVOTSVZJV,2-heptanone,C7H14O,7,aldehyde_or_ketone,,open,YSI database 2018
+Q677,ysi,1,ordinary,False,False,True,CCCCCCC=O,FXHGMKSSBGDXIY,heptanal,C7H14O,7,aldehyde_or_ketone,,open,YSI database 2018
+Q678,ysi,1,ordinary,False,False,True,CCCCC(C=O)CC,LGYNIFWIKSEESD,2-ethylhexanal,C8H16O,8,aldehyde_or_ketone,,open,YSI database 2018
+Q679,ysi,1,ordinary,False,False,True,CCCCCC(=O)CC,RHLVCLIPMVJYKS,3-octanone,C8H16O,8,aldehyde_or_ketone,,open,YSI database 2018
+Q680,ysi,1,ordinary,False,False,True,CCCCCCCC=O,NUJGJRNETVAIRJ,octanal,C8H16O,8,aldehyde_or_ketone,,open,YSI database 2018
+Q681,ysi,1,saturated_polycyclic,True,False,True,C1CCC2CCCCC2C1,NNBZCPXTIHJBJL,decalin,C10H18,10,saturated_polycyclic,,open,YSI database 2018
+Q682,ysi,1,saturated_polycyclic,True,False,True,CC1CCC2(C(C)C)CC12,GCTNBVHDRFKLLK,,C10H18,10,saturated_polycyclic,,not reproduced,Yale YSI collection 2024
+Q683,ysi,1,saturated_polycyclic,True,False,True,CC1CCC2C(C1)C2(C)C,BWRHOYDPVJPXMF,carane,C10H18,10,saturated_polycyclic,,not reproduced,Yale YSI collection 2024
+Q684,ysi,1,saturated_polycyclic,True,False,True,CC1CCC2CC1C2(C)C,XOKSLPVRUOBDEW,pinane,C10H18,10,saturated_polycyclic,,not reproduced,Yale YSI collection 2024
+Q685,ysi,1,saturated_polycyclic,True,False,True,CC(C)CCCC1CCC2CCCC2C1,ONODKPTVLILAIV,,C15H28,15,saturated_polycyclic,,not reproduced,Yale YSI collection 2024
+Q686,ysi,1,polycyclic_aromatic,True,False,True,c1ccc(C2CC2)cc1,VFSFCYAQBIPUSL,cyclopropylbenzene,C9H10,9,polycyclic_aromatic,,open,YSI database 2018
+Q687,ysi,1,polycyclic_aromatic,True,False,True,CC1=Cc2ccccc2C1,YSAXEHWHSLANOM,2-methylindene,C10H10,10,polycyclic_aromatic,,open,YSI database 2018
+Q688,ysi,1,polycyclic_aromatic,True,False,True,Cc1ccc2ccccc2c1,QIMMUPPBPVKWKM,2-methylnaphthalene,C11H10,11,polycyclic_aromatic,,open,YSI database 2018
+Q689,ysi,1,polycyclic_aromatic,True,False,True,CCc1cccc2ccccc12,ZMXIYERNXPIYFR,1-ethylnaphthalene,C12H12,12,polycyclic_aromatic,,open,YSI database 2018
+Q690,ysi,1,polycyclic_aromatic,True,False,True,Cc1cccc2c(C)cccc12,SDDBCEWUYXVGCQ,"1,5-dimethylnaphthalene",C12H12,12,polycyclic_aromatic,,open,YSI database 2018
+Q691,ysi,1,polycyclic_aromatic,True,False,True,c1cc2c3c(cccc3c1)CC2,CWRYPZZKDGJXCA,acenaphthene,C12H10,12,polycyclic_aromatic,,open,YSI database 2018
+Q692,ysi,1,polycyclic_aromatic,True,False,True,c1ccc2c(c1)Cc1ccccc1-2,NIHNNTQXNPWCJQ,fluorene,C13H10,13,polycyclic_aromatic,,open,YSI database 2018
+Q693,ysi,1,polycyclic_aromatic,True,False,True,Cc1ccc(-c2ccc(C)cc2)cc1,RZTDESRVPFKCBH,"4,4'-dimethylbiphenyl",C14H14,14,polycyclic_aromatic,,open,YSI database 2018
+Q694,ysi,1,polycyclic_aromatic,True,False,True,c1ccc2cc3ccccc3cc2c1,MWPLVEDNUUSJAV,anthracene,C14H10,14,polycyclic_aromatic,,open,YSI database 2018
+Q695,ysi,1,polycyclic_aromatic,True,False,True,C1=C(c2ccccc2)Cc2ccccc21,BSBXLZYWGGAVHD,,C15H12,15,polycyclic_aromatic,,open,YSI database 2018
+Q696,ysi,1,polycyclic_aromatic,True,False,True,Cc1c2ccccc2cc2ccccc12,CPGPAVAKSZHMBP,9-methylanthracene,C15H12,15,polycyclic_aromatic,,open,YSI database 2018
+Q697,ysi,1,polycyclic_aromatic,True,False,True,c1ccc(CCCc2ccccc2)cc1,VEAFKIYNHVBNIP,"1,3-diphenylpropane",C15H16,15,polycyclic_aromatic,,open,YSI database 2018
+Q698,ysi,1,polycyclic_aromatic,True,False,True,c1cc2ccc3cccc4ccc(c1)c2c34,BBEAQIROQSPTKN,pyrene,C16H10,16,polycyclic_aromatic,,open,YSI database 2018
+Q699,ysi,1,polycyclic_aromatic,True,False,True,c1ccc(-c2ccccc2-c2ccccc2)cc1,OIAQMFOKAXHPNH,o-terphenyl,C18H14,18,polycyclic_aromatic,,open,YSI database 2018
+Q700,ysi,1,polycyclic_aromatic,True,False,True,c1ccc(C(c2ccccc2)c2ccccc2)cc1,AAAQKTZKLRYKHR,triphenylmethane,C19H16,19,polycyclic_aromatic,,open,YSI database 2018
+Q701,ysi,1,large,True,False,True,CCCCCCCCCCCCC,IIYFAKIEWZDVMP,,C13H28,13,alkane,,not reproduced,Yale YSI collection 2024
+Q702,ysi,1,large,True,False,True,CCC(C)CCCC(C)CCCC(C)C,YFHFHLSMISYUAQ,farnesan,C15H32,15,alkane,,not reproduced,Yale YSI collection 2024
+Q703,ysi,1,large,True,False,True,CCCCCCCCCCCCCCC,YCOZIPAWZNQLMR,,C15H32,15,alkane,,not reproduced,Yale YSI collection 2024
+Q704,ysi,1,large,True,False,True,CCCCCCCCCCCCCCCC,DCAYPVUWAIABOU,,C16H34,16,alkane,,not reproduced,Yale YSI collection 2024
+Q705,ysi,1,large,True,False,True,CCCCCCC(CCCC)C(CCCCC)CCCCC,DKMHNMVYSTXSRF,,C22H46,22,alkane,,not reproduced,Yale YSI collection 2024
+Q706,ysi,1,large,True,False,True,CC(C)CCCC1CCC(C)C(C)C1,DWYIOGQXNCAKPO,,C14H28,14,naphthene_one_ring,,not reproduced,Yale YSI collection 2024
+Q707,ysi,1,large,True,False,True,CCC1CCC(CCCC(C)C)CC1,HEPORQMHAIWGJF,,C14H28,14,naphthene_one_ring,,not reproduced,Yale YSI collection 2024
+Q708,ysi,1,large,True,False,True,CCCCCCCc1ccccc1,LBNXAWYDQUGHGX,heptylbenzene,C13H20,13,aromatic_one_ring,,open,YSI database 2018
+Q709,ysi,1,large,True,False,True,CCCCCCCCCc1ccccc1,LIXVMPBOGDCSRM,nonylbenzene,C15H24,15,aromatic_one_ring,,open,YSI database 2018
+Q710,ysi,1,large,True,False,True,CCCCCCCCCCc1ccccc1,UZILCZKGXMQEQR,decylbenzene,C16H26,16,aromatic_one_ring,,open,YSI database 2018
+Q711,ysi,1,large,True,False,True,CCCCCCCCCCCCc1ccccc1,KWKXNDCHNDYVRT,dodecylbenzene,C18H30,18,aromatic_one_ring,,open,YSI database 2018
+Q712,ysi,1,large,True,False,True,CC(C)CCOC(=O)C(C)OCCC(C)C,SEXHIRFKTUKTBY,,C13H26O3,13,ester,,not reproduced,Yale YSI collection 2024
+Q713,ysi,1,large,True,False,True,CCCCCCCCOC(C)C(=O)OCC,PPLOGCPWGXPBKY,,C13H26O3,13,ester,,not reproduced,Yale YSI collection 2024
+Q714,ysi,1,large,True,False,True,CCCCCCCCCC(=O)OCCCC,ZRNCNTSXSYXHOW,butyl decanoate,C14H28O2,14,ester,,not reproduced,Yale YSI collection 2024
+Q715,ysi,1,large,True,False,True,CCCCCC=CCC=CCCCCCCCC(=O)OC,WTTJVINHCBCLGX,methyl linolelaidate,C19H34O2,19,ester,,not reproduced,Yale YSI collection 2024
+Q716,ysi,1,large,True,False,True,CCCCCC(CCCCC)OCC,XGDQOJCDEYJMEW,,C13H28O,13,ether,,not reproduced,Yale YSI collection 2024
+Q717,ysi,1,large,True,False,True,CCCCCCCCCC1(C)CCO1,KYAIJZKDGTUTBY,,C13H26O,13,ether,,not reproduced,Yale YSI collection 2024
+Q718,ysi,1,large,True,False,True,CCCCCCCCCCC1CCO1,YFFDIPFYINCXKL,,C13H26O,13,ether,,not reproduced,Yale YSI collection 2024
+Q719,ysi,1,large,True,False,True,CCCCCCOC(CCC)CCC,WWHLFVZAJIMTPM,,C13H28O,13,ether,,not reproduced,Yale YSI collection 2024
+Q720,ysi,1,large,True,False,True,O=C(c1ccccc1)c1ccccc1,RWCCWEUUXYIKHB,benzophenone,C13H10O,13,aldehyde_or_ketone,,open,YSI database 2018
