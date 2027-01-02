@@ -1,0 +1,584 @@
+id,property,value,unit,source,terms
+Q001,density,0.626175,g/mL,NIST ThermoML,US government work; terms of NIST
+Q002,density,0.6739,g/mL,LG-Transformer database,CC BY 4.0
+Q003,density,0.742,g/mL,LG-Transformer database,CC BY 4.0
+Q004,density,0.7343,g/mL,LG-Transformer database,CC BY 4.0
+Q005,density,0.7271000000000001,g/mL,NIST ThermoML,US government work; terms of NIST
+Q006,density,0.7403150000000001,g/mL,NIST ThermoML,US government work; terms of NIST
+Q009,density,0.78615,g/mL,LG-Transformer database,CC BY 4.0
+Q010,density,0.77505,g/mL,LG-Transformer database,CC BY 4.0
+Q011,density,0.7769,g/mL,LG-Transformer database,CC BY 4.0
+Q012,density,0.7749,g/mL,LG-Transformer database,CC BY 4.0
+Q013,density,0.81,g/mL,LG-Transformer database,CC BY 4.0
+Q015,density,0.8131,g/mL,LG-Transformer database,CC BY 4.0
+Q016,density,0.801,g/mL,LG-Transformer database,CC BY 4.0
+Q017,density,0.6926,g/mL,LG-Transformer database,CC BY 4.0
+Q018,density,0.6213,g/mL,LG-Transformer database,CC BY 4.0
+Q019,density,0.6405,g/mL,LG-Transformer database,CC BY 4.0
+Q020,density,0.64935,g/mL,LG-Transformer database,CC BY 4.0
+Q021,density,0.6775,g/mL,LG-Transformer database,CC BY 4.0
+Q022,density,0.715,g/mL,LG-Transformer database,CC BY 4.0
+Q023,density,0.7079,g/mL,LG-Transformer database,CC BY 4.0
+Q024,density,0.8431500000000001,g/mL,NIST ThermoML,US government work; terms of NIST
+Q025,density,0.9077,g/mL,LG-Transformer database,CC BY 4.0
+Q026,density,0.8651000000000001,g/mL,NIST ThermoML,US government work; terms of NIST
+Q027,density,0.8569,g/mL,LG-Transformer database,CC BY 4.0
+Q028,density,0.8903,g/mL,LG-Transformer database,CC BY 4.0
+Q029,density,0.861,g/mL,LG-Transformer database,CC BY 4.0
+Q030,density,0.8766,g/mL,LG-Transformer database,CC BY 4.0
+Q031,density,0.8612,g/mL,LG-Transformer database,CC BY 4.0
+Q032,density,0.8559,g/mL,LG-Transformer database,CC BY 4.0
+Q033,density,1.015,g/mL,LG-Transformer database,CC BY 4.0
+Q034,density,0.999485,g/mL,NIST ThermoML,US government work; terms of NIST
+Q035,density,0.901349,g/mL,NIST ThermoML,US government work; terms of NIST
+Q036,density,0.879,g/mL,LG-Transformer database,CC BY 4.0
+Q037,density,1.0206,g/mL,NIST ThermoML,US government work; terms of NIST
+Q038,density,0.991,g/mL,LG-Transformer database,CC BY 4.0
+Q039,density,0.8286,g/mL,LG-Transformer database,CC BY 4.0
+Q040,density,1.20481,g/mL,NIST ThermoML,US government work; terms of NIST
+Q041,density,0.914345,g/mL,NIST ThermoML,US government work; terms of NIST
+Q042,density,1.06855,g/mL,NIST ThermoML,US government work; terms of NIST
+Q043,density,0.986942,g/mL,NIST ThermoML,US government work; terms of NIST
+Q044,density,0.92517,g/mL,NIST ThermoML,US government work; terms of NIST
+Q045,density,1.007,g/mL,NIST ThermoML,US government work; terms of NIST
+Q046,density,0.92396,g/mL,NIST ThermoML,US government work; terms of NIST
+Q047,density,0.8501,g/mL,LG-Transformer database,CC BY 4.0
+Q048,density,0.9698,g/mL,LG-Transformer database,CC BY 4.0
+Q049,density,0.74105,g/mL,NIST ThermoML,US government work; terms of NIST
+Q050,density,0.7606,g/mL,LG-Transformer database,CC BY 4.0
+Q051,density,0.8911,g/mL,NIST ThermoML,US government work; terms of NIST
+Q052,density,0.8238,g/mL,NIST ThermoML,US government work; terms of NIST
+Q053,density,0.8339,g/mL,LG-Transformer database,CC BY 4.0
+Q054,density,0.805059,g/mL,NIST ThermoML,US government work; terms of NIST
+Q055,density,0.8203,g/mL,LG-Transformer database,CC BY 4.0
+Q056,density,0.9255,g/mL,LG-Transformer database,CC BY 4.0
+Q057,density,0.95879,g/mL,NIST ThermoML,US government work; terms of NIST
+Q058,density,0.853165,g/mL,NIST ThermoML,US government work; terms of NIST
+Q059,density,0.8012400000000001,g/mL,NIST ThermoML,US government work; terms of NIST
+Q060,density,0.819,g/mL,LG-Transformer database,CC BY 4.0
+Q061,density,0.88,g/mL,LG-Transformer database,CC BY 4.0
+Q062,density,0.85,g/mL,NIST ThermoML,US government work; terms of NIST
+Q063,density,0.93566,g/mL,NIST ThermoML,US government work; terms of NIST
+Q067,density,0.88626,g/mL,NIST ThermoML,US government work; terms of NIST
+Q070,density,0.90158,g/mL,NIST ThermoML,US government work; terms of NIST
+Q071,density,0.93711,g/mL,NIST ThermoML,US government work; terms of NIST
+Q074,density,0.944,g/mL,LG-Transformer database,CC BY 4.0
+Q076,density,0.8664,g/mL,Sandia cycloalkane study 2022,CC BY 4.0
+Q091,density,0.9317,g/mL,LG-Transformer database,CC BY 4.0
+Q092,density,0.9974,g/mL,LG-Transformer database,CC BY 4.0
+Q093,density,0.97,g/mL,LG-Transformer database,CC BY 4.0
+Q094,density,0.94,g/mL,NIST ThermoML,US government work; terms of NIST
+Q095,density,1.0182,g/mL,LG-Transformer database,CC BY 4.0
+Q096,density,0.9997,g/mL,LG-Transformer database,CC BY 4.0
+Q097,density,0.9906,g/mL,LG-Transformer database,CC BY 4.0
+Q101,density,0.7733949999999999,g/mL,NIST ThermoML,US government work; terms of NIST
+Q104,density,0.818545,g/mL,NIST ThermoML,US government work; terms of NIST
+Q106,density,0.8239,g/mL,LG-Transformer database,CC BY 4.0
+Q107,density,0.8967999999999999,g/mL,NIST ThermoML,US government work; terms of NIST
+Q108,density,0.858,g/mL,LG-Transformer database,CC BY 4.0
+Q109,density,0.7886,g/mL,LG-Transformer database,CC BY 4.0
+Q110,density,0.8567,g/mL,LG-Transformer database,CC BY 4.0
+Q111,density,0.85627,g/mL,NIST ThermoML,US government work; terms of NIST
+Q113,density,0.8485,g/mL,NIST ThermoML,US government work; terms of NIST
+Q114,density,0.8577,g/mL,LG-Transformer database,CC BY 4.0
+Q115,density,0.9019,g/mL,LG-Transformer database,CC BY 4.0
+Q116,density,0.9807,g/mL,NIST ThermoML,US government work; terms of NIST
+Q117,density,1.0428,g/mL,LG-Transformer database,CC BY 4.0
+Q118,density,0.938896,g/mL,NIST ThermoML,US government work; terms of NIST
+Q119,density,0.8217,g/mL,LG-Transformer database,CC BY 4.0
+Q120,density,0.8356,g/mL,LG-Transformer database,CC BY 4.0
+Q121,viscosity,0.8,mPa s,Chew 2024 collection,CC BY + CC0
+Q122,viscosity,0.3,mPa s,Chew 2024 collection,CC BY + CC0
+Q123,viscosity,0.75,mPa s,Chew 2024 collection,CC BY + CC0
+Q124,viscosity,0.52,mPa s,Chew 2024 collection,CC BY + CC0
+Q126,viscosity,1.1,mPa s,Chew 2024 collection,CC BY + CC0
+Q128,viscosity,1.79,mPa s,Chew 2024 collection,CC BY + CC0
+Q129,viscosity,1.37,mPa s,Chew 2024 collection,CC BY + CC0
+Q130,viscosity,0.733,mPa s,NIST ThermoML,US government work; terms of NIST
+Q131,viscosity,0.71,mPa s,Chew 2024 collection,CC BY + CC0
+Q132,viscosity,0.7949999999999999,mPa s,Chew 2024 collection,CC BY + CC0
+Q133,viscosity,0.68,mPa s,LG-Transformer database,CC BY 4.0
+Q134,viscosity,0.5,mPa s,Chew 2024 collection,CC BY + CC0
+Q135,viscosity,0.886,mPa s,NIST ThermoML,US government work; terms of NIST
+Q136,viscosity,1.2333551072772089,mPa s,Sandia cycloalkane study 2022,CC BY 4.0
+Q137,viscosity,0.2107,mPa s,Chew 2024 collection,CC BY + CC0
+Q138,viscosity,0.29,mPa s,Chew 2024 collection,CC BY + CC0
+Q140,viscosity,0.42,mPa s,Chew 2024 collection,CC BY + CC0
+Q141,viscosity,0.657,mPa s,Chew 2024 collection,CC BY + CC0
+Q143,viscosity,4.4632,mPa s,NIST mds2-2962,US government work; terms of NIST
+Q144,viscosity,0.99815,mPa s,NIST ThermoML,US government work; terms of NIST
+Q145,viscosity,0.8829,mPa s,NIST mds2-2962,US government work; terms of NIST
+Q146,viscosity,0.66,mPa s,Chew 2024 collection,CC BY + CC0
+Q147,viscosity,0.71,mPa s,Chew 2024 collection,CC BY + CC0
+Q148,viscosity,0.86,mPa s,Chew 2024 collection,CC BY + CC0
+Q149,viscosity,1.13,mPa s,NIST mds2-2962,US government work; terms of NIST
+Q150,viscosity,0.89,mPa s,Chew 2024 collection,CC BY + CC0
+Q151,viscosity,0.9,mPa s,Chew 2024 collection,CC BY + CC0
+Q152,viscosity,1.02,mPa s,Chew 2024 collection,CC BY + CC0
+Q153,viscosity,13.108,mPa s,NIST mds2-2962,US government work; terms of NIST
+Q154,viscosity,3.51,mPa s,Chew 2024 collection,CC BY + CC0
+Q155,viscosity,2.43,mPa s,Chew 2024 collection,CC BY + CC0
+Q156,viscosity,3.33,mPa s,NIST mds2-2962,US government work; terms of NIST
+Q157,viscosity,21.7,mPa s,NIST mds2-2962,US government work; terms of NIST
+Q158,viscosity,3.691,mPa s,NIST mds2-2962,US government work; terms of NIST
+Q159,viscosity,4.23,mPa s,Chew 2024 collection,CC BY + CC0
+Q160,viscosity,1.1,mPa s,Chew 2024 collection,CC BY + CC0
+Q161,viscosity,0.6412,mPa s,NIST mds2-2962,US government work; terms of NIST
+Q162,viscosity,0.96,mPa s,Chew 2024 collection,CC BY + CC0
+Q163,viscosity,1.6,mPa s,Chew 2024 collection,CC BY + CC0
+Q164,viscosity,1.69,mPa s,Chew 2024 collection,CC BY + CC0
+Q165,viscosity,11.7,mPa s,Chew 2024 collection,CC BY + CC0
+Q166,viscosity,4.05,mPa s,Chew 2024 collection,CC BY + CC0
+Q167,viscosity,0.32,mPa s,Chew 2024 collection,CC BY + CC0
+Q168,viscosity,0.44,mPa s,Chew 2024 collection,CC BY + CC0
+Q169,viscosity,7.77,mPa s,Chew 2024 collection,CC BY + CC0
+Q170,viscosity,0.929,mPa s,Chew 2024 collection,CC BY + CC0
+Q171,viscosity,1.588,mPa s,Chew 2024 collection,CC BY + CC0
+Q172,viscosity,1.188,mPa s,Chew 2024 collection,CC BY + CC0
+Q174,viscosity,0.71285303,mPa s,Chew 2024 collection,CC BY + CC0
+Q175,viscosity,1.76,mPa s,Chew 2024 collection,CC BY + CC0
+Q176,viscosity,0.977,mPa s,Chew 2024 collection,CC BY + CC0
+Q177,viscosity,1.76,mPa s,Chew 2024 collection,CC BY + CC0
+Q178,viscosity,1.63645,mPa s,NIST ThermoML,US government work; terms of NIST
+Q179,viscosity,2.31,mPa s,Chew 2024 collection,CC BY + CC0
+Q180,viscosity,1.9,mPa s,Chew 2024 collection,CC BY + CC0
+Q184,viscosity,3.039376209861643,mPa s,Sandia cycloalkane study 2022,CC BY 4.0
+Q188,viscosity,6.371,mPa s,NIST ThermoML,US government work; terms of NIST
+Q193,viscosity,5.159650745280208,mPa s,Sandia cycloalkane study 2022,CC BY 4.0
+Q211,viscosity,1.49,mPa s,Chew 2024 collection,CC BY + CC0
+Q212,viscosity,2.233,mPa s,NIST ThermoML,US government work; terms of NIST
+Q215,viscosity,8.84,mPa s,Chew 2024 collection,CC BY + CC0
+Q220,viscosity,16.95,mPa s,NIST ThermoML,US government work; terms of NIST
+Q222,viscosity,2.8,mPa s,Chew 2024 collection,CC BY + CC0
+Q223,viscosity,4.2,mPa s,Chew 2024 collection,CC BY + CC0
+Q224,viscosity,5.7,mPa s,Chew 2024 collection,CC BY + CC0
+Q225,viscosity,6.334041752417582,mPa s,NIST ThermoML,US government work; terms of NIST
+Q227,viscosity,9.0,mPa s,Chew 2024 collection,CC BY + CC0
+Q229,viscosity,3.6,mPa s,LG-Transformer database,CC BY 4.0
+Q230,viscosity,4.56,mPa s,Chew 2024 collection,CC BY + CC0
+Q232,viscosity,5.47,mPa s,NIST ThermoML,US government work; terms of NIST
+Q233,viscosity,8.99,mPa s,LG-Transformer database,CC BY 4.0
+Q234,viscosity,6.58,mPa s,Chew 2024 collection,CC BY + CC0
+Q235,viscosity,8.68,mPa s,NIST mds2-2962,US government work; terms of NIST
+Q236,viscosity,3.1,mPa s,Chew 2024 collection,CC BY + CC0
+Q238,viscosity,5.33,mPa s,LG-Transformer database,CC BY 4.0
+Q240,viscosity,13.6,mPa s,Chew 2024 collection,CC BY + CC0
+Q241,flash_point,14.850000000000025,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q242,flash_point,29.200000000000045,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q243,flash_point,57.30000000000001,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q244,flash_point,30.850000000000023,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q245,flash_point,30.850000000000023,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q246,flash_point,30.850000000000023,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q247,flash_point,38.5,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q248,flash_point,37.85000000000002,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q249,flash_point,40.85000000000002,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q250,flash_point,40.85000000000002,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q251,flash_point,9.200000000000044,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q252,flash_point,6.400000000000034,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q253,flash_point,19.90000000000004,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q254,flash_point,42.85000000000002,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q255,flash_point,40.5,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q256,flash_point,38.10000000000002,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q258,flash_point,47.700000000000045,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q259,flash_point,47.700000000000045,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q260,flash_point,87.60000000000002,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q261,flash_point,-14.649999999999975,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q262,flash_point,-1.1499999999999773,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q263,flash_point,-3.1499999999999773,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q264,flash_point,16.80000000000001,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q265,flash_point,13.700000000000044,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q266,flash_point,12.900000000000034,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q267,flash_point,25.850000000000023,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q268,flash_point,35.85000000000002,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q269,flash_point,43.30000000000001,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q270,flash_point,78.85000000000002,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q271,flash_point,58.200000000000045,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q272,flash_point,57.30000000000001,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q273,flash_point,56.200000000000045,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q274,flash_point,71.80000000000001,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q275,flash_point,63.85000000000002,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q276,flash_point,70.75,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q277,flash_point,71.85000000000002,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q278,flash_point,65.75,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q279,flash_point,62.85000000000002,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q280,flash_point,64.65000000000003,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q281,flash_point,55.10000000000002,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q282,flash_point,50.200000000000045,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q283,flash_point,67.80000000000001,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q284,flash_point,40.0,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q285,flash_point,68.80000000000001,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q286,flash_point,71.60000000000002,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q287,flash_point,71.10000000000002,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q288,flash_point,110.8,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q289,flash_point,96.0,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q290,flash_point,169.60000000000002,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q291,flash_point,72.60000000000002,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q292,flash_point,101.0,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q293,flash_point,24.850000000000023,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q295,flash_point,68.0,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q296,flash_point,92.0,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q297,flash_point,122.20000000000005,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q298,flash_point,93.85000000000002,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q299,flash_point,97.0,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q300,flash_point,109.90000000000003,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q301,flash_point,-12.149999999999975,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q302,flash_point,23.5,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q303,flash_point,14.400000000000034,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q304,flash_point,2.0,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q305,flash_point,37.200000000000045,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q306,flash_point,60.0,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q307,flash_point,107.0,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q308,flash_point,96.05,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q309,flash_point,99.40000000000003,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q310,flash_point,109.40000000000003,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q311,flash_point,29.100000000000023,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q312,flash_point,31.0,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q313,flash_point,44.60000000000002,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q314,flash_point,61.400000000000034,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q315,flash_point,99.8,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q316,flash_point,92.20000000000005,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q317,flash_point,87.0,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q318,flash_point,96.10000000000002,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q319,flash_point,96.8,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q320,flash_point,85.0,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q322,flash_point,37.30000000000001,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q323,flash_point,44.0,degC,Sandia cycloalkane study 2022,CC BY 4.0
+Q324,flash_point,51.900000000000034,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q325,flash_point,106.70000000000005,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q326,flash_point,112.40000000000003,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q327,flash_point,115.20000000000005,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q328,flash_point,128.90000000000003,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q329,flash_point,126.70000000000005,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q330,flash_point,139.20000000000005,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q331,flash_point,73.30000000000001,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q332,flash_point,74.70000000000005,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q333,flash_point,92.8,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q334,flash_point,114.0,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q335,flash_point,109.20000000000005,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q336,flash_point,99.10000000000002,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q337,flash_point,120.60000000000002,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q338,flash_point,122.3,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q339,flash_point,165.10000000000002,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q340,flash_point,185.40000000000003,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q341,flash_point,64.90000000000003,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q342,flash_point,70.85000000000002,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q343,flash_point,110.20000000000005,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q344,flash_point,93.20000000000005,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q345,flash_point,116.8,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q346,flash_point,147.10000000000002,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q347,flash_point,92.85000000000002,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q348,flash_point,101.0,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q349,flash_point,146.85000000000002,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q350,flash_point,86.95000000000005,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q351,flash_point,99.85000000000002,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q352,flash_point,99.10000000000002,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q353,flash_point,168.70000000000005,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q354,flash_point,180.6,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q355,flash_point,132.70000000000005,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q356,flash_point,142.40000000000003,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q357,flash_point,136.20000000000005,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q358,flash_point,152.10000000000002,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q359,flash_point,95.15,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q360,flash_point,155.10000000000002,degC,Sun 2020 compilation,MIT (repository uw-cmg/MoleProp)
+Q361,heating_value,44.47183274287711,MJ/kg,LG-Transformer database,CC BY 4.0
+Q362,heating_value,44.55466294097101,MJ/kg,LG-Transformer database,CC BY 4.0
+Q363,heating_value,44.40787169969886,MJ/kg,LG-Transformer database,CC BY 4.0
+Q364,heating_value,44.28383193382142,MJ/kg,LG-Transformer database,CC BY 4.0
+Q365,heating_value,44.30254407098138,MJ/kg,LG-Transformer database,CC BY 4.0
+Q366,heating_value,44.297086364309735,MJ/kg,LG-Transformer database,CC BY 4.0
+Q367,heating_value,44.282272589058095,MJ/kg,LG-Transformer database,CC BY 4.0
+Q368,heating_value,44.34074801768298,MJ/kg,LG-Transformer database,CC BY 4.0
+Q369,heating_value,44.213766639022815,MJ/kg,LG-Transformer database,CC BY 4.0
+Q371,heating_value,43.65509374777215,MJ/kg,LG-Transformer database,CC BY 4.0
+Q372,heating_value,43.54051879538441,MJ/kg,LG-Transformer database,CC BY 4.0
+Q373,heating_value,43.57972889020155,MJ/kg,LG-Transformer database,CC BY 4.0
+Q374,heating_value,43.62912342523092,MJ/kg,LG-Transformer database,CC BY 4.0
+Q375,heating_value,43.3770585299779,MJ/kg,LG-Transformer database,CC BY 4.0
+Q376,heating_value,43.40290154701646,MJ/kg,LG-Transformer database,CC BY 4.0
+Q377,heating_value,43.84868864016222,MJ/kg,LG-Transformer database,CC BY 4.0
+Q378,heating_value,44.00243973923307,MJ/kg,LG-Transformer database,CC BY 4.0
+Q379,heating_value,43.86730353366127,MJ/kg,LG-Transformer database,CC BY 4.0
+Q380,heating_value,43.23019890211735,MJ/kg,LG-Transformer database,CC BY 4.0
+Q381,heating_value,44.535236264142576,MJ/kg,LG-Transformer database,CC BY 4.0
+Q382,heating_value,44.72614101792451,MJ/kg,LG-Transformer database,CC BY 4.0
+Q383,heating_value,43.62963504005064,MJ/kg,LG-Transformer database,CC BY 4.0
+Q384,heating_value,44.31134808755144,MJ/kg,LG-Transformer database,CC BY 4.0
+Q385,heating_value,44.31134808755144,MJ/kg,LG-Transformer database,CC BY 4.0
+Q386,heating_value,43.2449855988687,MJ/kg,LG-Transformer database,CC BY 4.0
+Q387,heating_value,44.30129647923902,MJ/kg,LG-Transformer database,CC BY 4.0
+Q388,heating_value,44.2967332123412,MJ/kg,LG-Transformer database,CC BY 4.0
+Q389,heating_value,43.7114337568058,MJ/kg,LG-Transformer database,CC BY 4.0
+Q390,heating_value,43.991782082606925,MJ/kg,LG-Transformer database,CC BY 4.0
+Q391,heating_value,41.13149465451976,MJ/kg,LG-Transformer database,CC BY 4.0
+Q392,heating_value,41.022505095885855,MJ/kg,LG-Transformer database,CC BY 4.0
+Q393,heating_value,41.04996048088524,MJ/kg,LG-Transformer database,CC BY 4.0
+Q394,heating_value,41.44282407757592,MJ/kg,LG-Transformer database,CC BY 4.0
+Q395,heating_value,41.05713810265799,MJ/kg,LG-Transformer database,CC BY 4.0
+Q396,heating_value,41.361326757163525,MJ/kg,LG-Transformer database,CC BY 4.0
+Q397,heating_value,41.38963806231469,MJ/kg,LG-Transformer database,CC BY 4.0
+Q398,heating_value,41.27490277301784,MJ/kg,LG-Transformer database,CC BY 4.0
+Q399,heating_value,41.29725380340035,MJ/kg,LG-Transformer database,CC BY 4.0
+Q400,heating_value,41.02457123273384,MJ/kg,LG-Transformer database,CC BY 4.0
+Q401,heating_value,32.70105095584367,MJ/kg,LG-Transformer database,CC BY 4.0
+Q402,heating_value,25.163667029138285,MJ/kg,LG-Transformer database,CC BY 4.0
+Q403,heating_value,27.53266954075412,MJ/kg,LG-Transformer database,CC BY 4.0
+Q404,heating_value,28.5456413407714,MJ/kg,LG-Transformer database,CC BY 4.0
+Q405,heating_value,14.088936388463331,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q406,heating_value,29.3122122935283,MJ/kg,LG-Transformer database,CC BY 4.0
+Q407,heating_value,37.26205638360126,MJ/kg,LG-Transformer database,CC BY 4.0
+Q408,heating_value,31.474323578133628,MJ/kg,LG-Transformer database,CC BY 4.0
+Q409,heating_value,25.693620991175365,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q410,heating_value,35.910933589097574,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q411,heating_value,22.42908394096921,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q412,heating_value,23.34374857156326,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q413,heating_value,27.98384135145061,MJ/kg,LG-Transformer database,CC BY 4.0
+Q414,heating_value,27.52139913005093,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q415,heating_value,25.13532099117537,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q416,heating_value,25.425270991175367,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q417,heating_value,33.23310191097592,MJ/kg,LG-Transformer database,CC BY 4.0
+Q418,heating_value,24.5056720229514,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q419,heating_value,34.65241691151138,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q420,heating_value,34.66941691151138,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q421,heating_value,23.429352396315764,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q422,heating_value,36.33205124440922,MJ/kg,LG-Transformer database,CC BY 4.0
+Q423,heating_value,36.45634536148057,MJ/kg,LG-Transformer database,CC BY 4.0
+Q424,heating_value,27.609255854321017,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q425,heating_value,37.75598743770686,MJ/kg,LG-Transformer database,CC BY 4.0
+Q426,heating_value,25.373288765121632,MJ/kg,LG-Transformer database,CC BY 4.0
+Q427,heating_value,24.81012675203124,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q428,heating_value,36.66425108082563,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q429,heating_value,26.55080709907337,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q430,heating_value,26.256234357774805,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q431,heating_value,25.56254955059193,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q432,heating_value,26.539117605322325,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q433,heating_value,28.05750945302649,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q434,heating_value,26.978473719674195,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q435,heating_value,29.4442552537628,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q436,heating_value,29.5999552537628,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q437,heating_value,29.6454552537628,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q438,heating_value,30.85400623987239,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q439,heating_value,35.04448047494565,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q440,heating_value,33.33344433296769,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q441,heating_value,44.25415654309538,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q443,heating_value,42.61793510495176,MJ/kg,LG-Transformer database,CC BY 4.0
+Q445,heating_value,42.40926473771557,MJ/kg,LG-Transformer database,CC BY 4.0
+Q449,heating_value,43.31,MJ/kg,Sandia cycloalkane study 2022,CC BY 4.0
+Q450,heating_value,41.19441757643155,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q451,heating_value,39.7960672862739,MJ/kg,NIST Bartlesville reports,US government work; terms of NIST
+Q452,heating_value,39.85038350542613,MJ/kg,NIST Bartlesville reports,US government work; terms of NIST
+Q453,heating_value,38.96454923717061,MJ/kg,NIST Bartlesville reports,US government work; terms of NIST
+Q454,heating_value,39.47126726871717,MJ/kg,NIST Bartlesville reports,US government work; terms of NIST
+Q455,heating_value,38.75435980042063,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q456,heating_value,40.16162241647492,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q457,heating_value,40.4625568090753,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q458,heating_value,36.78026435307187,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q459,heating_value,38.64160597971661,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q460,heating_value,38.71860597971661,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q461,heating_value,44.01746020544977,MJ/kg,LG-Transformer database,CC BY 4.0
+Q462,heating_value,43.98058572363374,MJ/kg,LG-Transformer database,CC BY 4.0
+Q463,heating_value,43.94607150427473,MJ/kg,LG-Transformer database,CC BY 4.0
+Q464,heating_value,43.54463712839525,MJ/kg,LG-Transformer database,CC BY 4.0
+Q465,heating_value,43.4496684964711,MJ/kg,LG-Transformer database,CC BY 4.0
+Q466,heating_value,43.87287250364979,MJ/kg,LG-Transformer database,CC BY 4.0
+Q467,heating_value,43.90433833650488,MJ/kg,LG-Transformer database,CC BY 4.0
+Q468,heating_value,43.864383994133775,MJ/kg,LG-Transformer database,CC BY 4.0
+Q469,heating_value,43.85161949573443,MJ/kg,LG-Transformer database,CC BY 4.0
+Q470,heating_value,42.145363261351456,MJ/kg,LG-Transformer database,CC BY 4.0
+Q471,heating_value,42.04383104989378,MJ/kg,LG-Transformer database,CC BY 4.0
+Q472,heating_value,42.30436597235071,MJ/kg,LG-Transformer database,CC BY 4.0
+Q473,heating_value,34.345863943207256,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q474,heating_value,30.716038968849595,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q475,heating_value,35.27424900512716,MJ/kg,LG-Transformer database,CC BY 4.0
+Q476,heating_value,35.301307680465044,MJ/kg,LG-Transformer database,CC BY 4.0
+Q477,heating_value,34.43486394320726,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q478,heating_value,35.63025850733641,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q479,heating_value,33.70844628394357,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q480,heating_value,34.354952765231005,MJ/kg,NIST ThermoML,US government work; terms of NIST
+Q481,cetane_number,30.0,1,LG-Transformer database,CC BY 4.0
+Q482,cetane_number,12.9,1,LG-Transformer database,CC BY 4.0
+Q483,cetane_number,28.65,1,LG-Transformer database,CC BY 4.0
+Q484,cetane_number,21.85,1,LG-Transformer database,CC BY 4.0
+Q485,cetane_number,14.0,1,LG-Transformer database,CC BY 4.0
+Q486,cetane_number,18.35,1,LG-Transformer database,CC BY 4.0
+Q487,cetane_number,45.0,1,LG-Transformer database,CC BY 4.0
+Q488,cetane_number,61.0,1,LG-Transformer database,CC BY 4.0
+Q489,cetane_number,59.0,1,LG-Transformer database,CC BY 4.0
+Q490,cetane_number,73.45,1,LG-Transformer database,CC BY 4.0
+Q491,cetane_number,31.1,1,LG-Transformer database,CC BY 4.0
+Q492,cetane_number,19.0,1,LG-Transformer database,CC BY 4.0
+Q493,cetane_number,24.0,1,LG-Transformer database,CC BY 4.0
+Q494,cetane_number,21.9,1,LG-Transformer database,CC BY 4.0
+Q495,cetane_number,37.0,1,LG-Transformer database,CC BY 4.0
+Q496,cetane_number,29.3,1,LG-Transformer database,CC BY 4.0
+Q497,cetane_number,29.0,1,LG-Transformer database,CC BY 4.0
+Q498,cetane_number,50.0,1,LG-Transformer database,CC BY 4.0
+Q499,cetane_number,35.1,1,LG-Transformer database,CC BY 4.0
+Q500,cetane_number,36.0,1,LG-Transformer database,CC BY 4.0
+Q501,cetane_number,13.0,1,LG-Transformer database,CC BY 4.0
+Q502,cetane_number,22.6,1,LG-Transformer database,CC BY 4.0
+Q503,cetane_number,22.0,1,LG-Transformer database,CC BY 4.0
+Q504,cetane_number,24.55,1,LG-Transformer database,CC BY 4.0
+Q505,cetane_number,44.36,1,LG-Transformer database,CC BY 4.0
+Q506,cetane_number,38.0,1,LG-Transformer database,CC BY 4.0
+Q507,cetane_number,19.9,1,LG-Transformer database,CC BY 4.0
+Q508,cetane_number,43.0,1,LG-Transformer database,CC BY 4.0
+Q509,cetane_number,20.7,1,LG-Transformer database,CC BY 4.0
+Q511,cetane_number,14.3,1,LG-Transformer database,CC BY 4.0
+Q512,cetane_number,6.3,1,LG-Transformer database,CC BY 4.0
+Q513,cetane_number,8.3,1,LG-Transformer database,CC BY 4.0
+Q514,cetane_number,15.0,1,LG-Transformer database,CC BY 4.0
+Q515,cetane_number,8.9,1,LG-Transformer database,CC BY 4.0
+Q516,cetane_number,-1.0,1,LG-Transformer database,CC BY 4.0
+Q517,cetane_number,2.0,1,LG-Transformer database,CC BY 4.0
+Q518,cetane_number,18.0,1,LG-Transformer database,CC BY 4.0
+Q519,cetane_number,-7.0,1,LG-Transformer database,CC BY 4.0
+Q520,cetane_number,7.6,1,LG-Transformer database,CC BY 4.0
+Q521,cetane_number,8.11,1,LG-Transformer database,CC BY 4.0
+Q522,cetane_number,12.0,1,LG-Transformer database,CC BY 4.0
+Q524,cetane_number,8.7,1,LG-Transformer database,CC BY 4.0
+Q525,cetane_number,41.0,1,LG-Transformer database,CC BY 4.0
+Q526,cetane_number,24.825,1,LG-Transformer database,CC BY 4.0
+Q527,cetane_number,21.34,1,LG-Transformer database,CC BY 4.0
+Q528,cetane_number,16.0,1,LG-Transformer database,CC BY 4.0
+Q529,cetane_number,8.0,1,LG-Transformer database,CC BY 4.0
+Q530,cetane_number,81.3,1,LG-Transformer database,CC BY 4.0
+Q531,cetane_number,7.8,1,LG-Transformer database,CC BY 4.0
+Q532,cetane_number,23.61,1,LG-Transformer database,CC BY 4.0
+Q533,cetane_number,7.91,1,LG-Transformer database,CC BY 4.0
+Q534,cetane_number,18.6,1,LG-Transformer database,CC BY 4.0
+Q535,cetane_number,21.0,1,LG-Transformer database,CC BY 4.0
+Q536,cetane_number,14.4,1,LG-Transformer database,CC BY 4.0
+Q537,cetane_number,29.0,1,LG-Transformer database,CC BY 4.0
+Q538,cetane_number,47.6,1,LG-Transformer database,CC BY 4.0
+Q539,cetane_number,48.6,1,LG-Transformer database,CC BY 4.0
+Q541,cetane_number,15.6,1,LG-Transformer database,CC BY 4.0
+Q542,cetane_number,21.9,1,LG-Transformer database,CC BY 4.0
+Q543,cetane_number,72.0,1,LG-Transformer database,CC BY 4.0
+Q544,cetane_number,28.1,1,LG-Transformer database,CC BY 4.0
+Q545,cetane_number,17.54,1,LG-Transformer database,CC BY 4.0
+Q547,cetane_number,33.4,1,LG-Transformer database,CC BY 4.0
+Q548,cetane_number,97.0,1,LG-Transformer database,CC BY 4.0
+Q549,cetane_number,70.0,1,LG-Transformer database,CC BY 4.0
+Q550,cetane_number,70.82,1,LG-Transformer database,CC BY 4.0
+Q551,cetane_number,1.09,1,LG-Transformer database,CC BY 4.0
+Q552,cetane_number,9.0,1,LG-Transformer database,CC BY 4.0
+Q553,cetane_number,10.4,1,LG-Transformer database,CC BY 4.0
+Q554,cetane_number,15.45,1,LG-Transformer database,CC BY 4.0
+Q555,cetane_number,30.0,1,LG-Transformer database,CC BY 4.0
+Q556,cetane_number,36.0,1,LG-Transformer database,CC BY 4.0
+Q557,cetane_number,36.6,1,LG-Transformer database,CC BY 4.0
+Q558,cetane_number,11.9,1,LG-Transformer database,CC BY 4.0
+Q559,cetane_number,43.09,1,LG-Transformer database,CC BY 4.0
+Q560,cetane_number,19.1,1,LG-Transformer database,CC BY 4.0
+Q561,cetane_number,20.4,1,LG-Transformer database,CC BY 4.0
+Q562,cetane_number,48.6,1,LG-Transformer database,CC BY 4.0
+Q563,cetane_number,48.6,1,LG-Transformer database,CC BY 4.0
+Q564,cetane_number,38.8,1,LG-Transformer database,CC BY 4.0
+Q565,cetane_number,24.0,1,LG-Transformer database,CC BY 4.0
+Q566,cetane_number,31.0,1,LG-Transformer database,CC BY 4.0
+Q570,cetane_number,18.38,1,LG-Transformer database,CC BY 4.0
+Q571,cetane_number,6.0,1,LG-Transformer database,CC BY 4.0
+Q572,cetane_number,12.0,1,LG-Transformer database,CC BY 4.0
+Q581,cetane_number,104.2,1,LG-Transformer database,CC BY 4.0
+Q582,cetane_number,88.0,1,LG-Transformer database,CC BY 4.0
+Q583,cetane_number,56.0,1,LG-Transformer database,CC BY 4.0
+Q584,cetane_number,70.0,1,LG-Transformer database,CC BY 4.0
+Q585,cetane_number,56.88,1,LG-Transformer database,CC BY 4.0
+Q586,cetane_number,44.815,1,LG-Transformer database,CC BY 4.0
+Q587,cetane_number,26.125,1,LG-Transformer database,CC BY 4.0
+Q588,cetane_number,65.815,1,LG-Transformer database,CC BY 4.0
+Q589,cetane_number,47.125,1,LG-Transformer database,CC BY 4.0
+Q590,cetane_number,33.0,1,LG-Transformer database,CC BY 4.0
+Q593,cetane_number,68.0,1,LG-Transformer database,CC BY 4.0
+Q594,cetane_number,51.0,1,LG-Transformer database,CC BY 4.0
+Q595,cetane_number,81.0,1,LG-Transformer database,CC BY 4.0
+Q596,cetane_number,66.5,1,LG-Transformer database,CC BY 4.0
+Q597,cetane_number,77.0,1,LG-Transformer database,CC BY 4.0
+Q599,cetane_number,8.1,1,LG-Transformer database,CC BY 4.0
+Q600,cetane_number,59.8,1,LG-Transformer database,CC BY 4.0
+Q601,ysi,36.7,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q602,ysi,47.7,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q603,ysi,43.0,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q604,ysi,61.7,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q605,ysi,55.2,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q606,ysi,52.8,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q607,ysi,48.7,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q608,ysi,42.6,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q610,ysi,64.7,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q611,ysi,50.3,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q612,ysi,50.0,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q613,ysi,53.6,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q614,ysi,58.6,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q615,ysi,67.6,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q616,ysi,67.6,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q617,ysi,65.2,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q618,ysi,60.7,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q621,ysi,101.4,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q622,ysi,98.8,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q624,ysi,62.4,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q625,ysi,55.8,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q626,ysi,74.1,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q627,ysi,58.8,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q631,ysi,322.4,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q632,ysi,187.6,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q633,ysi,310.9,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q634,ysi,298.9,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q635,ysi,275.9,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q636,ysi,469.3,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q637,ysi,291.1,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q638,ysi,320.9,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q639,ysi,393.0,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q640,ysi,258.1,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q641,ysi,22.0,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q642,ysi,17.9,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q643,ysi,25.5,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q644,ysi,33.2,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q645,ysi,38.5,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q646,ysi,34.7,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q647,ysi,31.7,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q648,ysi,59.0,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q649,ysi,43.8,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q651,ysi,27.3,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q652,ysi,15.3,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q653,ysi,32.7,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q654,ysi,33.6,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q655,ysi,35.7,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q656,ysi,40.5,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q657,ysi,45.3,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q658,ysi,28.4,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q659,ysi,39.5,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q661,ysi,18.8,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q663,ysi,38.7,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q664,ysi,37.9,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q666,ysi,112.3,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q671,ysi,17.6,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q672,ysi,26.6,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q673,ysi,40.6,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q674,ysi,25.6,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q675,ysi,26.7,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q676,ysi,30.4,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q677,ysi,33.8,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q678,ysi,36.6,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q679,ysi,36.0,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q680,ysi,37.5,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q681,ysi,105.5,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q686,ysi,343.9,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q687,ysi,500.1,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q688,ysi,649.1,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q689,ysi,732.7,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q690,ysi,779.7,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q691,ysi,805.8,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q692,ysi,988.8,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q693,ysi,899.9,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q694,ysi,962.6,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q695,ysi,931.3,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q696,ysi,1182.1,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q697,ysi,413.9,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q698,ysi,1250.1,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q699,ysi,1338.9,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q700,ysi,1093.3,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q708,ysi,257.1,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q709,ysi,283.2,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q710,ysi,283.2,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q711,ysi,304.1,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
+Q720,ysi,319.8,1,YSI database 2018,MIT (repository pstjohn/ysi-fragment-prediction)
