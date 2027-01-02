@@ -22,7 +22,7 @@ The questions, reference rows, settings and the scoring rule were stored with ch
 
 ## Models
 
-All models read the same reference rows: 1,072 for density, 484 for viscosity, 1,477 for flash point, 974 for heating value, 467 for cetane number and 348 for YSI. None of them is a question.
+All models are given the same reference tables: 1,072 rows for density, 484 for viscosity, 1,477 for flash point, 974 for heating value, 467 for cetane number and 348 for YSI. None of the rows is a question. For the heating value, `fuelcompass` leaves out 28 of the 974 rows, whose values depart by more than 3 % from the additive balance. The other models keep them.
 
 | `model` | Content |
 |---|---|
